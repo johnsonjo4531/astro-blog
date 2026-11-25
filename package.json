@@ -24,7 +24,7 @@
     "@stackblitz/sdk": "^1.11.1",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.8",
-    "astro": "^7.3.5",
+    "astro": "^7.4.13",
     "css-doodle": "^0.37.3",
     "katex": "^0.16.22",
     "process": "^0.11.10",
