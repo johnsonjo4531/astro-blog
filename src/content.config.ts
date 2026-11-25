@@ -1,8 +1,10 @@
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 // 1. Import utilities from `astro:content`
-import { z, defineCollection } from "astro:content";
+import { defineCollection } from "astro:content";
 // 2. Define a schema for each collection you'd like to validate.
 const blogCollection = defineCollection({
-  type: "content", // v2.5.0 and later
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/data/blog" }),
   schema: z.object({
     title: z.string(),
     date: z.date(),
@@ -14,7 +16,10 @@ const blogCollection = defineCollection({
 });
 
 const experimentCollection = defineCollection({
-  type: "data", // v2.5.0 and later
+  loader: glob({
+    pattern: "**/[^_]*.{yaml,yml}",
+    base: "./src/data/experiment",
+  }),
   schema: z.object({
     title: z.string(),
     type: z.string(),

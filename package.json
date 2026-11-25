@@ -10,18 +10,21 @@
     "build:astro": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "build:vite": "vite build experiments-static/*"
+    "build:vite": "vite build"
   },
   "engines": {
-    "node": ">=v22.18.0"
+    "node": ">=v24.21.0"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.3.4",
-    "@astrojs/react": "^4.3.0",
+    "@astrojs/markdown-remark": "^7.3.1",
+    "@astrojs/markdown-satteri": "^0.4.2",
+    "@astrojs/mdx": "^8.0.2",
+    "@astrojs/react": "^7.0.0",
     "@rollup/plugin-yaml": "^4.1.2",
+    "@stackblitz/sdk": "^1.11.1",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.8",
-    "astro": "^5.13.4",
+    "astro": "^7.3.5",
     "css-doodle": "^0.37.3",
     "katex": "^0.16.22",
     "process": "^0.11.10",

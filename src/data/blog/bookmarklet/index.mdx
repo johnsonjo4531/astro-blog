@@ -30,7 +30,7 @@ If you wanted to make a more complex bookmarklet you would have to wrap it in an
 which basically is just a function expression that invokes/calls itself like so:
 
 ```js
-(function() {
+(function () {
   /* Your code here */
 })();
 ```
@@ -43,7 +43,7 @@ So, you can get around this by creating a function and programmatically
 turning it into a string and wrapping that with parenthesis to turn it into an IIFE and inserting that into
 the a's href. That could like like this:
 
-```js codesandbox=vanilla
+```js
 // Bookmarklet making function:
 function makeBookmarklet(bookmarkletTitle = "bookmarklet title") {
   const aElement = document.createElement("a");
@@ -62,7 +62,7 @@ makeBookmarklet();
 // example function:
 function main() {
   document.body.appendChild(
-    document.createTextNode("You clicked the bookmarklet")
+    document.createTextNode("You clicked the bookmarklet"),
   );
 }
 ```
@@ -82,9 +82,11 @@ your code does not have semicolons. Though semicolons are avoidable most the tim
 JavaScript semicolons are not avoidable in the case of the single line bookmarklet. Here's
 an example of a comment in `main` that ruins the bookmarklet's execution.
 
-<h6>WARNING: This code example is broken on purpose for explanatory purposes:</h6>
+<h6>
+  WARNING: This code example is broken on purpose for explanatory purposes:
+</h6>
 
-```js codesandbox=vanilla
+```js
 // Bookmarklet making function:
 function makeBookmarklet(bookmarkletTitle = "bookmarklet title") {
   const aElement = document.createElement("a");
@@ -104,7 +106,7 @@ makeBookmarklet();
 function main() {
   // this comment breaks the bookmarklet
   document.body.appendChild(
-    document.createTextNode("You clicked the bookmarklet")
+    document.createTextNode("You clicked the bookmarklet"),
   );
 }
 ```
@@ -151,7 +153,7 @@ I have made in the past.
       function log(...args) {
         window[mainId + "debugOn"] && console.log(...args);
       }
-      const timeout = ms => {
+      const timeout = (ms) => {
         let id, reject;
         const p = new Promise((res, rej) => {
           reject = rej;
@@ -167,7 +169,7 @@ I have made in the past.
         document.getElementsByTagName("head")[0].appendChild(style);
       }
       function AsyncLock() {
-        const p = () => new Promise(next => (nextIter = next));
+        const p = () => new Promise((next) => (nextIter = next));
         var nextIter,
           next = p();
         const nextP = () => {
@@ -186,7 +188,7 @@ I have made in the past.
                 nextIter();
               }
             },
-          }
+          },
         );
       }
       const pollLock = AsyncLock();
@@ -209,7 +211,7 @@ I have made in the past.
         for await (const _ of window[mainId + "currentPoller"]) {
           log("changing video players to playback rate of: " + rate.toFixed(2));
           const videos = document.querySelectorAll("video");
-          videos.forEach(v => {
+          videos.forEach((v) => {
             if (v.playbackRate != rate) {
               v.playbackRate = rate;
             }
@@ -221,15 +223,15 @@ I have made in the past.
       }
       function getPlaybackRate() {
         const videos = document.querySelectorAll("video");
-        const playingVid = [...videos].find(v => !v.paused);
+        const playingVid = [...videos].find((v) => !v.paused);
         return (
           window[mainId + "rate"] ||
           Number(
             playingVid
               ? playingVid.playbackRate
               : videos[0]
-              ? videos[0].playbackRate
-              : 1
+                ? videos[0].playbackRate
+                : 1,
           )
         );
       }
@@ -388,7 +390,7 @@ I have made in the past.
   `);
       const el = document.getElementById("PlaybackSetter");
       let timer;
-      el.addEventListener("input", async function(ev) {
+      el.addEventListener("input", async function (ev) {
         timer && timer.clear();
         const rate = Number(this.value);
         window[mainId + "rate"] = rate;
@@ -399,23 +401,27 @@ I have made in the past.
           document.getElementById(mainId).outerHTML = "";
         } catch (err) {}
       });
-      document.getElementById("PlaybackPoll").addEventListener("input", ev => {
-        window[mainId + "pollingOpen"] = ev.target.checked;
-        if (!window[mainId + "pollingOpen"]) {
-          window[mainId + "currentPoller"] &&
-            window[mainId + "currentPoller"].return();
-        } else {
-          changePlaybackRate(window[mainId + "rate"]);
-        }
-      });
-      document.getElementById("PlaybackDebug").addEventListener("input", ev => {
-        window[mainId + "debugOn"] = ev.target.checked;
-      });
+      document
+        .getElementById("PlaybackPoll")
+        .addEventListener("input", (ev) => {
+          window[mainId + "pollingOpen"] = ev.target.checked;
+          if (!window[mainId + "pollingOpen"]) {
+            window[mainId + "currentPoller"] &&
+              window[mainId + "currentPoller"].return();
+          } else {
+            changePlaybackRate(window[mainId + "rate"]);
+          }
+        });
+      document
+        .getElementById("PlaybackDebug")
+        .addEventListener("input", (ev) => {
+          window[mainId + "debugOn"] = ev.target.checked;
+        });
       document
         .getElementById(`${mainId}-skip`)
         .addEventListener("click", () => {
           const v = [...document.querySelectorAll("video")].find(
-            v => !v.paused
+            (v) => !v.paused,
           );
           if (v) {
             v.currentTime = v.duration;
@@ -451,7 +457,7 @@ I have made in the past.
         `
   javascript:
   (${mainFn.toString()})()
-  `
+  `,
       );
       html.find(`#output-${id}`).val((link[0] || {}).outerHTML);
       html.appendTo(document.body);
@@ -479,11 +485,11 @@ I have made in the past.
   <a
     href='javascript: (function () {
   var sheet = (function() {
-	var style = document.createElement("style");
-	style.appendChild(document.createTextNode(""));
-	document.head.appendChild(style);
+ var style = document.createElement("style");
+ style.appendChild(document.createTextNode(""));
+ document.head.appendChild(style);
 
-	return style.sheet;
+ return style.sheet;
 })();
 
 sheet.insertRule(`
@@ -618,7 +624,7 @@ body {
         `
   javascript:
   (${mainFn.toString()})()
-  `
+  `,
       );
       html.find(`#output-${id}`).val((link[0] || {}).outerHTML);
       html.appendTo(document.body);
@@ -682,7 +688,7 @@ body {
         `
   javascript:
   (${mainFn.toString()})()
-  `
+  `,
       );
       html.find(`#output-${id}`).val((link[0] || {}).outerHTML);
       html.appendTo(document.body);

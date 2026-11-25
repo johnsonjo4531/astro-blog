@@ -2,11 +2,12 @@
 import BlogPostLayout from "../../layouts/BlogPostLayout.astro";
 import "katex/dist/katex.min.css";
 import Footer from "../../components/Footer.astro";
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 import Spoiler from "../../components/Spoiler.astro";
+import "../../components/hydrate-stackblitz.ts";
 // 2. When it's time to render, you can get the entry directly from the prop
 const { entry } = Astro.props;
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
@@ -17,10 +18,10 @@ export async function getStaticPaths() {
   const blogEntries = await getCollection("blog");
   console.log(
     "slugs",
-    blogEntries.map((x) => normalizeSlug(x.slug)),
+    blogEntries.map((x) => normalizeSlug(x.id)),
   );
   return blogEntries.map((entry) => {
-    const slug = normalizeSlug(entry.slug);
+    const slug = normalizeSlug(entry.id);
     return {
       params: { slug },
       props: { entry },

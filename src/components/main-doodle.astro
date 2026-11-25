@@ -39,7 +39,7 @@ import "css-doodle";
     const doodle: null | (Element & { update(css?: string): void }) =
       document.querySelector("css-doodle");
     /* update styles and refresh */
-    doodle.update(`
+    doodle?.update(`
     @grid: 14 / var(--width) var(--height) noclip;
     @shape: hexagon;
     contain: none;

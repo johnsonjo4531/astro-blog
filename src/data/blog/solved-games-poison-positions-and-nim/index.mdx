@@ -54,9 +54,9 @@ P1 LOSES!
 
 Now if you want to try it yourself you can play here:
 
-import {BasicNimGame, getRandomIntInclusive} from "./BasicNimGame";
+import { NimGame, getRandomIntInclusive } from "./BasicNimGame";
 
-<BasicNimGame client:load min={1} max={4} n={getRandomIntInclusive(15, 24)} variant="loser-takes-last" />
+<NimGame client:load min={1} max={4} variant="loser-takes-last" />
 
 Now I'm about to give away the solution to this slightly simpler nim variant, but
 a few things to think about if you want to try and answer it yourself. The last thing you need to know
@@ -247,7 +247,7 @@ As an exercise to you I will leave you with two more games of nim to figure out 
 
 ## 1. Say we were playing the same game of nim, but the only difference is you take 1,2, or 3 stones per turn. Give answers to the following questions below
 
-<BasicNimGame client:load min={1} max={3} n={getRandomIntInclusive(15, 24)} variant="loser-takes-last" />
+<NimGame client:load min={1} max={3} variant="loser-takes-last" />
 
 Will the game end?
 
@@ -286,7 +286,7 @@ Yes now it is just the remainder of 1 when divided by 4.
 
 Feel free to play around with it for a bit:
 
-<BasicNimGame client:load min={1} max={4} n={getRandomIntInclusive(15, 24)} variant="winner-takes-last" />
+<NimGame client:load min={1} max={4} variant="winner-takes-last" />
 
 :::
 Well, it would make it so the first poison position would be 5 which means that anywhere where you start you turn

@@ -2,7 +2,7 @@
 
 In my spare time I like to learn programming and dabble in math 😝.  
 I love web development. I'm married to a beautiful, wonderful, and supportive wife.
-I studied and graduated in computer-science at Utah State University. I loved school and I love my day job. I am currently co-founding a startup.
+I studied and graduated in computer-science at Utah State University. I loved school and I love my day job.
 I'm a full stack web developer.
 
 ### Tech Stacks

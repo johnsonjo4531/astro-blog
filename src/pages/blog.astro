@@ -4,11 +4,12 @@ import { getCollection } from "astro:content";
 import Card from "../components/Card.astro";
 import Footer from "../components/Footer.astro";
 // Get all entries from a collection. Requires the name of the collection as an argument.
-const blogEntries = (await getCollection("blog", (x) => x.data.published)).sort((a, b) => (b?.data?.date?.getTime?.() ?? Math.MAX_SAFE_INTEGER) - (a?.data?.date?.getTime?.() ?? Math.MAX_SAFE_INTEGER));
+const blogEntries = (await getCollection("blog", (x) => x.data.published))
+  .sort((a, b) => (b?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER) - (a?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER));
 console.log(blogEntries);
 ---
 
-<BlogLayout title="Howdy!!">
+<BlogLayout title="John Johnson's blog">
   <div class="container">
     {blogEntries.map((blogPostEntry) => <Card blogPost={blogPostEntry} />)}
   </div>

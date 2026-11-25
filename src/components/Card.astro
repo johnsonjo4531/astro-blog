@@ -21,7 +21,7 @@ const { blogPost } = Astro.props;
     )
   }
   <div class="highlighted-card-section"><MarkdownWithMath content={blogPost.data.description}/></div>
-  <a href={`/blog/${blogPost.slug}`}></a>
+  <a href={`/blog/${blogPost.id}`}></a>
 </section>
 
 <style>

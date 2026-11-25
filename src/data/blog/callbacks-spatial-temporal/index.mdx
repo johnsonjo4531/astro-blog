@@ -44,7 +44,7 @@ Which we'll be shown by example in the rest of this post.
 It's Singular, because it is only called once. It's also spatial, because the data that is sent into the callback (which is technically nothing/undefined)
 is already there when the function is called (that would make it vacuosly spatial, but I couldn't think of a more fitting example off the top of my head haha).
 
-```js codesandbox=vanilla
+```js stackblitz
 /* This function asserts */
 function assertCBThrows(cb, message) {
   let thrown = false;
@@ -74,7 +74,7 @@ This is a pretty common use case for Array.prototype methods such as good old
 Notice this map's callback is called for each element in the array (Plural),
 and also called on only elements currently in memory (Spatial)
 
-```js codesandbox=vanilla
+```js stackblitz
 // This is not production ready code and is for illustrative purposes
 function map(arr, cb) {
   const mappedItems = [];
@@ -101,7 +101,7 @@ with promises much simpler in this use case.
 Notice this calls setTimeout (Temporal)
 and is also only ever called one time (Singular)
 
-```js codesandbox=vanilla
+```js stackblitz
 // Version 3.0. Better than the last two non-existent versions!
 function sleep3000(cb) {
   setTimeout(() => {
@@ -126,7 +126,7 @@ and manipulated according to your liking.
 
 (I have no idea why I over-complicated this last example, but anyways the main function is `on` the rest is just utility stuff)
 
-```js codesandbox=vanilla
+```js stackblitz
 document.body.style.margin = 0;
 function on(els, event, cb) {
   for (const el of els) {

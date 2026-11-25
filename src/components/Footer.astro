@@ -12,16 +12,15 @@ const { avatarSize = "large" } = Astro.props;
 <footer>
   <div class="container">
     <section>
-      <h1 class="text-center text-gradient">Jigs' Blog</h1>
+      <h1 class="text-center text-gradient">John Johnson's Blog</h1>
       <h2 class="text-center">My name is John Johnson.</h2>
-      <h3 class="text-center">
-        But my friends call me <span class="text-opposite-gradient">Jigs!</span>
-      </h3>
       <Avatar avatarSize={avatarSize} />
       <h4>Would you like to Read More:</h4>
-      <LinkButton to="/blog">Posts</LinkButton>
-      <LinkButton to="/">About Me</LinkButton>
-      <h4>Would you like to see some of my:</h4>
+      <div class="button-row">
+        <LinkButton to="/blog">Posts</LinkButton>
+        <LinkButton to="/">About Me</LinkButton>
+      </div>
+      <h4>Would you like to see some:</h4>
       <LinkButton to="/experiments">Experiments</LinkButton>
     </section>
   </div>
@@ -36,5 +35,11 @@ const { avatarSize = "large" } = Astro.props;
     margin: 0 auto;
     width: fit-content;
     padding: 1.7em;
+  }
+  .button-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.7em;
   }
 </style>

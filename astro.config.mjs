@@ -1,7 +1,6 @@
 import { defineConfig } from "astro/config";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
-import codesandbox from "remark-codesandbox";
 import yaml from "@rollup/plugin-yaml";
 import mdx from "@astrojs/mdx";
 import remarkDirective from "remark-directive";
@@ -13,6 +12,8 @@ import remarkRehype from "remark-rehype";
 import { fromMarkdown } from "mdast-util-from-markdown";
 import { toHtml } from "hast-util-to-html";
 import { toHast } from "mdast-util-to-hast";
+import { unified } from "@astrojs/markdown-remark";
+import { remarkStackblitz } from "./remark-stackblitz.js";
 
 function getExperiment(name) {
   return `experiments-static/${"" + name}`;
@@ -63,27 +64,13 @@ export function remarkSpoiler() {
 
 // https://astro.build/config
 export default defineConfig({
-  // markdown: {
-  //   remarkPlugins: [
-  //     remarkMath,
-  //     [
-  //       codesandbox,
-  //       {
-  //         mode: "iframe",
-  //         style: {
-  //           height: "700px",
-  //         },
-  //       },
-  //     ],
-  //   ],
-  //   rehypePlugins: [rehypeKatex],
-  // },
-  integrations: [
-    mdx({
+  markdown: {
+    processor: unified({
       remarkPlugins: [
         remarkMath,
         remarkDirective,
         remarkSpoiler,
+        remarkStackblitz,
         // [
         //   remarkSpoiler,
         //   {
@@ -112,6 +99,21 @@ export default defineConfig({
         wrap: true,
       },
     }),
-    react(),
-  ],
+  },
+  // markdown: {
+  //   remarkPlugins: [
+  //     remarkMath,
+  //     [
+  //       codesandbox,
+  //       {
+  //         mode: "iframe",
+  //         style: {
+  //           height: "700px",
+  //         },
+  //       },
+  //     ],
+  //   ],
+  //   rehypePlugins: [rehypeKatex],
+  // },
+  integrations: [react(), mdx()],
 });

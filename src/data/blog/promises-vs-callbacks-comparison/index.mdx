@@ -37,7 +37,7 @@ than promises. So, this is to say that pretty much Promises are kind of a specia
 case of a callback pattern. In fact with your keen eyes you may have noticed that
 all promises use callbacks in the first place.
 
-So, why even use promises at all if they are in the whole less powerful? Well, 
+So, why even use promises at all if they are in the whole less powerful? Well,
 in software engineering having a smaller API surface and a smaller range of
 possibilities believe it or not is actually a good thing for the most part.
 Why? Because, you can make more guarantees about your program. You can also
@@ -57,8 +57,6 @@ Reading things like [Kriskowal's General Theory of Reactivity (GTOR)](https://gi
 
 I have an overview of how callbacks fulfill all of these axes or atleast can be used to handle all of them in my post [Callbacks as handling both Spatial and Temporal as well as Singular and Plural Axes](./callbacks-spatial-temporal-and-singular-plural)
 
-
-
 1. A promise always has a .then that accepts a callback function.
 2. A promise always has a .catch that accepts a callback function
    and acts like a `catch` block from a `try`/`catch`.
@@ -77,7 +75,7 @@ I have an overview of how callbacks fulfill all of these axes or atleast can be 
 `catch` methods and error handling with Promises is probably its biggest
 advantage over callbacks. So, how do you handle errors in callbacks.
 
-```js codesandbox=vanilla
+```js stackblitz
 function myCallbackTakingFunction(cb) {
   setTimeout(cb, 3000);
 }
@@ -87,14 +85,14 @@ function myCallbackTakingFunction(cb) {
 
 You have utilities builtin to JavaScript at your disposal when working with promises which at the moment are:
 
-### Promise.all:
+### Promise.all
 
 `Promise.all` allows you to await several Promises concurrently.
 Notice how this means the below code executes in the time
 of the longest timeout and not the addition of all the timeouts:
 
-```js codesandbox=vanilla
-const timeout = ms => new Promise(res => setTimeout(res, ms));
+```js stackblitz
+const timeout = (ms) => new Promise((res) => setTimeout(res, ms));
 (async () => {
   const time = Date.now();
   await Promise.all([timeout(1000), timeout(3000), timeout(2500)]);
@@ -105,8 +103,8 @@ const timeout = ms => new Promise(res => setTimeout(res, ms));
 Which is as opposed to something like the following which runs sequentially. Notice
 how the time this takes to complete is the sum of all timeouts.
 
-```js codesandbox=vanilla
-const timeout = ms => new Promise(res => setTimeout(res, ms));
+```js stackblitz
+const timeout = (ms) => new Promise((res) => setTimeout(res, ms));
 (async () => {
   const time = Date.now();
   await timeout(1000);

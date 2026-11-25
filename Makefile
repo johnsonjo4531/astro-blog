@@ -1,5 +1,5 @@
-dev: node_modules
-	npm run dev
+dev:
+	npm i && npm run dev
 
 node_modules:
 	npm i

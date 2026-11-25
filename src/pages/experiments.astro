@@ -7,7 +7,7 @@ import ExperimentCard from "../components/ExperimentCard.astro";
 const experiments = await getCollection("experiment", (x) => x);
 ---
 
-<BlogLayout title="Howdy!!">
+<BlogLayout title="Experiments">
   <div class="container">
     {
       experiments.map((experiment) => (
