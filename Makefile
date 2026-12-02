@@ -11,10 +11,10 @@ vibe:
 	$(MAKE) vibe_code
 
 vibe_code:
-	$(MAKE) opencode_cli_jai
+	$(MAKE) opencode_web_jai
 
 opencode_web_jai:
-	jai -j opencode opencode web --hostname 0.0.0.0
+	jai -j opencode opencode serve --hostname 0.0.0.0
 
 opencode_cli_jai:
 	jai -j opencode opencode
