@@ -64,6 +64,9 @@ export function remarkSpoiler() {
 
 // https://astro.build/config
 export default defineConfig({
+  server: {
+    allowedHosts: ["framework"],
+  },
   markdown: {
     processor: unified({
       remarkPlugins: [

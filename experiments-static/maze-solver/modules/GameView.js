@@ -1,4 +1,7 @@
-window.GameView = (function (showUnshowRenderer, MazeGame, $$) {
+import { ViewUtils } from './ViewUtils.js';
+import { MazeGame } from './MazeGame.js';
+import { $$ } from './$$.js';
+export const GameView = (function (showUnshowRenderer, MazeGame, $$) {
   return function (ViewSwitcher, view) {
     var view = showUnshowRenderer(view);
 

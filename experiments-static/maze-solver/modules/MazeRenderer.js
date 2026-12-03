@@ -1,4 +1,4 @@
-window.MazeRenderer = (function (GameOverRenderer) {
+export const MazeRenderer = (function () {
 
   var dirAddition = {
     n: {

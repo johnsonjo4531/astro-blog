@@ -6,11 +6,13 @@
   "scripts": {
     "dev": "npm run build && astro dev",
     "start": "astro dev",
-    "build": "npm run build:vite && npm run build:astro",
+    "build": "npm run build:experiments && npm run build:astro && npm run build:integrate",
+    "build:experiments": "vite build",
     "build:astro": "astro build",
+    "build:integrate": "node scripts/integrate-experiments.mjs",
+    "build:vite": "npm run build:experiments",
     "preview": "astro preview",
-    "astro": "astro",
-    "build:vite": "vite build"
+    "astro": "astro"
   },
   "engines": {
     "node": ">=v24.21.0"

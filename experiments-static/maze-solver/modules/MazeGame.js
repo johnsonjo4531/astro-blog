@@ -1,4 +1,9 @@
-window.MazeGame = (function (Maze, MazeRenderer, GameState) {
+import { Maze } from './Maze.js';
+import { MazeRenderer } from './MazeRenderer.js';
+import { GameState } from './GameState.js';
+import { KeyCommands } from './KeyCommands.js';
+
+export const MazeGame = (function (Maze, MazeRenderer, GameState) {
   
   var maze = null;
   var canvas = document.getElementById('maze');

@@ -1,4 +1,4 @@
-window.ScoreBoard = (function () {
+export const ScoreBoard = (function () {
   var entityMap = {
     '&': '&amp;',
     '<': '&lt;',

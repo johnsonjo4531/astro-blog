@@ -1,4 +1,4 @@
-window.ClassUtils = (function () {
+export const ClassUtils = (function () {
   function setNonConfigurable (configurableKeys, props) {
     // the below mutates props
     for(var key of configurableKeys) {

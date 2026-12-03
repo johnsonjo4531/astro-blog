@@ -9,4 +9,3 @@ description: >
   game dev class just to talk about mazes and how we could use different algorithms to do
   things such as generating procedurally a 2D over-world map which always has certain properties
   that different maze algorithms have such as always having a path between two points.
-    

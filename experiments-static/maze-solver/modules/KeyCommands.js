@@ -1,4 +1,4 @@
-window.KeyCommands = function (gameState, eventQueue) {
+export function KeyCommands(gameState, eventQueue) {
   var moveNorth = () => eventQueue.push(() => gameState.doCommand('move', 'n'));
   var moveSouth = () => eventQueue.push(() => gameState.doCommand('move', 's'));
   var moveWest = () => eventQueue.push(() => gameState.doCommand('move', 'w'));

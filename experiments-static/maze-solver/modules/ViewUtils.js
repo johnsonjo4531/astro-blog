@@ -1,4 +1,4 @@
-window.ViewUtils = (function () {
+export const ViewUtils = (function () {
   function showUnshowRenderer (selector) {
     return {
       render () {

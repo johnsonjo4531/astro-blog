@@ -1,4 +1,4 @@
-window.ViewSwitcher = function (getViews) {
+export function ViewSwitcher(getViews) {
   var currentView = null;
   var that = {
     setView (key,...args) {

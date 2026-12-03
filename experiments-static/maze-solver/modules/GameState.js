@@ -1,4 +1,4 @@
-window.GameState = function (maze,
+export function GameState(maze,
   {
     onGameOver = (gameState) => {},
     onScoreUpdate = (score) => {},

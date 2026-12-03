@@ -9,7 +9,13 @@ const entries = Object.fromEntries(
 
 export default defineConfig({
   root: ".",
+  server: {
+    allowedHosts: ["framework"],
+  },
+  base: "./",
+  publicDir: false,
   build: {
+    outDir: ".generated",
     rollupOptions: {
       input: entries, // Record<string, string>
     },

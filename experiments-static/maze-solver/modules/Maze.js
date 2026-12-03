@@ -1,4 +1,6 @@
-window.Maze = (function (cUtils) {
+import { ClassUtils } from './ClassUtils.js';
+
+export const Maze = (function (cUtils) {
   var oppositeDirection = {
     'n': 's',
     'e': 'w',

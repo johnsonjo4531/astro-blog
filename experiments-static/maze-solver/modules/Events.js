@@ -1,4 +1,6 @@
-window.Events = (function ($$) {
+import { $$ } from './$$.js';
+
+export const Events = (function ($$) {
   function on (selector, event, cb) {
     $$(selector).forEach(function (el) {
       el.addEventListener(event, cb);

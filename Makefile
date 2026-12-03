@@ -5,7 +5,7 @@ node_modules:
 	npm i
 
 dev-host:
-	npm run dev -- --host
+	npm run dev -- --host 0.0.0.0
 
 vibe:
 	$(MAKE) vibe_code

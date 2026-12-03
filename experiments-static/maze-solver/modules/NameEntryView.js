@@ -1,4 +1,8 @@
-window.NameEntryView = (function (ScoreBoard, showUnshowRenderer, $$, Events) {
+import { ScoreBoard } from './ScoreBoard.js';
+import { ViewUtils } from './ViewUtils.js';
+import { $$ } from './$$.js';
+import { Events } from './Events.js';
+export const NameEntryView = (function (ScoreBoard, showUnshowRenderer, $$, Events) {
   return function (ViewSwitcher, view) {
     var view = showUnshowRenderer(view);
 

@@ -1,4 +1,7 @@
-window.GameOverView = (function (ScoreBoard, showUnshowRenderer, $$) {
+import { ScoreBoard } from './ScoreBoard.js';
+import { ViewUtils } from './ViewUtils.js';
+import { $$ } from './$$.js';
+export const GameOverView = (function (ScoreBoard, showUnshowRenderer, $$) {
   return function (ViewSwitcher, view) {
     var view = showUnshowRenderer(view);
 

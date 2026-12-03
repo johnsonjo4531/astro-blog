@@ -1,3 +1,12 @@
+import { ViewSwitcher } from './modules/ViewSwitcher.js';
+import { GameView } from './modules/GameView.js';
+import { GameOverView } from './modules/GameOverView.js';
+import { NameEntryView } from './modules/NameEntryView.js';
+import { ScoreBoard } from './modules/ScoreBoard.js';
+import { ViewUtils } from './modules/ViewUtils.js';
+import { Events } from './modules/Events.js';
+import { $$ } from './modules/$$.js';
+
 (function (ViewSwitcher, GameView, GameOverView, NameEntryView, ScoreBoard, showUnshowRenderer, Events, $$) {
 
   var viewSwitcher = ViewSwitcher(that => ({
