@@ -2,8 +2,16 @@
 dist/
 .generated/
 
+# verification/scratch screenshots (keep the art direction references)
+screenshots/*
+!screenshots/art_direction_*.png
+
+# scratch commit-message bookkeeping
+CURRENT_COMMIT_MESSAGE.md
+
 # generated types
 .astro/
+.playwright-mcp/
 
 # dependencies
 node_modules/

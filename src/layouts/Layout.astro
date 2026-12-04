@@ -161,7 +161,12 @@ const { title, description } = Astro.props;
   .container {
     max-width: var(--maxw);
     margin: 0 auto;
-    padding: 0 24px;
+    /* padding-inline, not the `padding` shorthand: elements combining
+       .container with post.css classes (.post-banner-inner, .post-body)
+       set their own vertical padding, and the shorthand would zero it —
+       with the effect depending on stylesheet load order (dev vs prod
+       emit CSS in different orders). */
+    padding-inline: 24px;
   }
 
   /* buttons */

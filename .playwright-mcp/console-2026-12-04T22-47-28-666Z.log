@@ -1,7 +1,0 @@
-[      97ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4322/node_modules/.vite/deps/client-DkYl0en9.js?v=45169c16:13245
-[   46535ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:4322/node_modules/.vite/deps/react.js?v=2dc858ca:1
-[   46536ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:4322/node_modules/.vite/deps/react-dom_client.js?v=2dc858ca:1
-[   46536ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:4322/node_modules/.vite/deps/@fortawesome_react-fontawesome.js?v=bfe63afe:1
-[   46536ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:4322/node_modules/.vite/deps/@fortawesome_free-solid-svg-icons.js?v=3d5a0f4f:1
-[   46536ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:4322/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=2dc858ca:1
-[   46647ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4322/node_modules/.vite/deps/client-DkYl0en9.js?v=be6e2b5d:13245
