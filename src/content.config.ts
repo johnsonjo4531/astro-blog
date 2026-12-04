@@ -17,17 +17,18 @@ const blogCollection = defineCollection({
 
 const experimentCollection = defineCollection({
   loader: glob({
-    pattern: "**/[^_]*.{yaml,yml}",
+    pattern: "**/[^_]*.{yaml,yml,md}",
     base: "./src/data/experiment",
   }),
   schema: z.object({
     title: z.string(),
-    type: z.string(),
+    aiUse: z.string(),
     contentSlug: z.string(),
     description: z.string(),
     timetext: z.string(),
     href: z.string(),
     image: z.string().optional(),
+    tags: z.array(z.string()),
   }),
 });
 // 3. Export a single `collections` object to register your collection(s)

@@ -1,0 +1,56 @@
+- generic [active] [ref=f199e1]:
+  - banner [ref=f199e3]:
+    - generic [ref=f199e4]:
+      - link "John Johnson's blog - home" [ref=f199e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f199e8]:
+        - link "About" [ref=f199e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f199e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f199e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f199e12]:
+        - button "Search articles" [ref=f199e68] [cursor=pointer]
+        - button "Switch to dark mode" [ref=f199e13] [cursor=pointer]
+  - main [ref=f199e16]:
+    - generic [ref=f199e20]:
+      - generic [ref=f199e21]: Hi, I'm
+      - heading "John Johnson II" [level=1] [ref=f199e22]
+      - paragraph [ref=f199e23]: Software Engineer. Builder. Lifelong Learner.
+      - paragraph [ref=f199e24]: I'm a software engineer who loves building useful things, exploring new technologies, and learning something new every day. This is where I share my thoughts, projects, and journey.
+      - generic [ref=f199e25]:
+        - link "Read My Blog" [ref=f199e26] [cursor=pointer]:
+          - /url: /blog
+        - link "View My Work" [ref=f199e29] [cursor=pointer]:
+          - /url: /experiments
+    - region "About" [ref=f199e30]:
+      - generic [ref=f199e31]:
+        - heading "Build" [level=3] [ref=f199e34]
+        - paragraph [ref=f199e35]: Turn ideas into reliable, well-crafted software.
+      - generic [ref=f199e36]:
+        - heading "Learn" [level=3] [ref=f199e39]
+        - paragraph [ref=f199e40]: Stay curious. Keep improving.
+      - generic [ref=f199e41]:
+        - heading "Share" [level=3] [ref=f199e44]
+        - paragraph [ref=f199e45]: Write, document, help others.
+      - generic [ref=f199e46]:
+        - heading "Explore" [level=3] [ref=f199e49]
+        - paragraph [ref=f199e50]: Technology, math, creative projects, and more.
+  - contentinfo [ref=f199e51]:
+    - generic [ref=f199e52]:
+      - link "Back to home" [ref=f199e53] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f199e56]: John Johnson's Blog
+      - navigation "Footer" [ref=f199e57]:
+        - link "About" [ref=f199e58] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f199e59] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f199e60] [cursor=pointer]:
+          - /url: /experiments
+  - generic [ref=f199e61]:
+    - status [ref=f199e62]
+    - status [ref=f199e63]
+    - status [ref=f199e64]
+    - status [ref=f199e65]

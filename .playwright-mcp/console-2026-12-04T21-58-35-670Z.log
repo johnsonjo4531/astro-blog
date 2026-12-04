@@ -1,0 +1,16 @@
+[      32ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[    7257ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:4322/@vite/client:1824
+[    9810ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[    9864ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[    9912ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   16448ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   16495ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   19386ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   19433ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   29697ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   29751ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   29800ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   37784ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   37832ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4322/experiments/sudoku-react/writeup:1
+[   49926ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:4322/@vite/client:1824
+[   52173ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4322/node_modules/.vite/deps/client-DkYl0en9.js?v=80ba3559:13245

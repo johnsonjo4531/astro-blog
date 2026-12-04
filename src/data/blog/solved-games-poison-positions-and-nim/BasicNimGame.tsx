@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { JsxElement } from "typescript";
+import "./BasicNimGame.css";
 
 type GameSettings = {
   variant: "winner-takes-last" | "loser-takes-last";
@@ -118,6 +118,28 @@ function useSlowDisplayChoices() {
   ] as const;
 }
 
+/** Display-only: renders `count` stones as circles, grouped the same way the
+ * original text display spaced them (a gap every `groupSize` stones). */
+function Stones({ count, groupSize }: { count: number; groupSize: number }) {
+  const groups: number[][] = [];
+  for (let i = 0; i < count; i++) {
+    const g = Math.floor(i / groupSize);
+    if (!groups[g]) groups[g] = [];
+    groups[g].push(i);
+  }
+  return (
+    <div className="nim-stones" aria-hidden="true">
+      {groups.map((group, gi) => (
+        <span className="nim-stone-group" key={gi}>
+          {group.map((i) => (
+            <span className="nim-stone" key={i} />
+          ))}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
   const [n, setN] = useState(initN);
   const [choices, displayChoices, status, setChoices, setDisplayChoices] =
@@ -135,62 +157,78 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
     n: finalN,
   });
 
+  const groupSize = compute2RoundOptimalLoss({ min, max });
+  // The user wins when the taker of the last o is NOT the winner-by-taking:
+  // in "winner-takes-last" the taker wins, in "loser-takes-last" the taker loses.
+  const userWon = (taker: "user" | "computer") =>
+    variant === "loser-takes-last" ? taker === "computer" : taker === "user";
+
   return (
-    <div>
-      <pre className="astro-code nord">
-        Goal:{" "}
-        {variant === "winner-takes-last"
-          ? "Take the final o"
-          : "Make the other player take the last o"}
-        <br />
-        Rules: You can take anywhere from {min}-{max} o's
-        <pre key={n}>
-          {new Array(n)
-            .fill("o")
-            .reduce((acc, o, i) =>
-              i % compute2RoundOptimalLoss({ min, max }) != 0
-                ? acc + o
-                : acc + " " + o,
-            )}{" "}
-          (START)
-        </pre>
+    <div className="nim-game">
+      <div className="nim-meta">
+        <span className="nim-meta-item">
+          <span className="nim-meta-label">Goal</span>
+          {variant === "winner-takes-last"
+            ? "Take the final o"
+            : "Make the other player take the last o"}
+        </span>
+        <span className="nim-meta-item">
+          <span className="nim-meta-label">Rules</span>
+          Take {min}&ndash;{max} per turn
+        </span>
+      </div>
+
+      <div className="nim-board">
+        <div className="nim-board-row">
+          <Stones count={n} groupSize={groupSize} />
+          <span className="nim-board-tag">Start</span>
+        </div>
         {
           displayChoices.reduce<{ el: React.ReactElement[]; n: number }>(
             ({ el, n }, choice) => ({
               el: [
                 ...el,
                 n - choice.take <= 0 ? (
-                  <div key={0}>
+                  <div
+                    key={`end-${el.length}`}
+                    className={`nim-result ${
+                      userWon(choice.user_type)
+                        ? "nim-result--win"
+                        : "nim-result--lose"
+                    }`}
+                    role="status"
+                  >
                     <div>
-                      (
-                      {choice.user_type === "computer" ? "The computer" : "You"}{" "}
-                      took the last item)
+                      {choice.user_type === "computer"
+                        ? "The computer"
+                        : "You"}{" "}
+                      took the last o.{" "}
+                      {userWon(choice.user_type) ? "You win!" : "Computer wins!"}
                     </div>
-                    <div>
-                      {variant === "loser-takes-last"
-                        ? choice.user_type === "computer"
-                          ? "YOU WIN! (because the computer took the last item)"
-                          : "Computer Wins! (because you took the last item)"
-                        : choice.user_type === "computer"
-                          ? "Computer Wins! (because the computer took the last item)"
-                          : "YOU WIN! (because you took the last item)"}
+                    <div className="nim-result-note">
+                      {choice.user_type === "computer"
+                        ? "because the computer took the last item"
+                        : "because you took the last item"}
                     </div>
                   </div>
                 ) : (
-                  <pre key={n - choice.take}>
-                    {new Array(n - choice.take)
-                      .fill("o")
-                      .reduce((acc, o, i) =>
-                        i % compute2RoundOptimalLoss({ min, max }) != 0
-                          ? acc + o
-                          : acc + " " + o,
-                      )}{" "}
-                    {choice.user_type === "user"
-                      ? "(USER WENT TAKING"
-                      : "(COMPUTER WENT TAKING"}{" "}
-                    {choice.take}
-                    {")"}
-                  </pre>
+                  <div key={`turn-${el.length}`} className="nim-turn">
+                    <div className="nim-turn-label">
+                      <span
+                        className={
+                          choice.user_type === "user"
+                            ? "nim-player nim-player--you"
+                            : "nim-player"
+                        }
+                      >
+                        {choice.user_type === "computer"
+                          ? "Computer"
+                          : "You"}
+                      </span>
+                      took {choice.take}
+                    </div>
+                    <Stones count={n - choice.take} groupSize={groupSize} />
+                  </div>
                 ),
               ],
               n: n - choice.take,
@@ -198,12 +236,17 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
             { el: [] as React.ReactElement[], n },
           ).el
         }
-        {finalN > 0 &&
-          (displayChoices.at(-1)?.user_type === "computer" || status === "idle"
-            ? "(WAITING FOR USER TURN...)"
-            : "(WAITING FOR COMPUTER TURN...)")}
-      </pre>
+        {finalN > 0 && (
+          <div className="nim-status" role="status">
+            {displayChoices.at(-1)?.user_type === "computer" ||
+            status === "idle"
+              ? "Waiting for your turn"
+              : "Computer is thinking"}
+          </div>
+        )}
+      </div>
       <form
+        className="nim-form"
         action={(formData) => {
           const take = parseInt(formData.get("pick-number"), 10);
           if (take >= min && take <= max) {
@@ -225,7 +268,8 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
       >
         <input
           ref={inputRef}
-          placeholder="Input a number"
+          className="nim-input"
+          placeholder="How many?"
           name="pick-number"
           type="number"
           value={takeStones || ""}
@@ -241,9 +285,12 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
             }
           }}
         />
-        <button>Take {takeStones} Stones</button>
+        <button className="nim-btn nim-btn-primary">
+          Take {takeStones}
+        </button>
         <button
           type="button"
+          className="nim-btn nim-btn-outline"
           onClick={() => {
             setChoices([]);
             setDisplayChoices([]);

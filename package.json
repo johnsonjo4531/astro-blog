@@ -32,6 +32,7 @@
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.8",
     "astro": "^7.4.13",
+    "astro-pagefind": "^2.0.1",
     "css-doodle": "^0.37.3",
     "katex": "^0.16.22",
     "process": "^0.11.10",

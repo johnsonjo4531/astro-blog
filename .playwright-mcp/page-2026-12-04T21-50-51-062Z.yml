@@ -1,0 +1,46 @@
+- generic [active] [ref=f126e1]:
+  - banner [ref=f126e3]:
+    - generic [ref=f126e4]:
+      - link "John Johnson's blog - home" [ref=f126e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f126e8]:
+        - link "About" [ref=f126e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f126e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f126e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f126e12]:
+        - link "Search articles" [ref=f126e13] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f126e16] [cursor=pointer]
+  - main [ref=f126e19]:
+    - article [ref=f126e20]:
+      - generic [ref=f126e24]:
+        - link "Back to Portfolio" [ref=f126e25] [cursor=pointer]:
+          - /url: /experiments
+        - generic [ref=f126e28]: AI-Rewritten
+        - heading "Sudoku Solver (React Redo)" [level=1] [ref=f126e30]
+        - generic [ref=f126e31]:
+          - generic [ref=f126e32]: A 2026 redesign of my CS course project
+          - generic [ref=f126e35]: 1 min read
+        - link "View Project" [ref=f126e38] [cursor=pointer]:
+          - /url: /experiments/sudoku-react/
+      - generic [ref=f126e44]:
+        - paragraph [ref=f126e45]: A modern React redo of my original Sudoku solver UI, running on the same Dancing Links engine (Knuth’s Algorithm X for exact cover) I wrote for the first version. Two-column dashboard with the puzzle input on the left and results on the right, solution tabs for puzzles with more than one answer, file loading, and per-strategy solver statistics.
+        - generic [ref=f126e46]:
+          - paragraph [ref=f126e47]: Want to try it yourself?
+          - link "View Project" [ref=f126e48] [cursor=pointer]:
+            - /url: /experiments/sudoku-react/
+  - contentinfo [ref=f126e53]:
+    - generic [ref=f126e54]:
+      - link "Back to home" [ref=f126e55] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f126e58]: John Johnson's Blog
+      - navigation "Footer" [ref=f126e59]:
+        - link "Blog" [ref=f126e60] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f126e61] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f126e62] [cursor=pointer]:
+          - /url: /#about

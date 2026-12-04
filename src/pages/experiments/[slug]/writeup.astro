@@ -1,0 +1,241 @@
+---
+import BlogLayout from "../../../layouts/BlogLayout.astro";
+import "katex/dist/katex.min.css";
+import { getCollection, render } from "astro:content";
+import Spoiler from "../../../components/Spoiler.astro";
+import FaIcon from "../../../components/FaIcon.astro";
+import {
+  faArrowLeft,
+  faArrowRight,
+  faGamepad,
+} from "@fortawesome/free-solid-svg-icons";
+import {
+  faCalendarDays as faCalendarDaysRegular,
+  faClock as faClockRegular,
+} from "@fortawesome/free-regular-svg-icons";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import { fallbackImage } from "../../../lib/paths";
+import "../../../components/hydrate-stackblitz.ts";
+import "../../../styles/post.css";
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+
+// Generate a writeup page for every experiment in the collection.
+export async function getStaticPaths() {
+  const experiments = await getCollection("experiment");
+  return experiments.map((entry) => {
+    return {
+      params: { slug: entry.id },
+      props: { entry },
+    };
+  });
+}
+
+const components = {
+  spoiler: Spoiler,
+};
+
+const { title, description, aiUse, href, image, timetext, tags } = entry.data;
+const external = href.startsWith("http");
+const badgeIcon = external ? faGithub : faGamepad;
+const words = (entry.body ?? "").split(/\s+/).filter(Boolean).length;
+const minutes = Math.max(1, Math.round(words / 200));
+const heroImage = image || fallbackImage(entry.id);
+const aiLabel = aiUse
+  .split("-")
+  .map((w) => (w === "ai" ? "AI" : w.charAt(0).toUpperCase() + w.slice(1)))
+  .join("-");
+
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+// Match the blog post TOC behavior: strip manual numbering, renumber h2s.
+let headingNumber = 0;
+const tocItems = toc.map((h) => ({
+  ...h,
+  text: h.text.replace(/^\s*\d+[.)]\s*/, "").trim(),
+  number: h.depth === 2 ? ++headingNumber : null,
+}));
+---
+
+<BlogLayout title={title} description={description}>
+  <article>
+    <header class="post-banner">
+      <div class="post-banner-photo" aria-hidden="true">
+        <img src={heroImage} alt="" />
+      </div>
+      <div class="container post-banner-inner">
+        <div class="post-banner-copy">
+          <a class="back-link" href="/experiments">
+            <FaIcon icon={faArrowLeft} />
+            Back to Portfolio
+          </a>
+
+          <div class="post-pills">
+            <span class={`chip chip-${aiUse}`}>{aiLabel}</span>
+          </div>
+          <h1 class="post-title">{title}</h1>
+
+          <div class="post-meta">
+            <span class="post-meta-item">
+              <FaIcon icon={faCalendarDaysRegular} />
+              {timetext}
+            </span>
+            <span class="post-meta-item">
+              <FaIcon icon={faClockRegular} />
+              {minutes} min read
+            </span>
+            <span class="post-meta-tags">
+              {tags.map((tag) => <span class="meta-chip">{tag}</span>)}
+            </span>
+          </div>
+
+          <a
+            class="view-project-btn"
+            href={href}
+            target={external ? "_blank" : undefined}
+            rel={external ? "noopener noreferrer" : undefined}
+          >
+            <FaIcon icon={badgeIcon} />
+            View Project
+            <FaIcon icon={faArrowRight} />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div
+      class={
+        tocItems.length > 0
+          ? "post-body container post-body-with-toc"
+          : "post-body container"
+      }
+    >
+      {
+        tocItems.length > 0 && (
+          <aside class="toc" aria-label="Table of contents">
+            <p class="toc-title">Table of Contents</p>
+            <ol class="toc-list">
+              {tocItems.map((item) => (
+                <li class={item.number === null ? "toc-h3" : undefined}>
+                  <a class="toc-link" href={`#${item.slug}`}>
+                    {item.number === null ? null : `${item.number}. `}
+                    {item.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </aside>
+        )
+      }
+      <div class="prose">
+        <Content components={components} />
+
+        <div class="post-cta">
+          <p class="post-cta-text">
+            {external ? "See the code on GitHub:" : "Want to try it yourself?"}
+          </p>
+          <a
+            class="view-project-btn"
+            href={href}
+            target={external ? "_blank" : undefined}
+            rel={external ? "noopener noreferrer" : undefined}
+          >
+            <FaIcon icon={badgeIcon} />
+            View Project
+            <FaIcon icon={faArrowRight} />
+          </a>
+        </div>
+      </div>
+    </div>
+  </article>
+</BlogLayout>
+
+<script>
+  const links = Array.from(
+    document.querySelectorAll<HTMLAnchorElement>(".toc-link")
+  );
+  const targets = links
+    .map((link) =>
+      document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    )
+    .filter((el): el is HTMLElement => el !== null);
+
+  function updateActive() {
+    // Keep the first entry highlighted while above the first heading.
+    let current = targets.length > 0 ? 0 : -1;
+    for (let i = 0; i < targets.length; i++) {
+      if (targets[i].getBoundingClientRect().top <= 110) current = i;
+    }
+    links.forEach((link, i) =>
+      link.classList.toggle("active", i === current)
+    );
+  }
+
+  document.addEventListener("scroll", updateActive, { passive: true });
+  updateActive();
+</script>
+
+<style>
+  /* AI-usage chip variants (same graduated fills as the portfolio cards). */
+  .chip-ai-assisted {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+    color: var(--accent);
+  }
+  .chip-ai-rewritten {
+    background: color-mix(in srgb, var(--accent) 30%, transparent);
+    color: var(--accent);
+  }
+  .chip-ai-written {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  :root[data-theme="dark"] .chip-ai-written {
+    color: #0d1611;
+  }
+
+  /* Prominent link to the live project. */
+  .view-project-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 1.3rem;
+    padding: 0.65rem 1.3rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.92rem;
+    transition: filter 0.15s ease;
+  }
+  .view-project-btn:hover {
+    filter: brightness(1.08);
+  }
+  :root[data-theme="dark"] .view-project-btn {
+    color: #0d1611;
+  }
+
+  /* Closing call-to-action card after the writeup. */
+  .post-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2.6rem;
+    padding: 1.25rem 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+  .post-cta-text {
+    margin: 0;
+    font-weight: 600;
+  }
+  .post-cta .view-project-btn {
+    margin-top: 0;
+    /* The CTA sits inside .prose, whose link style would underline it. */
+    text-decoration: none;
+  }
+</style>

@@ -14,6 +14,7 @@ import { toHtml } from "hast-util-to-html";
 import { toHast } from "mdast-util-to-hast";
 import { unified } from "@astrojs/markdown-remark";
 import { remarkStackblitz } from "./remark-stackblitz.js";
+import pagefind from "astro-pagefind";
 
 function getExperiment(name) {
   return `experiments-static/${"" + name}`;
@@ -125,5 +126,5 @@ export default defineConfig({
   //   ],
   //   rehypePlugins: [rehypeKatex],
   // },
-  integrations: [react(), mdx()],
+  integrations: [react(), mdx(), pagefind()],
 });

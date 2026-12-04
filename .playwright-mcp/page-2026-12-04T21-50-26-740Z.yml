@@ -1,0 +1,7 @@
+- generic [ref=f124e2]:
+  - heading "Maze" [level=1] [ref=f124e4]
+  - generic [ref=f124e6]:
+    - heading "Maze Game" [level=2] [ref=f124e7]
+    - button "Start Game" [ref=f124e8] [cursor=pointer]
+    - button "High Scores" [ref=f124e9] [cursor=pointer]
+    - button "Credits" [ref=f124e10] [cursor=pointer]

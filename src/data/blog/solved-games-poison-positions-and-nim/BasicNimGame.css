@@ -1,0 +1,232 @@
+/* Styling for the interactive Nim game island.
+   Uses the blog's global design tokens (Layout.astro) so it automatically
+   follows the site theme (light/dark). Prefixed with `nim-` to avoid clashes. */
+
+.nim-game {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.3rem 1.4rem 1.4rem;
+  margin: 1.6rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* goal / rules pills */
+.nim-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.nim-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.95rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.nim-meta-label {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.68rem;
+  color: var(--accent-soft-text);
+}
+
+/* board + turn history */
+.nim-board {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.nim-board-row,
+.nim-turn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.nim-turn {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.95rem;
+}
+.nim-turn-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.nim-player {
+  font-weight: 700;
+  font-size: 0.78rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+}
+.nim-player--you {
+  color: var(--accent-soft-text);
+  border-color: var(--accent);
+}
+.nim-board-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* stones (grouped like the original display: a gap every max+min stones) */
+.nim-stones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.nim-stone-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.nim-stone {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    var(--accent-strong),
+    var(--accent)
+  );
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.18);
+}
+
+/* win/lose banner */
+.nim-result {
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.nim-result--win {
+  background: var(--accent-soft);
+  color: var(--accent-soft-text);
+}
+.nim-result--lose {
+  background: rgba(200, 84, 58, 0.13);
+  color: #b64a30;
+}
+:root[data-theme="dark"] .nim-result--lose {
+  background: rgba(224, 133, 115, 0.14);
+  color: #f0a08c;
+}
+.nim-result-note {
+  font-weight: 500;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* waiting status */
+.nim-status {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.95rem;
+}
+.nim-status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: nim-pulse 1.2s ease-in-out infinite;
+}
+@keyframes nim-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nim-status::before {
+    animation: none;
+  }
+}
+
+/* controls */
+.nim-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.1rem;
+}
+.nim-input {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--text);
+  width: 130px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.nim-input:focus {
+  border-color: var(--accent);
+}
+.nim-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease, transform 0.2s ease;
+}
+.nim-btn:hover {
+  transform: translateY(-1px);
+}
+.nim-btn-primary {
+  background: var(--button-bg);
+  color: var(--button-text);
+}
+.nim-btn-primary:hover {
+  background: var(--button-hover);
+}
+.nim-btn-outline {
+  background: transparent;
+  color: var(--outline-text);
+  border-color: var(--outline-border);
+}
+.nim-btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

@@ -1,0 +1,82 @@
+- generic [active] [ref=f92e1]:
+  - banner [ref=f92e3]:
+    - generic [ref=f92e4]:
+      - link "John Johnson's blog - home" [ref=f92e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f92e8]:
+        - link "Home" [ref=f92e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f92e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f92e11] [cursor=pointer]:
+          - /url: /experiments
+        - link "About" [ref=f92e12] [cursor=pointer]:
+          - /url: /#about
+      - generic [ref=f92e13]:
+        - link "Search articles" [ref=f92e14] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to light mode" [ref=f92e125] [cursor=pointer]
+  - main [ref=f92e20]:
+    - generic [ref=f92e22]:
+      - generic [ref=f92e23]: Portfolio
+      - heading "My Work" [level=1] [ref=f92e24]
+      - paragraph [ref=f92e25]: A selection of projects, experiments, and contributions.
+    - group "Filter projects by AI usage" [ref=f92e26]:
+      - button "All" [ref=f92e27] [cursor=pointer]
+      - button "AI-Free" [ref=f92e28] [cursor=pointer]
+      - button "AI-Rewritten" [ref=f92e29] [cursor=pointer]
+    - generic [ref=f92e30]:
+      - article [ref=f92e31]:
+        - 'link "Brick Breaker (w/Audio) Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This brick breaker game was another Game Dev class project. I think we had a few weeks to work on each of these games in Game Dev. There''s not much to say about the program itself it''s just another brick-breaker clone. AI-Free" [ref=f92e32] [cursor=pointer]':
+          - /url: /experiments/brick-breaker/
+          - generic [ref=f92e37]:
+            - heading "Brick Breaker (w/Audio)" [level=2] [ref=f92e38]
+            - paragraph [ref=f92e39]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This brick breaker game was another Game Dev class project. I think we had a few weeks to work on each of these games in Game Dev. There's not much to say about the program itself it's just another brick-breaker clone."
+            - generic [ref=f92e40]: AI-Free
+      - article [ref=f92e45]:
+        - 'link "Canvax Chat Warning: There''s quite a few bugs in this one (can''t remember if I added the bugs after or not), but I built this project with some friends from University during a MLH competition at USU. It is a collaborative sketching app that uses a node server and socket.io. It was pretty fun to build, we started in the evening and I believe we went until the next evening when we finally stopped working on it. AI-Free" [ref=f92e46] [cursor=pointer]':
+          - /url: https://github.com/johnsonjo4531/CanvaxChat
+          - generic [ref=f92e51]:
+            - heading "Canvax Chat" [level=2] [ref=f92e52]
+            - paragraph [ref=f92e53]: "Warning: There's quite a few bugs in this one (can't remember if I added the bugs after or not), but I built this project with some friends from University during a MLH competition at USU. It is a collaborative sketching app that uses a node server and socket.io. It was pretty fun to build, we started in the evening and I believe we went until the next evening when we finally stopped working on it."
+            - generic [ref=f92e54]: AI-Free
+      - article [ref=f92e59]:
+        - link "Maze Solving This was a maze generating and solving game I made for my Game Development class. Jamis Buck the author of Mazes for Programmers and a Ruby on Rails contributor came to my game dev class just to talk about mazes and how we could use different algorithms to do things such as generating procedurally a 2D over-world map which always has certain properties that different maze algorithms have such as always having a path between two points. AI-Free" [ref=f92e60] [cursor=pointer]:
+          - /url: /experiments/maze-solver/
+          - generic [ref=f92e65]:
+            - heading "Maze Solving" [level=2] [ref=f92e66]
+            - paragraph [ref=f92e67]: This was a maze generating and solving game I made for my Game Development class. Jamis Buck the author of Mazes for Programmers and a Ruby on Rails contributor came to my game dev class just to talk about mazes and how we could use different algorithms to do things such as generating procedurally a 2D over-world map which always has certain properties that different maze algorithms have such as always having a path between two points.
+            - generic [ref=f92e68]: AI-Free
+      - article [ref=f92e73]:
+        - 'link "Snake Game (w/Audio) Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn''t know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic. AI-Free" [ref=f92e74] [cursor=pointer]':
+          - /url: /experiments/snake/
+          - generic [ref=f92e79]:
+            - heading "Snake Game (w/Audio)" [level=2] [ref=f92e80]
+            - paragraph [ref=f92e81]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn't know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic."
+            - generic [ref=f92e82]: AI-Free
+      - article [ref=f92e87]:
+        - link [ref=f92e88] [cursor=pointer]:
+          - /url: /experiments/sudoku/
+          - generic [ref=f92e93]:
+            - heading "Sudoku Solver" [level=2] [ref=f92e94]
+            - paragraph [ref=f92e95]: I used Knuth's algorithm X with Dancing Links. Algorithm X with Dancing Links is a fairly efficient educated brute forcing back-tracking algorithm that would let you solve a more general problem called the exact cover problem (other examples besides soduku include tiling a space with polyonimo (like pentominos) ). Dancing Links is the name of the data structure used, because what happens is you use a quadruply linked-list (think like a doubly-linked list forward and backwards that make a grid) and are able to hide and show nodes in the list as you traverse the exact-cover problem search space. The main benefit of creating and hiding nodes is saving memory operations like creation and deletion. The reason for the quadruply linked list is, if your search space (usually visualized by a matrix) is fairly sparse then the doubly linked list can save alot of space and also a lot of time taking them both from space and time per row from O(n) to O(m). Algorithm X is the algorithm that has to do with using dancing links to solve the exact cover problem. It took me several reads of Knuth's paper, and finally with much help which largely came from other sources I was able to understand it (Knuth uses some strange syntax for linked-list setting and lookup in my opinion). I finished each implementation in about two weeks total. One week was spent for the initial implementation and one week for the UI using things I was learning in Object Oriented (it was for an assignment in that class).
+            - generic [ref=f92e96]: AI-Free
+      - article [ref=f92e101]:
+        - link "Sudoku Solver (React Redo) A modern React redo of my original Sudoku solver UI, running on the same Dancing Links engine (Knuth's Algorithm X for exact cover) I wrote for the first version. Two-column dashboard with the puzzle input on the left and results on the right, solution tabs for puzzles with more than one answer, file loading, and per-strategy solver statistics. AI-Rewritten" [ref=f92e102] [cursor=pointer]:
+          - /url: /experiments/sudoku-react/
+          - generic [ref=f92e107]:
+            - heading "Sudoku Solver (React Redo)" [level=2] [ref=f92e108]
+            - paragraph [ref=f92e109]: A modern React redo of my original Sudoku solver UI, running on the same Dancing Links engine (Knuth's Algorithm X for exact cover) I wrote for the first version. Two-column dashboard with the puzzle input on the left and results on the right, solution tabs for puzzles with more than one answer, file loading, and per-strategy solver statistics.
+            - generic [ref=f92e110]: AI-Rewritten
+  - contentinfo [ref=f92e115]:
+    - generic [ref=f92e116]:
+      - link "Back to home" [ref=f92e117] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f92e120]: John Johnson's Blog
+      - navigation "Footer" [ref=f92e121]:
+        - link "Blog" [ref=f92e122] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f92e123] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f92e124] [cursor=pointer]:
+          - /url: /#about

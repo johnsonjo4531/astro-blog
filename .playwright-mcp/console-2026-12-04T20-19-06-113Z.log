@@ -1,0 +1,9 @@
+[      22ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css:1
+[      22ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://code.jquery.com/jquery-3.2.1.slim.min.js:1
+[      22ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js:1
+[      22ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js:1
+[      42ms] ReferenceError: $ is not defined
+    at http://localhost:4322/assets/experiments-static/sudoku-DPn6349N.js:36:2633
+[   49603ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://code.jquery.com/jquery-3.2.1.slim.min.js:1
+[   49604ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js:1
+[   49605ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector @ https://cdn.jsdelivr.net/npm/jquery@3.2.1/dist/jquery.slim.min.js:1

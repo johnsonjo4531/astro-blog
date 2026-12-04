@@ -1,0 +1,73 @@
+- generic [ref=f163e1]:
+  - banner [ref=f163e3]:
+    - generic [ref=f163e4]:
+      - link "John Johnson's blog - home" [ref=f163e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f163e8]:
+        - link "About" [ref=f163e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f163e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f163e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f163e12]:
+        - button "Search articles" [expanded] [ref=f163e14] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f163e17]:
+            - generic [ref=f163e18]: Ctrl
+            - generic [ref=f163e19]: K
+        - button "Switch to dark mode" [ref=f163e20] [cursor=pointer]
+  - main [ref=f163e23]:
+    - generic [ref=f163e27]:
+      - generic [ref=f163e28]: Hi, I'm
+      - heading "John Johnson II" [level=1] [ref=f163e29]
+      - paragraph [ref=f163e30]: Software Engineer. Builder. Lifelong Learner.
+      - paragraph [ref=f163e31]: I'm a software engineer who loves building useful things, exploring new technologies, and learning something new every day. This is where I share my thoughts, projects, and journey.
+      - generic [ref=f163e32]:
+        - link "Read My Blog" [ref=f163e33] [cursor=pointer]:
+          - /url: /blog
+        - link "View My Work" [ref=f163e36] [cursor=pointer]:
+          - /url: /experiments
+    - region "About" [ref=f163e37]:
+      - generic [ref=f163e38]:
+        - heading "Build" [level=3] [ref=f163e41]
+        - paragraph [ref=f163e42]: Turn ideas into reliable, well-crafted software.
+      - generic [ref=f163e43]:
+        - heading "Learn" [level=3] [ref=f163e46]
+        - paragraph [ref=f163e47]: Stay curious. Keep improving.
+      - generic [ref=f163e48]:
+        - heading "Share" [level=3] [ref=f163e51]
+        - paragraph [ref=f163e52]: Write, document, help others.
+      - generic [ref=f163e53]:
+        - heading "Explore" [level=3] [ref=f163e56]
+        - paragraph [ref=f163e57]: Technology, math, creative projects, and more.
+  - contentinfo [ref=f163e58]:
+    - generic [ref=f163e59]:
+      - link "Back to home" [ref=f163e60] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f163e63]: John Johnson's Blog
+      - navigation "Footer" [ref=f163e64]:
+        - link "About" [ref=f163e65] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f163e66] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f163e67] [cursor=pointer]:
+          - /url: /experiments
+  - dialog "search" [ref=f163e68]:
+    - search "Search this site" [ref=f163e72]:
+      - searchbox "Search this site" [active] [ref=f163e74]
+      - generic [ref=f163e75]: Results will appear as you type
+    - generic [ref=f163e76]:
+      - generic:
+        - list "Search results"
+    - generic [aria-hidden] [ref=f163e79]:
+      - generic [ref=f163e80]:
+        - generic [ref=f163e81]: ↓
+        - text: navigate
+      - generic [ref=f163e82]:
+        - generic [ref=f163e83]: esc
+        - text: clear
+  - generic:
+    - status [ref=f163e84]
+    - status [ref=f163e85]
+    - status [ref=f163e86]
+    - status [ref=f163e87]

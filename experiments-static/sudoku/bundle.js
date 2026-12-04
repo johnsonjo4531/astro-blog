@@ -192,9 +192,9 @@ var { parseBoard, BadPuzzleError, boardToString } = require("./utils/boardUtils"
 var DLXBoard = require("./components/DLXBoard");
 
 async function getSolutions (board, symbolset) {
-  dlxBoard = new DLXBoard(board, symbolset);
+  const dlxBoard = new DLXBoard(board, symbolset);
 
-  answers = await dlxBoard.solve();
+  const answers = await dlxBoard.solve();
   
   return [
     answers,
@@ -203,9 +203,9 @@ async function getSolutions (board, symbolset) {
 }
 
 async function getSolutions (board, symbolset) {
-  dlxBoard = new DLXBoard(board, symbolset);
+  const dlxBoard = new DLXBoard(board, symbolset);
 
-  answers = await dlxBoard.solve();
+  const answers = await dlxBoard.solve();
   
   return [
     answers,

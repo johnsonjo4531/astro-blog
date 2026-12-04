@@ -1,0 +1,1294 @@
+- generic [ref=f89e3]:
+  - banner [ref=f89e4]:
+    - generic [ref=f89e5]:
+      - generic [ref=f89e8]:
+        - text: Sudoku
+        - emphasis [ref=f89e9]: Solver
+      - paragraph [ref=f89e10]: Enter a puzzle. Get the solution.
+  - main [ref=f89e11]:
+    - generic [ref=f89e12]:
+      - generic [ref=f89e13]:
+        - heading "Options" [level=2] [ref=f89e18]
+        - generic [ref=f89e19]:
+          - generic [ref=f89e20] [cursor=pointer]: Choose File
+          - generic [ref=f89e24]: No file chosen
+        - generic [ref=f89e25]: or
+        - generic [ref=f89e26]: "Select Board Size:"
+        - combobox "Select Board Size:" [ref=f89e27]:
+          - option "4x4"
+          - option "9x9"
+          - option "16x16"
+          - option "25x25" [selected]
+        - heading "Enter Symbols" [level=3] [ref=f89e30]
+        - textbox "Comma separated symbol list" [ref=f89e31]:
+          - /placeholder: Enter a comma separated list
+          - text: 1, 2, 3, 4, 5, 6, 7, 8, 9, a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p
+        - paragraph [ref=f89e32]: "Example: 1, 2, 3, 4, 5, 6, 7, 8, 9"
+        - heading "Input Sudoku Symbols" [level=3] [ref=f89e36]
+        - paragraph [ref=f89e37]: Only symbols can be input
+        - generic [ref=f89e38]:
+          - textbox "Row 1, column 1" [active] [ref=f89e39]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 2" [ref=f89e40]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 3" [ref=f89e41]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 4" [ref=f89e42]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 5" [ref=f89e43]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 6" [ref=f89e44]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 7" [ref=f89e45]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 8" [ref=f89e46]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 9" [ref=f89e47]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 10" [ref=f89e155]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 11" [ref=f89e156]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 12" [ref=f89e157]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 13" [ref=f89e158]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 14" [ref=f89e159]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 15" [ref=f89e160]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 16" [ref=f89e161]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 17" [ref=f89e330]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 18" [ref=f89e331]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 19" [ref=f89e332]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 20" [ref=f89e333]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 21" [ref=f89e334]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 22" [ref=f89e335]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 23" [ref=f89e336]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 24" [ref=f89e337]:
+            - /placeholder: "-"
+          - textbox "Row 1, column 25" [ref=f89e338]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 1" [ref=f89e48]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 2" [ref=f89e49]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 3" [ref=f89e50]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 4" [ref=f89e51]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 5" [ref=f89e52]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 6" [ref=f89e53]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 7" [ref=f89e54]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 8" [ref=f89e55]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 9" [ref=f89e56]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 10" [ref=f89e162]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 11" [ref=f89e163]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 12" [ref=f89e164]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 13" [ref=f89e165]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 14" [ref=f89e166]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 15" [ref=f89e167]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 16" [ref=f89e168]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 17" [ref=f89e339]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 18" [ref=f89e340]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 19" [ref=f89e341]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 20" [ref=f89e342]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 21" [ref=f89e343]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 22" [ref=f89e344]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 23" [ref=f89e345]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 24" [ref=f89e346]:
+            - /placeholder: "-"
+          - textbox "Row 2, column 25" [ref=f89e347]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 1" [ref=f89e57]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 2" [ref=f89e58]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 3" [ref=f89e59]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 4" [ref=f89e60]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 5" [ref=f89e61]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 6" [ref=f89e62]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 7" [ref=f89e63]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 8" [ref=f89e64]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 9" [ref=f89e65]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 10" [ref=f89e169]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 11" [ref=f89e170]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 12" [ref=f89e171]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 13" [ref=f89e172]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 14" [ref=f89e173]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 15" [ref=f89e174]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 16" [ref=f89e175]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 17" [ref=f89e348]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 18" [ref=f89e349]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 19" [ref=f89e350]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 20" [ref=f89e351]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 21" [ref=f89e352]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 22" [ref=f89e353]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 23" [ref=f89e354]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 24" [ref=f89e355]:
+            - /placeholder: "-"
+          - textbox "Row 3, column 25" [ref=f89e356]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 1" [ref=f89e66]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 2" [ref=f89e67]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 3" [ref=f89e68]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 4" [ref=f89e69]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 5" [ref=f89e70]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 6" [ref=f89e71]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 7" [ref=f89e72]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 8" [ref=f89e73]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 9" [ref=f89e74]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 10" [ref=f89e176]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 11" [ref=f89e177]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 12" [ref=f89e178]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 13" [ref=f89e179]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 14" [ref=f89e180]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 15" [ref=f89e181]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 16" [ref=f89e182]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 17" [ref=f89e357]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 18" [ref=f89e358]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 19" [ref=f89e359]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 20" [ref=f89e360]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 21" [ref=f89e361]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 22" [ref=f89e362]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 23" [ref=f89e363]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 24" [ref=f89e364]:
+            - /placeholder: "-"
+          - textbox "Row 4, column 25" [ref=f89e365]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 1" [ref=f89e75]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 2" [ref=f89e76]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 3" [ref=f89e77]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 4" [ref=f89e78]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 5" [ref=f89e79]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 6" [ref=f89e80]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 7" [ref=f89e81]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 8" [ref=f89e82]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 9" [ref=f89e83]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 10" [ref=f89e183]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 11" [ref=f89e184]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 12" [ref=f89e185]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 13" [ref=f89e186]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 14" [ref=f89e187]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 15" [ref=f89e188]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 16" [ref=f89e189]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 17" [ref=f89e366]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 18" [ref=f89e367]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 19" [ref=f89e368]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 20" [ref=f89e369]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 21" [ref=f89e370]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 22" [ref=f89e371]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 23" [ref=f89e372]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 24" [ref=f89e373]:
+            - /placeholder: "-"
+          - textbox "Row 5, column 25" [ref=f89e374]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 1" [ref=f89e84]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 2" [ref=f89e85]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 3" [ref=f89e86]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 4" [ref=f89e87]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 5" [ref=f89e88]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 6" [ref=f89e89]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 7" [ref=f89e90]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 8" [ref=f89e91]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 9" [ref=f89e92]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 10" [ref=f89e190]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 11" [ref=f89e191]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 12" [ref=f89e192]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 13" [ref=f89e193]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 14" [ref=f89e194]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 15" [ref=f89e195]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 16" [ref=f89e196]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 17" [ref=f89e375]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 18" [ref=f89e376]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 19" [ref=f89e377]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 20" [ref=f89e378]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 21" [ref=f89e379]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 22" [ref=f89e380]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 23" [ref=f89e381]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 24" [ref=f89e382]:
+            - /placeholder: "-"
+          - textbox "Row 6, column 25" [ref=f89e383]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 1" [ref=f89e93]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 2" [ref=f89e94]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 3" [ref=f89e95]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 4" [ref=f89e96]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 5" [ref=f89e97]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 6" [ref=f89e98]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 7" [ref=f89e99]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 8" [ref=f89e100]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 9" [ref=f89e101]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 10" [ref=f89e197]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 11" [ref=f89e198]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 12" [ref=f89e199]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 13" [ref=f89e200]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 14" [ref=f89e201]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 15" [ref=f89e202]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 16" [ref=f89e203]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 17" [ref=f89e384]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 18" [ref=f89e385]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 19" [ref=f89e386]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 20" [ref=f89e387]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 21" [ref=f89e388]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 22" [ref=f89e389]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 23" [ref=f89e390]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 24" [ref=f89e391]:
+            - /placeholder: "-"
+          - textbox "Row 7, column 25" [ref=f89e392]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 1" [ref=f89e102]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 2" [ref=f89e103]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 3" [ref=f89e104]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 4" [ref=f89e105]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 5" [ref=f89e106]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 6" [ref=f89e107]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 7" [ref=f89e108]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 8" [ref=f89e109]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 9" [ref=f89e110]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 10" [ref=f89e204]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 11" [ref=f89e205]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 12" [ref=f89e206]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 13" [ref=f89e207]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 14" [ref=f89e208]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 15" [ref=f89e209]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 16" [ref=f89e210]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 17" [ref=f89e393]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 18" [ref=f89e394]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 19" [ref=f89e395]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 20" [ref=f89e396]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 21" [ref=f89e397]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 22" [ref=f89e398]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 23" [ref=f89e399]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 24" [ref=f89e400]:
+            - /placeholder: "-"
+          - textbox "Row 8, column 25" [ref=f89e401]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 1" [ref=f89e111]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 2" [ref=f89e112]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 3" [ref=f89e113]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 4" [ref=f89e114]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 5" [ref=f89e115]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 6" [ref=f89e116]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 7" [ref=f89e117]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 8" [ref=f89e118]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 9" [ref=f89e119]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 10" [ref=f89e211]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 11" [ref=f89e212]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 12" [ref=f89e213]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 13" [ref=f89e214]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 14" [ref=f89e215]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 15" [ref=f89e216]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 16" [ref=f89e217]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 17" [ref=f89e402]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 18" [ref=f89e403]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 19" [ref=f89e404]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 20" [ref=f89e405]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 21" [ref=f89e406]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 22" [ref=f89e407]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 23" [ref=f89e408]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 24" [ref=f89e409]:
+            - /placeholder: "-"
+          - textbox "Row 9, column 25" [ref=f89e410]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 1" [ref=f89e218]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 2" [ref=f89e219]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 3" [ref=f89e220]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 4" [ref=f89e221]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 5" [ref=f89e222]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 6" [ref=f89e223]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 7" [ref=f89e224]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 8" [ref=f89e225]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 9" [ref=f89e226]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 10" [ref=f89e227]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 11" [ref=f89e228]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 12" [ref=f89e229]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 13" [ref=f89e230]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 14" [ref=f89e231]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 15" [ref=f89e232]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 16" [ref=f89e233]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 17" [ref=f89e411]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 18" [ref=f89e412]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 19" [ref=f89e413]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 20" [ref=f89e414]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 21" [ref=f89e415]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 22" [ref=f89e416]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 23" [ref=f89e417]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 24" [ref=f89e418]:
+            - /placeholder: "-"
+          - textbox "Row 10, column 25" [ref=f89e419]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 1" [ref=f89e234]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 2" [ref=f89e235]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 3" [ref=f89e236]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 4" [ref=f89e237]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 5" [ref=f89e238]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 6" [ref=f89e239]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 7" [ref=f89e240]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 8" [ref=f89e241]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 9" [ref=f89e242]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 10" [ref=f89e243]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 11" [ref=f89e244]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 12" [ref=f89e245]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 13" [ref=f89e246]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 14" [ref=f89e247]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 15" [ref=f89e248]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 16" [ref=f89e249]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 17" [ref=f89e420]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 18" [ref=f89e421]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 19" [ref=f89e422]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 20" [ref=f89e423]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 21" [ref=f89e424]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 22" [ref=f89e425]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 23" [ref=f89e426]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 24" [ref=f89e427]:
+            - /placeholder: "-"
+          - textbox "Row 11, column 25" [ref=f89e428]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 1" [ref=f89e250]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 2" [ref=f89e251]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 3" [ref=f89e252]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 4" [ref=f89e253]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 5" [ref=f89e254]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 6" [ref=f89e255]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 7" [ref=f89e256]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 8" [ref=f89e257]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 9" [ref=f89e258]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 10" [ref=f89e259]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 11" [ref=f89e260]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 12" [ref=f89e261]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 13" [ref=f89e262]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 14" [ref=f89e263]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 15" [ref=f89e264]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 16" [ref=f89e265]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 17" [ref=f89e429]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 18" [ref=f89e430]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 19" [ref=f89e431]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 20" [ref=f89e432]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 21" [ref=f89e433]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 22" [ref=f89e434]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 23" [ref=f89e435]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 24" [ref=f89e436]:
+            - /placeholder: "-"
+          - textbox "Row 12, column 25" [ref=f89e437]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 1" [ref=f89e266]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 2" [ref=f89e267]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 3" [ref=f89e268]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 4" [ref=f89e269]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 5" [ref=f89e270]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 6" [ref=f89e271]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 7" [ref=f89e272]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 8" [ref=f89e273]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 9" [ref=f89e274]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 10" [ref=f89e275]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 11" [ref=f89e276]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 12" [ref=f89e277]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 13" [ref=f89e278]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 14" [ref=f89e279]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 15" [ref=f89e280]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 16" [ref=f89e281]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 17" [ref=f89e438]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 18" [ref=f89e439]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 19" [ref=f89e440]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 20" [ref=f89e441]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 21" [ref=f89e442]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 22" [ref=f89e443]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 23" [ref=f89e444]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 24" [ref=f89e445]:
+            - /placeholder: "-"
+          - textbox "Row 13, column 25" [ref=f89e446]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 1" [ref=f89e282]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 2" [ref=f89e283]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 3" [ref=f89e284]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 4" [ref=f89e285]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 5" [ref=f89e286]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 6" [ref=f89e287]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 7" [ref=f89e288]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 8" [ref=f89e289]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 9" [ref=f89e290]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 10" [ref=f89e291]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 11" [ref=f89e292]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 12" [ref=f89e293]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 13" [ref=f89e294]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 14" [ref=f89e295]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 15" [ref=f89e296]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 16" [ref=f89e297]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 17" [ref=f89e447]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 18" [ref=f89e448]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 19" [ref=f89e449]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 20" [ref=f89e450]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 21" [ref=f89e451]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 22" [ref=f89e452]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 23" [ref=f89e453]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 24" [ref=f89e454]:
+            - /placeholder: "-"
+          - textbox "Row 14, column 25" [ref=f89e455]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 1" [ref=f89e298]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 2" [ref=f89e299]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 3" [ref=f89e300]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 4" [ref=f89e301]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 5" [ref=f89e302]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 6" [ref=f89e303]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 7" [ref=f89e304]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 8" [ref=f89e305]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 9" [ref=f89e306]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 10" [ref=f89e307]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 11" [ref=f89e308]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 12" [ref=f89e309]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 13" [ref=f89e310]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 14" [ref=f89e311]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 15" [ref=f89e312]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 16" [ref=f89e313]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 17" [ref=f89e456]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 18" [ref=f89e457]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 19" [ref=f89e458]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 20" [ref=f89e459]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 21" [ref=f89e460]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 22" [ref=f89e461]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 23" [ref=f89e462]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 24" [ref=f89e463]:
+            - /placeholder: "-"
+          - textbox "Row 15, column 25" [ref=f89e464]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 1" [ref=f89e314]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 2" [ref=f89e315]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 3" [ref=f89e316]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 4" [ref=f89e317]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 5" [ref=f89e318]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 6" [ref=f89e319]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 7" [ref=f89e320]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 8" [ref=f89e321]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 9" [ref=f89e322]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 10" [ref=f89e323]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 11" [ref=f89e324]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 12" [ref=f89e325]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 13" [ref=f89e326]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 14" [ref=f89e327]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 15" [ref=f89e328]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 16" [ref=f89e329]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 17" [ref=f89e465]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 18" [ref=f89e466]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 19" [ref=f89e467]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 20" [ref=f89e468]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 21" [ref=f89e469]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 22" [ref=f89e470]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 23" [ref=f89e471]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 24" [ref=f89e472]:
+            - /placeholder: "-"
+          - textbox "Row 16, column 25" [ref=f89e473]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 1" [ref=f89e474]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 2" [ref=f89e475]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 3" [ref=f89e476]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 4" [ref=f89e477]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 5" [ref=f89e478]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 6" [ref=f89e479]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 7" [ref=f89e480]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 8" [ref=f89e481]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 9" [ref=f89e482]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 10" [ref=f89e483]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 11" [ref=f89e484]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 12" [ref=f89e485]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 13" [ref=f89e486]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 14" [ref=f89e487]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 15" [ref=f89e488]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 16" [ref=f89e489]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 17" [ref=f89e490]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 18" [ref=f89e491]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 19" [ref=f89e492]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 20" [ref=f89e493]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 21" [ref=f89e494]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 22" [ref=f89e495]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 23" [ref=f89e496]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 24" [ref=f89e497]:
+            - /placeholder: "-"
+          - textbox "Row 17, column 25" [ref=f89e498]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 1" [ref=f89e499]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 2" [ref=f89e500]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 3" [ref=f89e501]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 4" [ref=f89e502]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 5" [ref=f89e503]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 6" [ref=f89e504]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 7" [ref=f89e505]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 8" [ref=f89e506]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 9" [ref=f89e507]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 10" [ref=f89e508]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 11" [ref=f89e509]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 12" [ref=f89e510]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 13" [ref=f89e511]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 14" [ref=f89e512]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 15" [ref=f89e513]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 16" [ref=f89e514]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 17" [ref=f89e515]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 18" [ref=f89e516]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 19" [ref=f89e517]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 20" [ref=f89e518]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 21" [ref=f89e519]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 22" [ref=f89e520]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 23" [ref=f89e521]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 24" [ref=f89e522]:
+            - /placeholder: "-"
+          - textbox "Row 18, column 25" [ref=f89e523]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 1" [ref=f89e524]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 2" [ref=f89e525]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 3" [ref=f89e526]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 4" [ref=f89e527]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 5" [ref=f89e528]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 6" [ref=f89e529]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 7" [ref=f89e530]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 8" [ref=f89e531]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 9" [ref=f89e532]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 10" [ref=f89e533]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 11" [ref=f89e534]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 12" [ref=f89e535]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 13" [ref=f89e536]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 14" [ref=f89e537]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 15" [ref=f89e538]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 16" [ref=f89e539]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 17" [ref=f89e540]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 18" [ref=f89e541]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 19" [ref=f89e542]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 20" [ref=f89e543]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 21" [ref=f89e544]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 22" [ref=f89e545]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 23" [ref=f89e546]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 24" [ref=f89e547]:
+            - /placeholder: "-"
+          - textbox "Row 19, column 25" [ref=f89e548]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 1" [ref=f89e549]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 2" [ref=f89e550]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 3" [ref=f89e551]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 4" [ref=f89e552]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 5" [ref=f89e553]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 6" [ref=f89e554]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 7" [ref=f89e555]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 8" [ref=f89e556]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 9" [ref=f89e557]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 10" [ref=f89e558]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 11" [ref=f89e559]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 12" [ref=f89e560]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 13" [ref=f89e561]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 14" [ref=f89e562]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 15" [ref=f89e563]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 16" [ref=f89e564]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 17" [ref=f89e565]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 18" [ref=f89e566]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 19" [ref=f89e567]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 20" [ref=f89e568]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 21" [ref=f89e569]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 22" [ref=f89e570]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 23" [ref=f89e571]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 24" [ref=f89e572]:
+            - /placeholder: "-"
+          - textbox "Row 20, column 25" [ref=f89e573]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 1" [ref=f89e574]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 2" [ref=f89e575]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 3" [ref=f89e576]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 4" [ref=f89e577]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 5" [ref=f89e578]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 6" [ref=f89e579]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 7" [ref=f89e580]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 8" [ref=f89e581]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 9" [ref=f89e582]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 10" [ref=f89e583]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 11" [ref=f89e584]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 12" [ref=f89e585]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 13" [ref=f89e586]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 14" [ref=f89e587]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 15" [ref=f89e588]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 16" [ref=f89e589]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 17" [ref=f89e590]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 18" [ref=f89e591]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 19" [ref=f89e592]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 20" [ref=f89e593]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 21" [ref=f89e594]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 22" [ref=f89e595]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 23" [ref=f89e596]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 24" [ref=f89e597]:
+            - /placeholder: "-"
+          - textbox "Row 21, column 25" [ref=f89e598]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 1" [ref=f89e599]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 2" [ref=f89e600]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 3" [ref=f89e601]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 4" [ref=f89e602]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 5" [ref=f89e603]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 6" [ref=f89e604]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 7" [ref=f89e605]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 8" [ref=f89e606]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 9" [ref=f89e607]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 10" [ref=f89e608]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 11" [ref=f89e609]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 12" [ref=f89e610]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 13" [ref=f89e611]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 14" [ref=f89e612]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 15" [ref=f89e613]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 16" [ref=f89e614]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 17" [ref=f89e615]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 18" [ref=f89e616]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 19" [ref=f89e617]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 20" [ref=f89e618]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 21" [ref=f89e619]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 22" [ref=f89e620]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 23" [ref=f89e621]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 24" [ref=f89e622]:
+            - /placeholder: "-"
+          - textbox "Row 22, column 25" [ref=f89e623]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 1" [ref=f89e624]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 2" [ref=f89e625]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 3" [ref=f89e626]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 4" [ref=f89e627]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 5" [ref=f89e628]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 6" [ref=f89e629]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 7" [ref=f89e630]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 8" [ref=f89e631]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 9" [ref=f89e632]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 10" [ref=f89e633]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 11" [ref=f89e634]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 12" [ref=f89e635]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 13" [ref=f89e636]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 14" [ref=f89e637]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 15" [ref=f89e638]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 16" [ref=f89e639]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 17" [ref=f89e640]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 18" [ref=f89e641]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 19" [ref=f89e642]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 20" [ref=f89e643]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 21" [ref=f89e644]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 22" [ref=f89e645]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 23" [ref=f89e646]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 24" [ref=f89e647]:
+            - /placeholder: "-"
+          - textbox "Row 23, column 25" [ref=f89e648]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 1" [ref=f89e649]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 2" [ref=f89e650]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 3" [ref=f89e651]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 4" [ref=f89e652]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 5" [ref=f89e653]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 6" [ref=f89e654]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 7" [ref=f89e655]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 8" [ref=f89e656]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 9" [ref=f89e657]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 10" [ref=f89e658]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 11" [ref=f89e659]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 12" [ref=f89e660]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 13" [ref=f89e661]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 14" [ref=f89e662]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 15" [ref=f89e663]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 16" [ref=f89e664]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 17" [ref=f89e665]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 18" [ref=f89e666]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 19" [ref=f89e667]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 20" [ref=f89e668]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 21" [ref=f89e669]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 22" [ref=f89e670]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 23" [ref=f89e671]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 24" [ref=f89e672]:
+            - /placeholder: "-"
+          - textbox "Row 24, column 25" [ref=f89e673]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 1" [ref=f89e674]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 2" [ref=f89e675]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 3" [ref=f89e676]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 4" [ref=f89e677]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 5" [ref=f89e678]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 6" [ref=f89e679]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 7" [ref=f89e680]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 8" [ref=f89e681]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 9" [ref=f89e682]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 10" [ref=f89e683]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 11" [ref=f89e684]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 12" [ref=f89e685]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 13" [ref=f89e686]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 14" [ref=f89e687]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 15" [ref=f89e688]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 16" [ref=f89e689]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 17" [ref=f89e690]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 18" [ref=f89e691]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 19" [ref=f89e692]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 20" [ref=f89e693]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 21" [ref=f89e694]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 22" [ref=f89e695]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 23" [ref=f89e696]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 24" [ref=f89e697]:
+            - /placeholder: "-"
+          - textbox "Row 25, column 25" [ref=f89e698]:
+            - /placeholder: "-"
+        - generic [ref=f89e120]:
+          - button "Clear" [ref=f89e121] [cursor=pointer]
+          - button "Download Input" [ref=f89e125] [cursor=pointer]
+          - button "Solve" [ref=f89e129] [cursor=pointer]
+      - generic [ref=f89e132]:
+        - generic [ref=f89e133]:
+          - heading "Solution" [level=2] [ref=f89e137]
+          - button "Copy solution as text" [disabled] [ref=f89e138]
+        - paragraph [ref=f89e142]: Enter a puzzle on the left and press Solve to see it here.
+  - contentinfo [ref=f89e147]:
+    - generic [ref=f89e148]:
+      - generic [ref=f89e152]:
+        - text: Sudoku
+        - emphasis [ref=f89e153]: Solver
+      - paragraph [ref=f89e154]: Fast • Accurate • Modern

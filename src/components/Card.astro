@@ -12,7 +12,13 @@ export interface Props {
 
 const { blogPost, index = 0 } = Astro.props;
 const image = blogPost.data.image || fallbackImage(blogPost.id, index);
-const tags = blogPost.data.tags.slice(0, 2);
+// Display-only label fixes for tags the CSS `capitalize` rule can't render
+// correctly (it can't know about internal capitals like JavaScript's "S").
+const TAG_LABELS: Record<string, string> = {
+  javascript: "JavaScript",
+};
+const tagLabel = (tag: string) => TAG_LABELS[tag.toLowerCase()] ?? tag;
+const tags = blogPost.data.tags.slice(0, 2).map(tagLabel);
 const dateLabel = new Intl.DateTimeFormat("en-US", {
   dateStyle: "long",
 }).format(blogPost.data.date);
@@ -94,6 +100,10 @@ const cats = categoriesFor(blogPost.data.tags).join("|");
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
+  }
+  /* Display-only title casing; frontmatter tags stay as written. */
+  .post-card-tags .chip {
+    text-transform: capitalize;
   }
   .post-card-arrow {
     color: var(--text-muted);

@@ -1,0 +1,46 @@
+- generic [active] [ref=f112e1]:
+  - banner [ref=f112e3]:
+    - generic [ref=f112e4]:
+      - link "John Johnson's blog - home" [ref=f112e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f112e8]:
+        - link "About" [ref=f112e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f112e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f112e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f112e12]:
+        - link "Search articles" [ref=f112e13] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f112e16] [cursor=pointer]
+  - main [ref=f112e19]:
+    - article [ref=f112e20]:
+      - generic [ref=f112e24]:
+        - link "Back to Portfolio" [ref=f112e25] [cursor=pointer]:
+          - /url: /experiments
+        - generic [ref=f112e28]: AI-Free
+        - heading "Snake Game (w/Audio)" [level=1] [ref=f112e30]
+        - generic [ref=f112e31]:
+          - generic [ref=f112e32]: During my CS education at USU
+          - generic [ref=f112e35]: 1 min read
+        - link "View Project" [ref=f112e38] [cursor=pointer]:
+          - /url: /experiments/snake/
+      - generic [ref=f112e44]:
+        - paragraph [ref=f112e45]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn’t know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic."
+        - generic [ref=f112e46]:
+          - paragraph [ref=f112e47]: Want to try it yourself?
+          - link "View Project" [ref=f112e48] [cursor=pointer]:
+            - /url: /experiments/snake/
+  - contentinfo [ref=f112e53]:
+    - generic [ref=f112e54]:
+      - link "Back to home" [ref=f112e55] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f112e58]: John Johnson's Blog
+      - navigation "Footer" [ref=f112e59]:
+        - link "Blog" [ref=f112e60] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f112e61] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f112e62] [cursor=pointer]:
+          - /url: /#about

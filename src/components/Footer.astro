@@ -1,5 +1,7 @@
 ---
 import FooterBrand from "./FooterBrand.tsx";
+import FaIcon from "./FaIcon.astro";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 ---
 
 <footer class="site-footer">
@@ -9,9 +11,31 @@ import FooterBrand from "./FooterBrand.tsx";
     </a>
     <p class="footer-line">John Johnson's Blog</p>
     <nav class="footer-links" aria-label="Footer">
+      <a href="/">About</a>
       <a href="/blog">Blog</a>
       <a href="/experiments">Portfolio</a>
-      <a href="/#about">About Me</a>
     </nav>
+    <div class="footer-social">
+      <a
+        href="https://github.com/johnsonjo4531"
+        class="footer-social-link"
+        aria-label="GitHub"
+        title="GitHub"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaIcon icon={faGithub} />
+      </a>
+      <a
+        href="https://www.linkedin.com/in/john-johnson-69556688"
+        class="footer-social-link"
+        aria-label="LinkedIn"
+        title="LinkedIn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaIcon icon={faLinkedin} />
+      </a>
+    </div>
   </div>
 </footer>

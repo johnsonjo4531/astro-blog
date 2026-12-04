@@ -26,7 +26,7 @@ const FEATURES = [
   {
     icon: faMountain,
     title: "Explore",
-    desc: "Technology, nature, creative projects, and more.",
+    desc: "Technology, math, creative projects, and more.",
   },
 ];
 
@@ -46,8 +46,8 @@ export default function HomeHero() {
             </p>
             <p className="hero-blurb">
               I'm a software engineer who loves building useful things,
-              exploring new technologies, and learning something new every
-              day. This is where I share my thoughts, projects, and journey.
+              exploring new technologies, and learning something new every day.
+              This is where I share my thoughts, projects, and journey.
             </p>
             <div className="hero-ctas">
               <a className="btn btn-primary" href="/blog">

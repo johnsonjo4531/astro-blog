@@ -1,0 +1,54 @@
+- generic [active] [ref=f193e1]:
+  - banner [ref=f193e3]:
+    - generic [ref=f193e4]:
+      - link "John Johnson's blog - home" [ref=f193e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f193e8]:
+        - link "About" [ref=f193e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f193e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f193e11] [cursor=pointer]:
+          - /url: /experiments
+      - button "Switch to dark mode" [ref=f193e13] [cursor=pointer]
+  - main [ref=f193e16]:
+    - generic [ref=f193e20]:
+      - generic [ref=f193e21]: Hi, I'm
+      - heading "John Johnson II" [level=1] [ref=f193e22]
+      - paragraph [ref=f193e23]: Software Engineer. Builder. Lifelong Learner.
+      - paragraph [ref=f193e24]: I'm a software engineer who loves building useful things, exploring new technologies, and learning something new every day. This is where I share my thoughts, projects, and journey.
+      - generic [ref=f193e25]:
+        - link "Read My Blog" [ref=f193e26] [cursor=pointer]:
+          - /url: /blog
+        - link "View My Work" [ref=f193e29] [cursor=pointer]:
+          - /url: /experiments
+    - region "About" [ref=f193e30]:
+      - generic [ref=f193e31]:
+        - heading "Build" [level=3] [ref=f193e34]
+        - paragraph [ref=f193e35]: Turn ideas into reliable, well-crafted software.
+      - generic [ref=f193e36]:
+        - heading "Learn" [level=3] [ref=f193e39]
+        - paragraph [ref=f193e40]: Stay curious. Keep improving.
+      - generic [ref=f193e41]:
+        - heading "Share" [level=3] [ref=f193e44]
+        - paragraph [ref=f193e45]: Write, document, help others.
+      - generic [ref=f193e46]:
+        - heading "Explore" [level=3] [ref=f193e49]
+        - paragraph [ref=f193e50]: Technology, math, creative projects, and more.
+  - contentinfo [ref=f193e51]:
+    - generic [ref=f193e52]:
+      - link "Back to home" [ref=f193e53] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f193e56]: John Johnson's Blog
+      - navigation "Footer" [ref=f193e57]:
+        - link "About" [ref=f193e58] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f193e59] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f193e60] [cursor=pointer]:
+          - /url: /experiments
+  - generic [ref=f193e61]:
+    - status [ref=f193e62]
+    - status [ref=f193e63]
+    - status [ref=f193e64]
+    - status [ref=f193e65]

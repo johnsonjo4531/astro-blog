@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import FaIcon from "./FaIcon.astro";
-import { faArrowRight, faGamepad } from "@fortawesome/free-solid-svg-icons";
+import { faGamepad } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { fallbackImage } from "../lib/paths";
 
@@ -11,44 +11,68 @@ export interface Props {
 }
 
 const { experiment, index = 0 } = Astro.props;
-const { title, description, type, href, image } = experiment.data;
+const { title, description, aiUse, href, image, tags } = experiment.data;
 const external = href.startsWith("http");
 const badgeIcon = external ? faGithub : faGamepad;
 const cardImage = image || fallbackImage(experiment.id, index);
-const typeLabel = type.charAt(0).toUpperCase() + type.slice(1);
+const writeupHref = `/experiments/${experiment.id}/writeup`;
+const aiLabel = aiUse
+  .split("-")
+  .map((w) => (w === "ai" ? "AI" : w.charAt(0).toUpperCase() + w.slice(1)))
+  .join("-");
 ---
 
-<article class="card exp-card" data-type={type}>
+<article class="card exp-card" data-ai-use={aiUse}>
+  {/* Stretched link: the whole card opens the writeup; buttons sit above it.
+      (An overlay element instead of ::after on a wrapper — anchors can't nest.) */}
   <a
-    class="exp-card-link"
-    href={href}
-    target={external ? "_blank" : undefined}
-    rel={external ? "noopener noreferrer" : undefined}
-  >
-    <div class="exp-card-media">
-      <img src={cardImage} alt="" loading="lazy" />
-      <span class="exp-card-badge" aria-hidden="true">
-        <FaIcon icon={badgeIcon} />
-      </span>
+    class="exp-card-overlay"
+    href={writeupHref}
+    aria-label={`Read the ${title} write-up`}
+  ></a>
+  <div class="exp-card-media">
+    <img src={cardImage} alt="" loading="lazy" />
+    <span class="exp-card-badge" aria-hidden="true">
+      <FaIcon icon={badgeIcon} />
+    </span>
+  </div>
+  <div class="exp-card-body">
+    <h2 class="exp-card-title">{title}</h2>
+    <p class="exp-card-desc muted">{description}</p>
+    <div class="exp-card-tech">
+      {tags.map((tag) => <span class="exp-card-tag">{tag}</span>)}
     </div>
-    <div class="exp-card-body">
-      <h2 class="exp-card-title">{title}</h2>
-      <p class="exp-card-desc muted">{description}</p>
-      <div class="exp-card-foot">
-        <div class="exp-card-tags">
-          <span class="chip">{typeLabel}</span>
-        </div>
-        <FaIcon icon={faArrowRight} classes={["exp-card-arrow"]} />
+    <div class="exp-card-foot">
+      <div class="exp-card-tags">
+        <span class={`chip chip-${aiUse}`}>{aiLabel}</span>
+      </div>
+      <div class="exp-card-actions">
+        <a class="exp-card-btn exp-card-btn-writeup" href={writeupHref}>
+          Write-up
+        </a>
+        <a
+          class="exp-card-btn"
+          href={href}
+          target={external ? "_blank" : undefined}
+          rel={external ? "noopener noreferrer" : undefined}
+        >
+          View
+        </a>
       </div>
     </div>
-  </a>
+  </div>
 </article>
 
 <style>
-  .exp-card-link {
+  .exp-card {
+    position: relative;
     display: flex;
     flex-direction: column;
-    height: 100%;
+  }
+  .exp-card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
   }
   .exp-card-media {
     position: relative;
@@ -99,6 +123,21 @@ const typeLabel = type.charAt(0).toUpperCase() + type.slice(1);
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+  .exp-card-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .exp-card-tag {
+    display: inline-flex;
+    padding: 0.16rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
   .exp-card-foot {
     margin-top: auto;
     padding-top: 0.5rem;
@@ -107,13 +146,58 @@ const typeLabel = type.charAt(0).toUpperCase() + type.slice(1);
     justify-content: space-between;
     gap: 0.8rem;
   }
-  .exp-card-arrow {
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    transition: transform 0.2s ease, color 0.2s ease;
+  .exp-card-actions {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    gap: 0.45rem;
   }
-  .exp-card:hover .exp-card-arrow {
+  .exp-card-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.34rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: color 0.15s ease, border-color 0.15s ease,
+      background-color 0.15s ease;
+  }
+  .exp-card-btn:hover {
     color: var(--accent);
-    transform: translateX(3px);
+    border-color: var(--accent);
+  }
+  .exp-card-btn-writeup {
+    background: var(--accent-soft);
+    color: var(--accent-soft-text);
+    border-color: transparent;
+  }
+  .exp-card-btn-writeup:hover {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  :root[data-theme="dark"] .exp-card-btn-writeup:hover {
+    color: #0d1611;
+  }
+
+  /* AI-usage level chips: the more AI involved, the deeper the fill. */
+  .chip-ai-assisted {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+    color: var(--accent);
+  }
+  .chip-ai-rewritten {
+    background: color-mix(in srgb, var(--accent) 30%, transparent);
+    color: var(--accent);
+  }
+  .chip-ai-written {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  :root[data-theme="dark"] .chip-ai-written {
+    color: #0d1611;
   }
 </style>

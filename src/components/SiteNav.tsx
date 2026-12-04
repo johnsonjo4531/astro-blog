@@ -1,19 +1,18 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faMagnifyingGlass,
   faMoon,
   faSun,
 } from "@fortawesome/free-solid-svg-icons";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 import HexagonLogo from "./HexagonLogo.tsx";
 
 type EffectiveTheme = "light" | "dark";
 
 const LINKS = [
-  { href: "/", label: "Home" },
+  { href: "/", label: "About" },
   { href: "/blog", label: "Blog" },
   { href: "/experiments", label: "Portfolio" },
-  { href: "/#about", label: "About" },
 ];
 
 interface Props {
@@ -29,8 +28,7 @@ function getEffectiveTheme(): EffectiveTheme {
     : "light";
 }
 
-function activeHrefFor(pathname: string, hash: string): string {
-  if (hash === "#about") return "/#about";
+function activeHrefFor(pathname: string): string {
   if (pathname === "/") return "/";
   if (pathname.startsWith("/blog")) return "/blog";
   if (pathname.startsWith("/experiments")) return "/experiments";
@@ -40,8 +38,25 @@ function activeHrefFor(pathname: string, hash: string): string {
 export default function SiteNav({ pathname }: Props) {
   const [theme, setTheme] = useState<EffectiveTheme | null>(null);
   const [active, setActive] = useState(() =>
-    activeHrefFor(pathname, "")
+    activeHrefFor(pathname)
   );
+  const searchTriggerHost = useRef<HTMLSpanElement | null>(null);
+
+  // The Pagefind search trigger is a custom element whose JS renders a
+  // <button> child on upgrade. Mounting it after hydration (instead of in
+  // the SSR'd tree) keeps React from trying to reconcile inside it, which
+  // would otherwise cause a hydration mismatch. Ctrl+K still opens the
+  // modal; hide-shortcut only removes the visual key hint.
+  useEffect(() => {
+    const host = searchTriggerHost.current;
+    if (host && !host.firstChild) {
+      const el = document.createElement("pagefind-modal-trigger");
+      el.setAttribute("compact", "true");
+      el.setAttribute("hide-shortcut", "true");
+      el.setAttribute("placeholder", "Search articles");
+      host.appendChild(el);
+    }
+  }, []);
 
   useEffect(() => {
     const dataTheme = document.documentElement.dataset.theme;
@@ -51,7 +66,7 @@ export default function SiteNav({ pathname }: Props) {
         : getEffectiveTheme()
     );
     setActive(
-      activeHrefFor(window.location.pathname, window.location.hash)
+      activeHrefFor(window.location.pathname)
     );
     const onClick = (e: MouseEvent) => {
       const target = e.target as Element | null;
@@ -94,13 +109,29 @@ export default function SiteNav({ pathname }: Props) {
         </nav>
         <div className="nav-actions">
           <a
-            href="/blog"
-            className="icon-btn"
-            aria-label="Search articles"
-            title="Search articles"
+            href="https://github.com/johnsonjo4531"
+            className="icon-btn nav-social-link"
+            aria-label="GitHub"
+            title="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            <FontAwesomeIcon icon={faMagnifyingGlass} aria-hidden="true" />
+            <FontAwesomeIcon icon={faGithub} aria-hidden="true" />
           </a>
+          <a
+            href="https://www.linkedin.com/in/john-johnson-69556688"
+            className="icon-btn nav-social-link"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FontAwesomeIcon icon={faLinkedin} aria-hidden="true" />
+          </a>
+          {/* Opens the global Pagefind search modal; element mounted post-hydration.
+              Class avoids the "pf-" prefix: component-ui resets display on all
+              [class^="pf-"] elements, which would break this wrapper's layout. */}
+          <span ref={searchTriggerHost} className="search-trigger-host" />
           <button
             type="button"
             className="theme-toggle"

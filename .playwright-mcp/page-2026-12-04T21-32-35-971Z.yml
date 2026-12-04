@@ -1,0 +1,35 @@
+- generic [active] [ref=f104e1]:
+  - banner [ref=f104e3]:
+    - generic [ref=f104e4]:
+      - link "John Johnson's blog - home" [ref=f104e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f104e8]:
+        - link "About" [ref=f104e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f104e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f104e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f104e12]:
+        - link "Search articles" [ref=f104e13] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f104e16] [cursor=pointer]
+  - main [ref=f104e19]:
+    - generic [ref=f104e21]:
+      - generic [ref=f104e22]: Portfolio
+      - heading "My Work" [level=1] [ref=f104e23]
+      - paragraph [ref=f104e24]: A selection of projects, experiments, and contributions.
+    - group "Filter projects by AI usage" [ref=f104e25]:
+      - button "All" [ref=f104e26] [cursor=pointer]
+  - contentinfo [ref=f104e28]:
+    - generic [ref=f104e29]:
+      - link "Back to home" [ref=f104e30] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f104e33]: John Johnson's Blog
+      - navigation "Footer" [ref=f104e34]:
+        - link "Blog" [ref=f104e35] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f104e36] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f104e37] [cursor=pointer]:
+          - /url: /#about

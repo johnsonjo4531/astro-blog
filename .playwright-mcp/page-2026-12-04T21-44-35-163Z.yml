@@ -1,0 +1,146 @@
+- generic [active] [ref=f116e1]:
+  - banner [ref=f116e3]:
+    - generic [ref=f116e4]:
+      - link "John Johnson's blog - home" [ref=f116e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f116e8]:
+        - link "About" [ref=f116e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f116e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f116e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f116e12]:
+        - link "Search articles" [ref=f116e13] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f116e16] [cursor=pointer]
+  - main [ref=f116e19]:
+    - generic [ref=f116e21]:
+      - generic [ref=f116e22]: Portfolio
+      - heading "My Work" [level=1] [ref=f116e23]
+      - paragraph [ref=f116e24]: A selection of projects, experiments, and contributions.
+    - group "Filter projects by AI usage" [ref=f116e25]:
+      - button "All" [ref=f116e26] [cursor=pointer]
+      - button "AI-Free" [ref=f116e27] [cursor=pointer]
+      - button "AI-Rewritten" [ref=f116e28] [cursor=pointer]
+    - generic [ref=f116e29]:
+      - article [ref=f116e30]:
+        - link [ref=f116e31] [cursor=pointer]:
+          - /url: /experiments/brick-breaker/writeup
+        - generic [ref=f116e36]:
+          - link [ref=f116e37] [cursor=pointer]:
+            - /url: /experiments/brick-breaker/writeup
+            - heading "Brick Breaker (w/Audio)" [level=2] [ref=f116e38]
+            - paragraph [ref=f116e39]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This brick breaker game was another Game Dev class project. I think we had a few weeks to work on each of these games in Game Dev. There's not much to say about the program itself it's just another brick-breaker clone."
+          - generic [ref=f116e40]:
+            - link "AI-Free" [ref=f116e41] [cursor=pointer]:
+              - /url: /experiments/brick-breaker/writeup
+            - generic [ref=f116e44]:
+              - link:
+                - /url: /experiments/brick-breaker/writeup
+              - link "Write-up" [ref=f116e45] [cursor=pointer]:
+                - /url: /experiments/brick-breaker/writeup
+              - link "View" [ref=f116e46] [cursor=pointer]:
+                - /url: /experiments/brick-breaker/
+      - article [ref=f116e47]:
+        - link [ref=f116e48] [cursor=pointer]:
+          - /url: /experiments/canvax-chat/writeup
+        - generic [ref=f116e53]:
+          - link [ref=f116e54] [cursor=pointer]:
+            - /url: /experiments/canvax-chat/writeup
+            - heading "Canvax Chat" [level=2] [ref=f116e55]
+            - paragraph [ref=f116e56]: "Warning: There's quite a few bugs in this one (can't remember if I added the bugs after or not), but I built this project with some friends from University during a MLH competition at USU. It is a collaborative sketching app that uses a node server and socket.io. It was pretty fun to build, we started in the evening and I believe we went until the next evening when we finally stopped working on it."
+          - generic [ref=f116e57]:
+            - link "AI-Free" [ref=f116e58] [cursor=pointer]:
+              - /url: /experiments/canvax-chat/writeup
+            - generic [ref=f116e61]:
+              - link:
+                - /url: /experiments/canvax-chat/writeup
+              - link "Write-up" [ref=f116e62] [cursor=pointer]:
+                - /url: /experiments/canvax-chat/writeup
+              - link "View" [ref=f116e63] [cursor=pointer]:
+                - /url: https://github.com/johnsonjo4531/CanvaxChat
+      - article [ref=f116e64]:
+        - link [ref=f116e65] [cursor=pointer]:
+          - /url: /experiments/maze/writeup
+        - generic [ref=f116e70]:
+          - link [ref=f116e71] [cursor=pointer]:
+            - /url: /experiments/maze/writeup
+            - heading "Maze Solving" [level=2] [ref=f116e72]
+            - paragraph [ref=f116e73]: This was a maze generating and solving game I made for my Game Development class. Jamis Buck the author of Mazes for Programmers and a Ruby on Rails contributor came to my game dev class just to talk about mazes and how we could use different algorithms to do things such as generating procedurally a 2D over-world map which always has certain properties that different maze algorithms have such as always having a path between two points.
+          - generic [ref=f116e74]:
+            - link "AI-Free" [ref=f116e75] [cursor=pointer]:
+              - /url: /experiments/maze/writeup
+            - generic [ref=f116e78]:
+              - link:
+                - /url: /experiments/maze/writeup
+              - link "Write-up" [ref=f116e79] [cursor=pointer]:
+                - /url: /experiments/maze/writeup
+              - link "View" [ref=f116e80] [cursor=pointer]:
+                - /url: /experiments/maze-solver/
+      - article [ref=f116e81]:
+        - link [ref=f116e82] [cursor=pointer]:
+          - /url: /experiments/snake/writeup
+        - generic [ref=f116e87]:
+          - link [ref=f116e88] [cursor=pointer]:
+            - /url: /experiments/snake/writeup
+            - heading "Snake Game (w/Audio)" [level=2] [ref=f116e89]
+            - paragraph [ref=f116e90]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn't know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic."
+          - generic [ref=f116e91]:
+            - link "AI-Free" [ref=f116e92] [cursor=pointer]:
+              - /url: /experiments/snake/writeup
+            - generic [ref=f116e95]:
+              - link:
+                - /url: /experiments/snake/writeup
+              - link "Write-up" [ref=f116e96] [cursor=pointer]:
+                - /url: /experiments/snake/writeup
+              - link "View" [ref=f116e97] [cursor=pointer]:
+                - /url: /experiments/snake/
+      - article [ref=f116e98]:
+        - link [ref=f116e99] [cursor=pointer]:
+          - /url: /experiments/sudoku/writeup
+        - generic [ref=f116e104]:
+          - link [ref=f116e105] [cursor=pointer]:
+            - /url: /experiments/sudoku/writeup
+            - heading "Sudoku Solver" [level=2] [ref=f116e106]
+            - paragraph [ref=f116e107]: I used Knuth's algorithm X with Dancing Links. Algorithm X with Dancing Links is a fairly efficient educated brute forcing back-tracking algorithm that would let you solve a more general problem called the exact cover problem (other examples besides soduku include tiling a space with polyonimo (like pentominos) ). Dancing Links is the name of the data structure used, because what happens is you use a quadruply linked-list (think like a doubly-linked list forward and backwards that make a grid) and are able to hide and show nodes in the list as you traverse the exact-cover problem search space. The main benefit of creating and hiding nodes is saving memory operations like creation and deletion. The reason for the quadruply linked list is, if your search space (usually visualized by a matrix) is fairly sparse then the doubly linked list can save alot of space and also a lot of time taking them both from space and time per row from O(n) to O(m). Algorithm X is the algorithm that has to do with using dancing links to solve the exact cover problem. It took me several reads of Knuth's paper, and finally with much help which largely came from other sources I was able to understand it (Knuth uses some strange syntax for linked-list setting and lookup in my opinion). I finished each implementation in about two weeks total. One week was spent for the initial implementation and one week for the UI using things I was learning in Object Oriented (it was for an assignment in that class).
+          - generic [ref=f116e108]:
+            - link "AI-Free" [ref=f116e109] [cursor=pointer]:
+              - /url: /experiments/sudoku/writeup
+            - generic [ref=f116e112]:
+              - link:
+                - /url: /experiments/sudoku/writeup
+              - link "Write-up" [ref=f116e113] [cursor=pointer]:
+                - /url: /experiments/sudoku/writeup
+              - link "View" [ref=f116e114] [cursor=pointer]:
+                - /url: /experiments/sudoku/
+      - article [ref=f116e115]:
+        - link [ref=f116e116] [cursor=pointer]:
+          - /url: /experiments/sudoku-react/writeup
+        - generic [ref=f116e121]:
+          - link [ref=f116e122] [cursor=pointer]:
+            - /url: /experiments/sudoku-react/writeup
+            - heading "Sudoku Solver (React Redo)" [level=2] [ref=f116e123]
+            - paragraph [ref=f116e124]: A modern React redo of my original Sudoku solver UI, running on the same Dancing Links engine (Knuth's Algorithm X for exact cover) I wrote for the first version. Two-column dashboard with the puzzle input on the left and results on the right, solution tabs for puzzles with more than one answer, file loading, and per-strategy solver statistics.
+          - generic [ref=f116e125]:
+            - link "AI-Rewritten" [ref=f116e126] [cursor=pointer]:
+              - /url: /experiments/sudoku-react/writeup
+            - generic [ref=f116e129]:
+              - link:
+                - /url: /experiments/sudoku-react/writeup
+              - link "Write-up" [ref=f116e130] [cursor=pointer]:
+                - /url: /experiments/sudoku-react/writeup
+              - link "View" [ref=f116e131] [cursor=pointer]:
+                - /url: /experiments/sudoku-react/
+  - contentinfo [ref=f116e132]:
+    - generic [ref=f116e133]:
+      - link "Back to home" [ref=f116e134] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f116e137]: John Johnson's Blog
+      - navigation "Footer" [ref=f116e138]:
+        - link "Blog" [ref=f116e139] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f116e140] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f116e141] [cursor=pointer]:
+          - /url: /#about

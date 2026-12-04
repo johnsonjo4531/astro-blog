@@ -1,0 +1,1483 @@
+- generic [active] [ref=f129e1]:
+  - banner [ref=f129e3]:
+    - generic [ref=f129e4]:
+      - link "John Johnson's blog - home" [ref=f129e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f129e8]:
+        - link "About" [ref=f129e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f129e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f129e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f129e12]:
+        - link "Search articles" [ref=f129e13] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f129e16] [cursor=pointer]
+  - main [ref=f129e19]:
+    - article [ref=f129e20]:
+      - generic [ref=f129e24]:
+        - link "Back to Blog" [ref=f129e25] [cursor=pointer]:
+          - /url: /blog
+        - generic [ref=f129e28]:
+          - generic [ref=f129e29]: math
+          - generic [ref=f129e30]: algebra
+        - heading "Long-Division Proof" [level=1] [ref=f129e31]
+        - generic [ref=f129e32]:
+          - time [ref=f129e36]: December 10, 2020
+          - generic [ref=f129e37]: 4 min read
+          - generic [ref=f129e40]:
+            - generic [ref=f129e41]: math
+            - generic [ref=f129e42]: algebra
+      - generic [ref=f129e43]:
+        - complementary "Table of contents" [ref=f129e44]:
+          - paragraph [ref=f129e45]: Table of Contents
+          - list [ref=f129e46]:
+            - listitem [ref=f129e47]:
+              - link "1. Background" [ref=f129e48] [cursor=pointer]:
+                - /url: "#background"
+            - listitem [ref=f129e49]:
+              - link "2. Justification for a proof" [ref=f129e50] [cursor=pointer]:
+                - /url: "#justification-for-a-proof"
+            - listitem [ref=f129e51]:
+              - link "Example" [ref=f129e52] [cursor=pointer]:
+                - /url: "#example"
+            - listitem [ref=f129e53]:
+              - link "3. Clearing up Some Hand-wavyness" [ref=f129e54] [cursor=pointer]:
+                - /url: "#clearing-up-some-hand-wavyness"
+            - listitem [ref=f129e55]:
+              - link "4. First Proof Attempt" [ref=f129e56] [cursor=pointer]:
+                - /url: "#first-proof-attempt"
+            - listitem [ref=f129e57]:
+              - link "5. Proof Attempt 2" [ref=f129e58] [cursor=pointer]:
+                - /url: "#proof-attempt-2"
+        - generic [ref=f129e59]:
+          - heading "Background" [level=2] [ref=f129e60]
+          - paragraph [ref=f129e61]: I read a comment on Hacker News sometime December 2019 about the general long division algorithm being unintuitive. This guy stated his credentials and the comment after his said surely he could come up with a proof in around 15-30 minutes, so I like Math and I like to think I’m at least somewhat good at it for not being a mathematician, so I challenged myself to write up a proof just for fun. Although I wrote out the first sketch of the proof that night it took me until now to do a writeup of it.
+          - heading "Justification for a proof" [level=2] [ref=f129e62]
+          - paragraph [ref=f129e63]: You might ask well why a proof, and I just have to say I feel a proof is the best way to see something intuitively. Here is my attempt at proving the long division algorithm. If you notice any mistakes please let me know on twitter or on a github issue on my blog or by any other means you can contact me with.
+          - paragraph [ref=f129e64]: First I’ll show an example of the long-division algorithm the way I learned it in school. This is honestly what I first wrote down to get the correct mental model of the algorithm.
+          - heading "Example" [level=3] [ref=f129e65]
+          - paragraph [ref=f129e66]: So, first we will divide 128 by 5 just as an example.
+          - paragraph [ref=f129e67]: "We set up the equation:"
+          - generic [ref=f129e69]:
+            - math [ref=f129e71]:
+              - generic [ref=f129e81]:
+                - generic [ref=f129e82]: "5"
+                - generic [ref=f129e83]:
+                  - generic [ref=f129e84]:
+                    - generic: )
+                    - generic [ref=f129e86]: "128"
+                  - generic [ref=f129e87]: ‾
+            - generic [ref=f129e95]:
+              - generic [ref=f129e96]: 5; 1
+              - generic [ref=f129e97]:
+                - text: "5"
+                - generic [ref=f129e102]:
+                  - generic [ref=f129e103]: )
+                  - text: "128"
+          - paragraph [ref=f129e110]:
+            - text: We first notice five doesn’t go into 1 so we do our first division of five on 12 instead five goes into 12 two times so we write two on top and subtract
+            - generic [ref=f129e111]:
+              - math [ref=f129e113]:
+                - generic [ref=f129e115]:
+                  - generic [ref=f129e116]: "2"
+                  - generic [ref=f129e117]: ×
+                  - generic [ref=f129e118]: "5"
+              - generic [aria-hidden] [ref=f129e119]:
+                - generic [ref=f129e120]: 2 ×
+                - generic [ref=f129e121]: "5"
+            - text: or
+            - generic [ref=f129e122]:
+              - math [ref=f129e124]:
+                - generic [ref=f129e125]: "10"
+              - generic [ref=f129e129]: "10"
+            - text: ":"
+          - generic [ref=f129e131]:
+            - math [ref=f129e133]:
+              - generic [ref=f129e135]:
+                - generic [ref=f129e136]: "2"
+                - generic [ref=f129e144]:
+                  - generic [ref=f129e145]: "5"
+                  - generic [ref=f129e146]:
+                    - generic [ref=f129e147]:
+                      - generic: )
+                      - generic [ref=f129e149]: "128"
+                    - generic [ref=f129e150]: ‾
+                - generic [ref=f129e155]:
+                  - generic [ref=f129e156]: −
+                  - generic [ref=f129e157]:
+                    - generic [ref=f129e158]: "10"
+                    - generic [ref=f129e159]: ‾
+            - generic [ref=f129e167]:
+              - generic [ref=f129e168]:
+                - text: 5; 1
+                - generic [ref=f129e169]: "2"
+              - generic [ref=f129e170]:
+                - text: "5"
+                - generic [ref=f129e175]:
+                  - generic [ref=f129e176]: )
+                  - text: "128"
+              - generic [ref=f129e181]:
+                - text: −
+                - generic [ref=f129e182]: "10"
+          - paragraph [ref=f129e194]: "that subtraction produces two:"
+          - generic [ref=f129e196]:
+            - math [ref=f129e198]:
+              - generic [ref=f129e200]:
+                - generic [ref=f129e201]: "2"
+                - generic [ref=f129e209]:
+                  - generic [ref=f129e210]: "5"
+                  - generic [ref=f129e211]:
+                    - generic [ref=f129e212]:
+                      - generic: )
+                      - generic [ref=f129e214]: "128"
+                    - generic [ref=f129e215]: ‾
+                - generic [ref=f129e220]:
+                  - generic [ref=f129e221]: −
+                  - generic [ref=f129e222]:
+                    - generic [ref=f129e223]: "10"
+                    - generic [ref=f129e224]: ‾
+                - generic [ref=f129e225]: "2"
+            - generic [ref=f129e237]:
+              - generic [ref=f129e238]:
+                - text: 5; 1
+                - generic [ref=f129e239]: "2"
+              - generic [ref=f129e240]:
+                - text: "5"
+                - generic [ref=f129e245]:
+                  - generic [ref=f129e246]: )
+                  - text: "128"
+              - generic [ref=f129e251]:
+                - text: −
+                - generic [ref=f129e252]: "10"
+              - generic [ref=f129e261]:
+                - text: −1
+                - generic [ref=f129e262]: "2"
+          - paragraph [ref=f129e266]: "Then we bring down the 8:"
+          - generic [ref=f129e268]:
+            - math [ref=f129e270]:
+              - generic [ref=f129e272]:
+                - generic [ref=f129e273]: "2"
+                - generic [ref=f129e281]:
+                  - generic [ref=f129e282]: "5"
+                  - generic [ref=f129e283]:
+                    - generic [ref=f129e284]:
+                      - generic: )
+                      - generic [ref=f129e286]: "128"
+                    - generic [ref=f129e287]: ‾
+                - generic [ref=f129e292]:
+                  - generic [ref=f129e293]: −
+                  - generic [ref=f129e294]:
+                    - generic [ref=f129e295]: "10"
+                    - generic [ref=f129e296]: ‾
+                  - generic: ↓
+                - generic [ref=f129e298]: "28"
+            - generic [ref=f129e310]:
+              - generic [ref=f129e311]:
+                - text: 5; 1
+                - generic [ref=f129e312]: "2"
+              - generic [ref=f129e313]:
+                - text: "5"
+                - generic [ref=f129e318]:
+                  - generic [ref=f129e319]: )
+                  - text: "128"
+              - generic [ref=f129e324]:
+                - text: −
+                - generic [ref=f129e325]: "10"
+                - generic [ref=f129e334]: ↓
+              - generic [ref=f129e337]:
+                - text: −1
+                - generic [ref=f129e338]: "28"
+          - paragraph [ref=f129e342]: "and repeat until we get:"
+          - generic [ref=f129e344]:
+            - math [ref=f129e346]:
+              - generic [ref=f129e348]:
+                - generic [ref=f129e353]:
+                  - generic [ref=f129e354]: "25"
+                  - generic [ref=f129e355]:
+                    - generic [ref=f129e356]: "3"
+                    - generic [ref=f129e357]: "5"
+                - generic [ref=f129e361]:
+                  - generic [ref=f129e362]: "5"
+                  - generic [ref=f129e363]:
+                    - generic [ref=f129e364]:
+                      - generic: )
+                      - generic [ref=f129e366]: "128"
+                    - generic [ref=f129e367]: ‾
+                - generic [ref=f129e372]:
+                  - generic [ref=f129e373]: −
+                  - generic [ref=f129e374]:
+                    - generic [ref=f129e375]: "10"
+                    - generic [ref=f129e376]: ‾
+                  - generic: ↓
+                - generic [ref=f129e378]: "28"
+                - generic [ref=f129e387]:
+                  - generic [ref=f129e388]: −
+                  - generic [ref=f129e389]:
+                    - generic [ref=f129e390]: "25"
+                    - generic [ref=f129e391]: ‾
+                - generic [ref=f129e392]: "3"
+            - generic [ref=f129e404]:
+              - generic [ref=f129e405]:
+                - text: 5; 1
+                - generic [ref=f129e406]:
+                  - text: "25"
+                  - generic [ref=f129e411]:
+                    - generic [ref=f129e412]: "5"
+                    - generic [ref=f129e415]: "3"
+              - generic [ref=f129e420]:
+                - text: "5"
+                - generic [ref=f129e425]:
+                  - generic [ref=f129e426]: )
+                  - text: "1283"
+              - generic [ref=f129e431]:
+                - text: −
+                - generic [ref=f129e432]: "10"
+                - generic [ref=f129e441]: ↓
+              - generic [ref=f129e444]:
+                - text: −1
+                - generic [ref=f129e445]: "28"
+              - generic [ref=f129e446]:
+                - text: "1"
+                - generic [ref=f129e447]:
+                  - text: −
+                  - generic [ref=f129e448]: "25"
+              - generic [ref=f129e457]:
+                - text: −12
+                - generic [ref=f129e458]: "3"
+          - heading "Clearing up Some Hand-wavyness" [level=2] [ref=f129e462]
+          - paragraph [ref=f129e463]: "So, there are some parts there that may seem a little mysterious and hand-wavy, so lets start by clearing those up. First of all at this step where we subtract 10:"
+          - generic [ref=f129e465]:
+            - math [ref=f129e467]:
+              - generic [ref=f129e469]:
+                - generic [ref=f129e470]: "2"
+                - generic [ref=f129e478]:
+                  - generic [ref=f129e479]: "5"
+                  - generic [ref=f129e480]:
+                    - generic [ref=f129e481]:
+                      - generic: )
+                      - generic [ref=f129e483]: "128"
+                    - generic [ref=f129e484]: ‾
+                - generic [ref=f129e489]:
+                  - generic [ref=f129e490]: −
+                  - generic [ref=f129e491]:
+                    - generic [ref=f129e492]: "10"
+                    - generic [ref=f129e493]: ‾
+            - generic [ref=f129e501]:
+              - generic [ref=f129e502]:
+                - text: 5; 1
+                - generic [ref=f129e503]: "2"
+              - generic [ref=f129e504]:
+                - text: "5"
+                - generic [ref=f129e509]:
+                  - generic [ref=f129e510]: )
+                  - text: "128"
+              - generic [ref=f129e515]:
+                - text: −
+                - generic [ref=f129e516]: "10"
+          - paragraph [ref=f129e528]: We are really or atleast can really divide 5 from 12, if you want to think of it that way 5 from 12*10 which is 120. and subtracting 100 which five goes into 100 twenty times.
+          - generic [ref=f129e530]:
+            - math [ref=f129e532]:
+              - generic [ref=f129e534]:
+                - generic [ref=f129e535]: "20"
+                - generic [ref=f129e543]:
+                  - generic [ref=f129e544]: "5"
+                  - generic [ref=f129e545]:
+                    - generic [ref=f129e546]:
+                      - generic: )
+                      - generic [ref=f129e548]: "128"
+                    - generic [ref=f129e549]: ‾
+                - generic [ref=f129e554]:
+                  - generic [ref=f129e555]: −
+                  - generic [ref=f129e556]:
+                    - generic [ref=f129e557]: "100"
+                    - generic [ref=f129e558]: ‾
+            - generic [ref=f129e566]:
+              - generic [ref=f129e567]:
+                - text: 5; 1
+                - generic [ref=f129e568]: "20"
+              - generic [ref=f129e569]:
+                - text: "5"
+                - generic [ref=f129e574]:
+                  - generic [ref=f129e575]: )
+                  - text: "128"
+              - generic [ref=f129e580]:
+                - text: −
+                - generic [ref=f129e581]: "100"
+          - paragraph [ref=f129e593]: "This mental model will come in handy for our proof. There are some other mental models that will help us for example notice that the right side of this equation is our result rewritten:"
+          - generic [ref=f129e595]:
+            - math [ref=f129e597]:
+              - generic [ref=f129e599]:
+                - generic [ref=f129e600]: "25"
+                - generic [ref=f129e601]:
+                  - generic [ref=f129e602]: "3"
+                  - generic [ref=f129e603]: "5"
+                - generic [ref=f129e604]: =
+                - generic [ref=f129e605]: "20"
+                - generic [ref=f129e606]: +
+                - generic [ref=f129e607]: "5"
+                - generic [ref=f129e608]: +
+                - generic [ref=f129e609]:
+                  - generic [ref=f129e610]: "3"
+                  - generic [ref=f129e611]: "5"
+            - generic [aria-hidden] [ref=f129e612]:
+              - generic [ref=f129e613]:
+                - text: "25"
+                - generic [ref=f129e618]:
+                  - generic [ref=f129e619]: "5"
+                  - generic [ref=f129e621]: "3"
+                - text: =
+              - generic [ref=f129e625]: 20 +
+              - generic [ref=f129e626]: 5 +
+              - generic [ref=f129e632]:
+                - generic [ref=f129e633]: "5"
+                - generic [ref=f129e635]: "3"
+          - paragraph [ref=f129e639]: Or we could rewrite our division as
+          - generic [ref=f129e641]:
+            - math [ref=f129e643]:
+              - generic [ref=f129e645]:
+                - generic [ref=f129e646]:
+                  - generic [ref=f129e647]: "128"
+                  - generic [ref=f129e648]: "5"
+                - generic [ref=f129e649]: =
+                - generic [ref=f129e650]:
+                  - generic [ref=f129e651]: "1"
+                  - generic [ref=f129e652]: "5"
+                - generic [ref=f129e653]: ⋅
+                - generic [ref=f129e654]: (
+                - generic [ref=f129e655]: "100"
+                - generic [ref=f129e656]: +
+                - generic [ref=f129e657]: "20"
+                - generic [ref=f129e658]: +
+                - generic [ref=f129e659]: "8"
+                - generic [ref=f129e660]: )
+            - generic [aria-hidden] [ref=f129e661]:
+              - generic [ref=f129e662]:
+                - generic [ref=f129e667]:
+                  - generic [ref=f129e668]: "5"
+                  - generic [ref=f129e670]: "128"
+                - text: =
+              - generic [ref=f129e674]:
+                - generic [ref=f129e679]:
+                  - generic [ref=f129e680]: "5"
+                  - generic [ref=f129e682]: "1"
+                - text: ⋅
+              - generic [ref=f129e686]: (100 +
+              - generic [ref=f129e687]: 20 +
+              - generic [ref=f129e688]: 8)
+          - heading "First Proof Attempt" [level=2] [ref=f129e689]
+          - paragraph [ref=f129e690]: "WARNING: this is gonna get a bit more math-intensive than the rest of the post after this point…"
+          - paragraph [ref=f129e691]: This was my first attempt to the proof which I did that night upon reading the HN comment, though it appears correct to me, I’m not sure I like it as much as the second Proof Attempt I have below.
+          - paragraph [ref=f129e692]:
+            - text: Thus we see the general form is like the following where all numbers,
+            - generic [ref=f129e693]:
+              - math [ref=f129e695]:
+                - generic [ref=f129e697]:
+                  - generic [ref=f129e698]: "n"
+                  - generic [ref=f129e699]: ","
+                  - generic [ref=f129e700]:
+                    - generic [ref=f129e701]: x
+                    - generic [ref=f129e702]: "1"
+                  - generic [ref=f129e703]: ","
+                  - generic [ref=f129e704]:
+                    - generic [ref=f129e705]: x
+                    - generic [ref=f129e706]: "2"
+                  - generic [ref=f129e707]: ","
+                  - generic [ref=f129e708]: …
+                  - generic [ref=f129e709]: ","
+                  - generic [ref=f129e710]:
+                    - generic [ref=f129e711]: x
+                    - generic [ref=f129e712]: "y"
+              - generic [ref=f129e714]:
+                - text: n,
+                - generic [ref=f129e715]:
+                  - text: x
+                  - generic [ref=f129e716]: "1"
+                - text: ","
+                - generic [ref=f129e724]:
+                  - text: x
+                  - generic [ref=f129e725]: "2"
+                - text: ", … ,"
+                - generic [ref=f129e733]:
+                  - text: x
+                  - generic [ref=f129e734]: "y"
+            - text: ", are of the set"
+            - generic [ref=f129e742]:
+              - math [ref=f129e744]:
+                - generic [ref=f129e746]:
+                  - generic [ref=f129e747]: "{"
+                  - generic [ref=f129e748]: "0"
+                  - generic [ref=f129e749]: ","
+                  - generic [ref=f129e750]: "1"
+                  - generic [ref=f129e751]: ","
+                  - generic [ref=f129e752]: "2"
+                  - generic [ref=f129e753]: ","
+                  - generic [ref=f129e754]: "3"
+                  - generic [ref=f129e755]: ","
+                  - generic [ref=f129e756]: …
+                  - generic [ref=f129e757]: "}"
+              - generic [ref=f129e759]: "{0, 1, 2, 3, …}"
+            - text: and
+            - generic [ref=f129e760]:
+              - math [ref=f129e762]:
+                - generic [ref=f129e763]: m
+              - generic [ref=f129e767]: m
+            - text: is of the set
+            - generic [ref=f129e768]:
+              - math [ref=f129e770]:
+                - generic [ref=f129e772]:
+                  - generic [ref=f129e773]: "{"
+                  - generic [ref=f129e774]: "1"
+                  - generic [ref=f129e775]: ","
+                  - generic [ref=f129e776]: "2"
+                  - generic [ref=f129e777]: ","
+                  - generic [ref=f129e778]: "3"
+                  - generic [ref=f129e779]: ","
+                  - generic [ref=f129e780]: …
+                  - generic [ref=f129e781]: "}"
+              - generic [ref=f129e783]: "{1, 2, 3, …}"
+            - text: .
+          - generic [ref=f129e785]:
+            - math [ref=f129e787]:
+              - generic [ref=f129e789]:
+                - generic [ref=f129e793]:
+                  - generic [ref=f129e794]:
+                    - generic [ref=f129e795]: x
+                    - generic [ref=f129e796]: "1"
+                  - generic [ref=f129e797]: +
+                  - generic [ref=f129e798]:
+                    - generic [ref=f129e799]: x
+                    - generic [ref=f129e800]: "2"
+                  - generic [ref=f129e801]: +
+                  - generic [ref=f129e802]: …
+                  - generic [ref=f129e803]: +
+                  - generic [ref=f129e804]:
+                    - generic [ref=f129e805]: x
+                    - generic [ref=f129e806]: "y"
+                  - generic [ref=f129e807]: +
+                  - generic [ref=f129e808]:
+                    - generic [ref=f129e809]:
+                      - generic [ref=f129e810]: "n"
+                      - generic [ref=f129e811]: −
+                      - generic [ref=f129e812]: m
+                      - generic [ref=f129e813]:
+                        - generic [ref=f129e814]: x
+                        - generic [ref=f129e815]: "1"
+                      - generic [ref=f129e816]: −
+                      - generic [ref=f129e817]: m
+                      - generic [ref=f129e818]:
+                        - generic [ref=f129e819]: x
+                        - generic [ref=f129e820]: "2"
+                      - generic [ref=f129e821]: −
+                      - generic [ref=f129e822]: …
+                      - generic [ref=f129e823]: −
+                      - generic [ref=f129e824]: m
+                      - generic [ref=f129e825]:
+                        - generic [ref=f129e826]: x
+                        - generic [ref=f129e827]: "y"
+                    - generic [ref=f129e828]: m
+                - generic [ref=f129e832]:
+                  - generic [ref=f129e833]: m
+                  - generic [ref=f129e834]:
+                    - generic [ref=f129e835]:
+                      - generic: )
+                      - generic [ref=f129e837]: "n"
+                    - generic [ref=f129e838]: ‾
+                - generic [ref=f129e842]:
+                  - generic [ref=f129e843]: −
+                  - generic [ref=f129e844]:
+                    - generic [ref=f129e845]:
+                      - generic [ref=f129e846]: m
+                      - generic [ref=f129e847]:
+                        - generic [ref=f129e848]: x
+                        - generic [ref=f129e849]: "1"
+                    - generic [ref=f129e850]: ‾
+                - generic [ref=f129e854]:
+                  - generic [ref=f129e855]: "n"
+                  - generic [ref=f129e856]: −
+                  - generic [ref=f129e857]: m
+                  - generic [ref=f129e858]:
+                    - generic [ref=f129e859]: x
+                    - generic [ref=f129e860]: "1"
+                - generic [ref=f129e864]:
+                  - generic [ref=f129e865]: −
+                  - generic [ref=f129e866]:
+                    - generic [ref=f129e867]:
+                      - generic [ref=f129e868]: m
+                      - generic [ref=f129e869]:
+                        - generic [ref=f129e870]: x
+                        - generic [ref=f129e871]: "2"
+                    - generic [ref=f129e872]: ‾
+                - generic [ref=f129e876]:
+                  - generic [ref=f129e877]: "n"
+                  - generic [ref=f129e878]: −
+                  - generic [ref=f129e879]: m
+                  - generic [ref=f129e880]:
+                    - generic [ref=f129e881]: x
+                    - generic [ref=f129e882]: "1"
+                  - generic [ref=f129e883]: −
+                  - generic [ref=f129e884]: m
+                  - generic [ref=f129e885]:
+                    - generic [ref=f129e886]: x
+                    - generic [ref=f129e887]: "2"
+                - generic [ref=f129e891]:
+                  - generic [ref=f129e892]: −
+                  - generic [ref=f129e893]:
+                    - generic [ref=f129e894]: …
+                    - generic [ref=f129e895]: ‾
+                - generic [ref=f129e899]:
+                  - generic [ref=f129e900]: "n"
+                  - generic [ref=f129e901]: −
+                  - generic [ref=f129e902]: m
+                  - generic [ref=f129e903]:
+                    - generic [ref=f129e904]: x
+                    - generic [ref=f129e905]: "1"
+                  - generic [ref=f129e906]: −
+                  - generic [ref=f129e907]: m
+                  - generic [ref=f129e908]:
+                    - generic [ref=f129e909]: x
+                    - generic [ref=f129e910]: "2"
+                  - generic [ref=f129e911]: −
+                  - generic [ref=f129e912]: …
+                  - generic [ref=f129e913]: −
+                  - generic [ref=f129e914]: m
+                  - generic [ref=f129e915]:
+                    - generic [ref=f129e916]: x
+                    - generic [ref=f129e917]: "y"
+            - generic [ref=f129e925]:
+              - generic [ref=f129e926]:
+                - text: 5;
+                - generic [ref=f129e927]:
+                  - text: x
+                  - generic [ref=f129e928]: "1"
+                - text: +
+                - generic [ref=f129e936]:
+                  - text: x
+                  - generic [ref=f129e937]: "2"
+                - text: + … +
+                - generic [ref=f129e945]:
+                  - text: x
+                  - generic [ref=f129e946]: "y"
+                - text: +
+                - generic [ref=f129e958]:
+                  - generic [ref=f129e959]: m
+                  - generic [ref=f129e963]:
+                    - text: n−m
+                    - generic [ref=f129e964]:
+                      - text: x
+                      - generic [ref=f129e965]: "1"
+                    - text: −m
+                    - generic [ref=f129e973]:
+                      - text: x
+                      - generic [ref=f129e974]: "2"
+                    - text: −…−m
+                    - generic [ref=f129e982]:
+                      - text: x
+                      - generic [ref=f129e983]: "y"
+              - generic [ref=f129e994]:
+                - text: m
+                - generic [ref=f129e999]:
+                  - generic [ref=f129e1000]: )
+                  - text: 1n
+              - generic [ref=f129e1004]:
+                - text: −
+                - generic [ref=f129e1010]:
+                  - text: m
+                  - generic [ref=f129e1011]:
+                    - text: x
+                    - generic [ref=f129e1012]: "1"
+              - generic [ref=f129e1023]:
+                - text: −n − m
+                - generic [ref=f129e1024]:
+                  - text: x
+                  - generic [ref=f129e1025]: "1"
+              - generic [ref=f129e1033]:
+                - text: −
+                - generic [ref=f129e1039]:
+                  - text: m
+                  - generic [ref=f129e1040]:
+                    - text: x
+                    - generic [ref=f129e1041]: "2"
+              - generic [ref=f129e1052]:
+                - text: −n − m
+                - generic [ref=f129e1053]:
+                  - text: x
+                  - generic [ref=f129e1054]: "1"
+                - text: − m
+                - generic [ref=f129e1062]:
+                  - text: x
+                  - generic [ref=f129e1063]: "2"
+              - generic [ref=f129e1071]:
+                - text: −
+                - generic [ref=f129e1072]: …
+              - generic [ref=f129e1081]:
+                - text: −n − m
+                - generic [ref=f129e1082]:
+                  - text: x
+                  - generic [ref=f129e1083]: "1"
+                - text: − m
+                - generic [ref=f129e1091]:
+                  - text: x
+                  - generic [ref=f129e1092]: "2"
+                - text: − … − m
+                - generic [ref=f129e1100]:
+                  - text: x
+                  - generic [ref=f129e1101]: "y"
+          - paragraph [ref=f129e1112]:
+            - text: So, we know
+            - generic [ref=f129e1113]:
+              - math [ref=f129e1115]:
+                - generic [ref=f129e1117]:
+                  - generic [ref=f129e1118]: "n"
+                  - generic [ref=f129e1119]: −
+                  - generic [ref=f129e1120]: m
+                  - generic [ref=f129e1121]:
+                    - generic [ref=f129e1122]: x
+                    - generic [ref=f129e1123]: "1"
+                  - generic [ref=f129e1124]: −
+                  - generic [ref=f129e1125]: m
+                  - generic [ref=f129e1126]:
+                    - generic [ref=f129e1127]: x
+                    - generic [ref=f129e1128]: "2"
+                  - generic [ref=f129e1129]: −
+                  - generic [ref=f129e1130]: …
+                  - generic [ref=f129e1131]: −
+                  - generic [ref=f129e1132]: m
+                  - generic [ref=f129e1133]:
+                    - generic [ref=f129e1134]: x
+                    - generic [ref=f129e1135]: "y"
+              - generic [aria-hidden] [ref=f129e1136]:
+                - generic [ref=f129e1137]: n −
+                - generic [ref=f129e1138]:
+                  - text: m
+                  - generic [ref=f129e1139]:
+                    - text: x
+                    - generic [ref=f129e1140]: "1"
+                  - text: −
+                - generic [ref=f129e1148]:
+                  - text: m
+                  - generic [ref=f129e1149]:
+                    - text: x
+                    - generic [ref=f129e1150]: "2"
+                  - text: −
+                - generic [ref=f129e1158]: … −
+                - generic [ref=f129e1159]:
+                  - text: m
+                  - generic [ref=f129e1160]:
+                    - text: x
+                    - generic [ref=f129e1161]: "y"
+            - text: is the remainder, and
+            - generic [ref=f129e1169]:
+              - math [ref=f129e1171]:
+                - generic [ref=f129e1173]:
+                  - generic [ref=f129e1174]:
+                    - generic [ref=f129e1175]: x
+                    - generic [ref=f129e1176]: "1"
+                  - generic [ref=f129e1177]: +
+                  - generic [ref=f129e1178]:
+                    - generic [ref=f129e1179]: x
+                    - generic [ref=f129e1180]: "2"
+                  - generic [ref=f129e1181]: +
+                  - generic [ref=f129e1182]: …
+                  - generic [ref=f129e1183]: +
+                  - generic [ref=f129e1184]:
+                    - generic [ref=f129e1185]: x
+                    - generic [ref=f129e1186]: "y"
+                  - generic [ref=f129e1187]: +
+                  - generic [ref=f129e1188]:
+                    - generic [ref=f129e1189]:
+                      - generic [ref=f129e1190]: "n"
+                      - generic [ref=f129e1191]: −
+                      - generic [ref=f129e1192]: m
+                      - generic [ref=f129e1193]:
+                        - generic [ref=f129e1194]: x
+                        - generic [ref=f129e1195]: "1"
+                      - generic [ref=f129e1196]: −
+                      - generic [ref=f129e1197]: m
+                      - generic [ref=f129e1198]:
+                        - generic [ref=f129e1199]: x
+                        - generic [ref=f129e1200]: "2"
+                      - generic [ref=f129e1201]: −
+                      - generic [ref=f129e1202]: …
+                      - generic [ref=f129e1203]: −
+                      - generic [ref=f129e1204]: m
+                      - generic [ref=f129e1205]:
+                        - generic [ref=f129e1206]: x
+                        - generic [ref=f129e1207]: "y"
+                    - generic [ref=f129e1208]: m
+              - generic [aria-hidden] [ref=f129e1209]:
+                - generic [ref=f129e1210]:
+                  - generic [ref=f129e1211]:
+                    - text: x
+                    - generic [ref=f129e1212]: "1"
+                  - text: +
+                - generic [ref=f129e1220]:
+                  - generic [ref=f129e1221]:
+                    - text: x
+                    - generic [ref=f129e1222]: "2"
+                  - text: +
+                - generic [ref=f129e1230]: … +
+                - generic [ref=f129e1231]:
+                  - generic [ref=f129e1232]:
+                    - text: x
+                    - generic [ref=f129e1233]: "y"
+                  - text: +
+                - generic [ref=f129e1246]:
+                  - generic [ref=f129e1247]: m
+                  - generic [ref=f129e1251]:
+                    - text: n−m
+                    - generic [ref=f129e1252]:
+                      - text: x
+                      - generic [ref=f129e1253]: "1"
+                    - text: −m
+                    - generic [ref=f129e1261]:
+                      - text: x
+                      - generic [ref=f129e1262]: "2"
+                    - text: −…−m
+                    - generic [ref=f129e1270]:
+                      - text: x
+                      - generic [ref=f129e1271]: "y"
+            - text: is the result.
+          - paragraph [ref=f129e1282]: "Thus we need to prove equality of:"
+          - generic [ref=f129e1284]:
+            - math [ref=f129e1286]:
+              - generic [ref=f129e1288]:
+                - generic [ref=f129e1289]:
+                  - generic [ref=f129e1290]: "n"
+                  - generic [ref=f129e1291]: m
+                - generic [ref=f129e1292]: =
+                - generic [ref=f129e1293]:
+                  - generic [ref=f129e1294]: x
+                  - generic [ref=f129e1295]: "1"
+                - generic [ref=f129e1296]: +
+                - generic [ref=f129e1297]:
+                  - generic [ref=f129e1298]: x
+                  - generic [ref=f129e1299]: "2"
+                - generic [ref=f129e1300]: +
+                - generic [ref=f129e1301]: …
+                - generic [ref=f129e1302]: +
+                - generic [ref=f129e1303]:
+                  - generic [ref=f129e1304]: x
+                  - generic [ref=f129e1305]: "y"
+                - generic [ref=f129e1306]: +
+                - generic [ref=f129e1307]:
+                  - generic [ref=f129e1308]:
+                    - generic [ref=f129e1309]: "n"
+                    - generic [ref=f129e1310]: −
+                    - generic [ref=f129e1311]: m
+                    - generic [ref=f129e1312]:
+                      - generic [ref=f129e1313]: x
+                      - generic [ref=f129e1314]: "1"
+                    - generic [ref=f129e1315]: −
+                    - generic [ref=f129e1316]: m
+                    - generic [ref=f129e1317]:
+                      - generic [ref=f129e1318]: x
+                      - generic [ref=f129e1319]: "2"
+                    - generic [ref=f129e1320]: −
+                    - generic [ref=f129e1321]: …
+                    - generic [ref=f129e1322]: −
+                    - generic [ref=f129e1323]: m
+                    - generic [ref=f129e1324]:
+                      - generic [ref=f129e1325]: x
+                      - generic [ref=f129e1326]: "y"
+                  - generic [ref=f129e1327]: m
+            - generic [aria-hidden] [ref=f129e1328]:
+              - generic [ref=f129e1329]:
+                - generic [ref=f129e1334]:
+                  - generic [ref=f129e1335]: m
+                  - generic [ref=f129e1337]: "n"
+                - text: =
+              - generic [ref=f129e1341]:
+                - generic [ref=f129e1342]:
+                  - text: x
+                  - generic [ref=f129e1343]: "1"
+                - text: +
+              - generic [ref=f129e1351]:
+                - generic [ref=f129e1352]:
+                  - text: x
+                  - generic [ref=f129e1353]: "2"
+                - text: +
+              - generic [ref=f129e1361]: … +
+              - generic [ref=f129e1362]:
+                - generic [ref=f129e1363]:
+                  - text: x
+                  - generic [ref=f129e1364]: "y"
+                - text: +
+              - generic [ref=f129e1377]:
+                - generic [ref=f129e1378]: m
+                - generic [ref=f129e1380]:
+                  - text: n − m
+                  - generic [ref=f129e1381]:
+                    - text: x
+                    - generic [ref=f129e1382]: "1"
+                  - text: − m
+                  - generic [ref=f129e1390]:
+                    - text: x
+                    - generic [ref=f129e1391]: "2"
+                  - text: − … − m
+                  - generic [ref=f129e1399]:
+                    - text: x
+                    - generic [ref=f129e1400]: "y"
+          - paragraph [ref=f129e1411]:
+            - text: Let’s multiply each side of the equation by
+            - generic [ref=f129e1412]:
+              - math [ref=f129e1414]:
+                - generic [ref=f129e1415]: m
+              - generic [ref=f129e1419]: m
+            - text: and then prove equality by simplifying the right hand side.
+          - generic [ref=f129e1421]:
+            - math [ref=f129e1423]:
+              - generic [ref=f129e1425]:
+                - generic [ref=f129e1426]: m
+                - generic [ref=f129e1427]: ⋅
+                - generic [ref=f129e1428]:
+                  - generic [ref=f129e1429]: "n"
+                  - generic [ref=f129e1430]: m
+                - generic [ref=f129e1431]: =
+                - generic [ref=f129e1432]: m
+                - generic [ref=f129e1433]: ⋅
+                - generic [ref=f129e1434]: (
+                - generic [ref=f129e1435]:
+                  - generic [ref=f129e1436]: x
+                  - generic [ref=f129e1437]: "1"
+                - generic [ref=f129e1438]: +
+                - generic [ref=f129e1439]:
+                  - generic [ref=f129e1440]: x
+                  - generic [ref=f129e1441]: "2"
+                - generic [ref=f129e1442]: +
+                - generic [ref=f129e1443]: …
+                - generic [ref=f129e1444]: +
+                - generic [ref=f129e1445]:
+                  - generic [ref=f129e1446]: x
+                  - generic [ref=f129e1447]: "y"
+                - generic [ref=f129e1448]: +
+                - generic [ref=f129e1449]:
+                  - generic [ref=f129e1450]:
+                    - generic [ref=f129e1451]: "n"
+                    - generic [ref=f129e1452]: −
+                    - generic [ref=f129e1453]: m
+                    - generic [ref=f129e1454]:
+                      - generic [ref=f129e1455]: x
+                      - generic [ref=f129e1456]: "1"
+                    - generic [ref=f129e1457]: −
+                    - generic [ref=f129e1458]: m
+                    - generic [ref=f129e1459]:
+                      - generic [ref=f129e1460]: x
+                      - generic [ref=f129e1461]: "2"
+                    - generic [ref=f129e1462]: −
+                    - generic [ref=f129e1463]: …
+                    - generic [ref=f129e1464]: −
+                    - generic [ref=f129e1465]: m
+                    - generic [ref=f129e1466]:
+                      - generic [ref=f129e1467]: x
+                      - generic [ref=f129e1468]: "y"
+                  - generic [ref=f129e1469]: m
+                - generic [ref=f129e1470]: )
+            - generic [aria-hidden] [ref=f129e1471]:
+              - generic [ref=f129e1472]: m ⋅
+              - generic [ref=f129e1473]:
+                - generic [ref=f129e1478]:
+                  - generic [ref=f129e1479]: m
+                  - generic [ref=f129e1481]: "n"
+                - text: =
+              - generic [ref=f129e1485]: m ⋅
+              - generic [ref=f129e1486]:
+                - text: (
+                - generic [ref=f129e1487]:
+                  - text: x
+                  - generic [ref=f129e1488]: "1"
+                - text: +
+              - generic [ref=f129e1496]:
+                - generic [ref=f129e1497]:
+                  - text: x
+                  - generic [ref=f129e1498]: "2"
+                - text: +
+              - generic [ref=f129e1506]: … +
+              - generic [ref=f129e1507]:
+                - generic [ref=f129e1508]:
+                  - text: x
+                  - generic [ref=f129e1509]: "y"
+                - text: +
+              - generic [ref=f129e1517]:
+                - generic [ref=f129e1522]:
+                  - generic [ref=f129e1523]: m
+                  - generic [ref=f129e1525]:
+                    - text: n − m
+                    - generic [ref=f129e1526]:
+                      - text: x
+                      - generic [ref=f129e1527]: "1"
+                    - text: − m
+                    - generic [ref=f129e1535]:
+                      - text: x
+                      - generic [ref=f129e1536]: "2"
+                    - text: − … − m
+                    - generic [ref=f129e1544]:
+                      - text: x
+                      - generic [ref=f129e1545]: "y"
+                - text: )
+          - generic [ref=f129e1557]:
+            - math [ref=f129e1559]:
+              - generic [ref=f129e1561]:
+                - generic [ref=f129e1562]: "n"
+                - generic [ref=f129e1563]: =
+                - generic [ref=f129e1564]: m
+                - generic [ref=f129e1565]: ⋅
+                - generic [ref=f129e1566]: (
+                - generic [ref=f129e1567]:
+                  - generic [ref=f129e1568]: x
+                  - generic [ref=f129e1569]: "1"
+                - generic [ref=f129e1570]: +
+                - generic [ref=f129e1571]:
+                  - generic [ref=f129e1572]: x
+                  - generic [ref=f129e1573]: "2"
+                - generic [ref=f129e1574]: +
+                - generic [ref=f129e1575]: …
+                - generic [ref=f129e1576]: +
+                - generic [ref=f129e1577]:
+                  - generic [ref=f129e1578]: x
+                  - generic [ref=f129e1579]: "y"
+                - generic [ref=f129e1580]: )
+                - generic [ref=f129e1581]: +
+                - generic [ref=f129e1582]: m
+                - generic [ref=f129e1583]: ⋅
+                - generic [ref=f129e1584]: (
+                - generic [ref=f129e1585]:
+                  - generic [ref=f129e1586]:
+                    - generic [ref=f129e1587]: "n"
+                    - generic [ref=f129e1588]: −
+                    - generic [ref=f129e1589]: m
+                    - generic [ref=f129e1590]:
+                      - generic [ref=f129e1591]: x
+                      - generic [ref=f129e1592]: "1"
+                    - generic [ref=f129e1593]: −
+                    - generic [ref=f129e1594]: m
+                    - generic [ref=f129e1595]:
+                      - generic [ref=f129e1596]: x
+                      - generic [ref=f129e1597]: "2"
+                    - generic [ref=f129e1598]: −
+                    - generic [ref=f129e1599]: …
+                    - generic [ref=f129e1600]: −
+                    - generic [ref=f129e1601]: m
+                    - generic [ref=f129e1602]:
+                      - generic [ref=f129e1603]: x
+                      - generic [ref=f129e1604]: "y"
+                  - generic [ref=f129e1605]: m
+                - generic [ref=f129e1606]: )
+            - generic [aria-hidden] [ref=f129e1607]:
+              - generic [ref=f129e1608]: n =
+              - generic [ref=f129e1609]: m ⋅
+              - generic [ref=f129e1610]:
+                - text: (
+                - generic [ref=f129e1611]:
+                  - text: x
+                  - generic [ref=f129e1612]: "1"
+                - text: +
+              - generic [ref=f129e1620]:
+                - generic [ref=f129e1621]:
+                  - text: x
+                  - generic [ref=f129e1622]: "2"
+                - text: +
+              - generic [ref=f129e1630]: … +
+              - generic [ref=f129e1631]:
+                - generic [ref=f129e1632]:
+                  - text: x
+                  - generic [ref=f129e1633]: "y"
+                - text: ) +
+              - generic [ref=f129e1641]: m ⋅
+              - generic [ref=f129e1642]:
+                - text: (
+                - generic [ref=f129e1647]:
+                  - generic [ref=f129e1648]: m
+                  - generic [ref=f129e1650]:
+                    - text: n − m
+                    - generic [ref=f129e1651]:
+                      - text: x
+                      - generic [ref=f129e1652]: "1"
+                    - text: − m
+                    - generic [ref=f129e1660]:
+                      - text: x
+                      - generic [ref=f129e1661]: "2"
+                    - text: − … − m
+                    - generic [ref=f129e1669]:
+                      - text: x
+                      - generic [ref=f129e1670]: "y"
+                - text: )
+          - generic [ref=f129e1682]:
+            - math [ref=f129e1684]:
+              - generic [ref=f129e1686]:
+                - generic [ref=f129e1687]: "n"
+                - generic [ref=f129e1688]: =
+                - generic [ref=f129e1689]: m
+                - generic [ref=f129e1690]:
+                  - generic [ref=f129e1691]: x
+                  - generic [ref=f129e1692]: "1"
+                - generic [ref=f129e1693]: +
+                - generic [ref=f129e1694]: m
+                - generic [ref=f129e1695]:
+                  - generic [ref=f129e1696]: x
+                  - generic [ref=f129e1697]: "2"
+                - generic [ref=f129e1698]: +
+                - generic [ref=f129e1699]: …
+                - generic [ref=f129e1700]: +
+                - generic [ref=f129e1701]: m
+                - generic [ref=f129e1702]:
+                  - generic [ref=f129e1703]: x
+                  - generic [ref=f129e1704]: "y"
+                - generic [ref=f129e1705]: +
+                - generic [ref=f129e1706]: "n"
+                - generic [ref=f129e1707]: −
+                - generic [ref=f129e1708]: m
+                - generic [ref=f129e1709]:
+                  - generic [ref=f129e1710]: x
+                  - generic [ref=f129e1711]: "1"
+                - generic [ref=f129e1712]: −
+                - generic [ref=f129e1713]: m
+                - generic [ref=f129e1714]:
+                  - generic [ref=f129e1715]: x
+                  - generic [ref=f129e1716]: "2"
+                - generic [ref=f129e1717]: −
+                - generic [ref=f129e1718]: …
+                - generic [ref=f129e1719]: −
+                - generic [ref=f129e1720]: m
+                - generic [ref=f129e1721]:
+                  - generic [ref=f129e1722]: x
+                  - generic [ref=f129e1723]: "y"
+            - generic [aria-hidden] [ref=f129e1724]:
+              - generic [ref=f129e1725]: n =
+              - generic [ref=f129e1726]:
+                - text: m
+                - generic [ref=f129e1727]:
+                  - text: x
+                  - generic [ref=f129e1728]: "1"
+                - text: +
+              - generic [ref=f129e1736]:
+                - text: m
+                - generic [ref=f129e1737]:
+                  - text: x
+                  - generic [ref=f129e1738]: "2"
+                - text: +
+              - generic [ref=f129e1746]: … +
+              - generic [ref=f129e1747]:
+                - text: m
+                - generic [ref=f129e1748]:
+                  - text: x
+                  - generic [ref=f129e1749]: "y"
+                - text: +
+              - generic [ref=f129e1757]: n −
+              - generic [ref=f129e1758]:
+                - text: m
+                - generic [ref=f129e1759]:
+                  - text: x
+                  - generic [ref=f129e1760]: "1"
+                - text: −
+              - generic [ref=f129e1768]:
+                - text: m
+                - generic [ref=f129e1769]:
+                  - text: x
+                  - generic [ref=f129e1770]: "2"
+                - text: −
+              - generic [ref=f129e1778]: … −
+              - generic [ref=f129e1779]:
+                - text: m
+                - generic [ref=f129e1780]:
+                  - text: x
+                  - generic [ref=f129e1781]: "y"
+          - generic [ref=f129e1790]:
+            - math [ref=f129e1792]:
+              - generic [ref=f129e1794]:
+                - generic [ref=f129e1795]: "n"
+                - generic [ref=f129e1796]: =
+                - generic [ref=f129e1797]: "n"
+            - generic [aria-hidden] [ref=f129e1798]:
+              - generic [ref=f129e1799]: n =
+              - generic [ref=f129e1800]: "n"
+          - heading "Proof Attempt 2" [level=2] [ref=f129e1801]
+          - paragraph [ref=f129e1802]: This was my second and in my opinion more elegant approach that I wrote up sometime while I was reviewing my other proof to be posted. It’s very similar, but better in my opinion as I did not have to manipulate both sides of the equation (because generally manipulating both sides can get you into false proof territory.)
+          - paragraph [ref=f129e1803]: "We could do this one other way where we start at:"
+          - generic [ref=f129e1805]:
+            - math [ref=f129e1807]:
+              - generic [ref=f129e1809]:
+                - generic [ref=f129e1810]:
+                  - generic [ref=f129e1811]: "n"
+                  - generic [ref=f129e1812]: m
+                - generic [ref=f129e1813]: =
+                - generic [ref=f129e1814]:
+                  - generic [ref=f129e1815]: x
+                  - generic [ref=f129e1816]: "1"
+                - generic [ref=f129e1817]: +
+                - generic [ref=f129e1818]:
+                  - generic [ref=f129e1819]: x
+                  - generic [ref=f129e1820]: "2"
+                - generic [ref=f129e1821]: +
+                - generic [ref=f129e1822]: …
+                - generic [ref=f129e1823]: +
+                - generic [ref=f129e1824]:
+                  - generic [ref=f129e1825]: x
+                  - generic [ref=f129e1826]: "y"
+                - generic [ref=f129e1827]: +
+                - generic [ref=f129e1828]:
+                  - generic [ref=f129e1829]:
+                    - generic [ref=f129e1830]: "n"
+                    - generic [ref=f129e1831]: −
+                    - generic [ref=f129e1832]: m
+                    - generic [ref=f129e1833]:
+                      - generic [ref=f129e1834]: x
+                      - generic [ref=f129e1835]: "1"
+                    - generic [ref=f129e1836]: −
+                    - generic [ref=f129e1837]: m
+                    - generic [ref=f129e1838]:
+                      - generic [ref=f129e1839]: x
+                      - generic [ref=f129e1840]: "2"
+                    - generic [ref=f129e1841]: −
+                    - generic [ref=f129e1842]: …
+                    - generic [ref=f129e1843]: −
+                    - generic [ref=f129e1844]: m
+                    - generic [ref=f129e1845]:
+                      - generic [ref=f129e1846]: x
+                      - generic [ref=f129e1847]: "y"
+                  - generic [ref=f129e1848]: m
+            - generic [aria-hidden] [ref=f129e1849]:
+              - generic [ref=f129e1850]:
+                - generic [ref=f129e1855]:
+                  - generic [ref=f129e1856]: m
+                  - generic [ref=f129e1858]: "n"
+                - text: =
+              - generic [ref=f129e1862]:
+                - generic [ref=f129e1863]:
+                  - text: x
+                  - generic [ref=f129e1864]: "1"
+                - text: +
+              - generic [ref=f129e1872]:
+                - generic [ref=f129e1873]:
+                  - text: x
+                  - generic [ref=f129e1874]: "2"
+                - text: +
+              - generic [ref=f129e1882]: … +
+              - generic [ref=f129e1883]:
+                - generic [ref=f129e1884]:
+                  - text: x
+                  - generic [ref=f129e1885]: "y"
+                - text: +
+              - generic [ref=f129e1898]:
+                - generic [ref=f129e1899]: m
+                - generic [ref=f129e1901]:
+                  - text: n − m
+                  - generic [ref=f129e1902]:
+                    - text: x
+                    - generic [ref=f129e1903]: "1"
+                  - text: − m
+                  - generic [ref=f129e1911]:
+                    - text: x
+                    - generic [ref=f129e1912]: "2"
+                  - text: − … − m
+                  - generic [ref=f129e1920]:
+                    - text: x
+                    - generic [ref=f129e1921]: "y"
+          - paragraph [ref=f129e1932]: We could just simplify the right hand side of the equation to make it equal the left hand side.
+          - paragraph [ref=f129e1933]: (Distributive property of division and subtraction)
+          - generic [ref=f129e1935]:
+            - math [ref=f129e1937]:
+              - generic [ref=f129e1939]:
+                - generic [ref=f129e1940]:
+                  - generic [ref=f129e1941]: "n"
+                  - generic [ref=f129e1942]: m
+                - generic [ref=f129e1943]: =
+                - generic [ref=f129e1944]:
+                  - generic [ref=f129e1945]: x
+                  - generic [ref=f129e1946]: "1"
+                - generic [ref=f129e1947]: +
+                - generic [ref=f129e1948]:
+                  - generic [ref=f129e1949]: x
+                  - generic [ref=f129e1950]: "2"
+                - generic [ref=f129e1951]: +
+                - generic [ref=f129e1952]: …
+                - generic [ref=f129e1953]: +
+                - generic [ref=f129e1954]:
+                  - generic [ref=f129e1955]: x
+                  - generic [ref=f129e1956]: "y"
+                - generic [ref=f129e1957]: +
+                - generic [ref=f129e1958]:
+                  - generic [ref=f129e1959]: "n"
+                  - generic [ref=f129e1960]: m
+                - generic [ref=f129e1961]: −
+                - generic [ref=f129e1962]:
+                  - generic [ref=f129e1963]:
+                    - generic [ref=f129e1964]: m
+                    - generic [ref=f129e1965]:
+                      - generic [ref=f129e1966]: x
+                      - generic [ref=f129e1967]: "1"
+                  - generic [ref=f129e1968]: m
+                - generic [ref=f129e1969]: −
+                - generic [ref=f129e1970]:
+                  - generic [ref=f129e1971]:
+                    - generic [ref=f129e1972]: m
+                    - generic [ref=f129e1973]:
+                      - generic [ref=f129e1974]: x
+                      - generic [ref=f129e1975]: "2"
+                  - generic [ref=f129e1976]: m
+                - generic [ref=f129e1977]: −
+                - generic [ref=f129e1978]: …
+                - generic [ref=f129e1979]: −
+                - generic [ref=f129e1980]:
+                  - generic [ref=f129e1981]:
+                    - generic [ref=f129e1982]: m
+                    - generic [ref=f129e1983]:
+                      - generic [ref=f129e1984]: x
+                      - generic [ref=f129e1985]: "y"
+                  - generic [ref=f129e1986]: m
+            - generic [aria-hidden] [ref=f129e1987]:
+              - generic [ref=f129e1988]:
+                - generic [ref=f129e1993]:
+                  - generic [ref=f129e1994]: m
+                  - generic [ref=f129e1996]: "n"
+                - text: =
+              - generic [ref=f129e2000]:
+                - generic [ref=f129e2001]:
+                  - text: x
+                  - generic [ref=f129e2002]: "1"
+                - text: +
+              - generic [ref=f129e2010]:
+                - generic [ref=f129e2011]:
+                  - text: x
+                  - generic [ref=f129e2012]: "2"
+                - text: +
+              - generic [ref=f129e2020]: … +
+              - generic [ref=f129e2021]:
+                - generic [ref=f129e2022]:
+                  - text: x
+                  - generic [ref=f129e2023]: "y"
+                - text: +
+              - generic [ref=f129e2031]:
+                - generic [ref=f129e2036]:
+                  - generic [ref=f129e2037]: m
+                  - generic [ref=f129e2039]: "n"
+                - text: −
+              - generic [ref=f129e2043]:
+                - generic [ref=f129e2048]:
+                  - generic [ref=f129e2049]: m
+                  - generic [ref=f129e2051]:
+                    - text: m
+                    - generic [ref=f129e2052]:
+                      - text: x
+                      - generic [ref=f129e2053]: "1"
+                - text: −
+              - generic [ref=f129e2064]:
+                - generic [ref=f129e2069]:
+                  - generic [ref=f129e2070]: m
+                  - generic [ref=f129e2072]:
+                    - text: m
+                    - generic [ref=f129e2073]:
+                      - text: x
+                      - generic [ref=f129e2074]: "2"
+                - text: −
+              - generic [ref=f129e2085]: … −
+              - generic [ref=f129e2091]:
+                - generic [ref=f129e2092]: m
+                - generic [ref=f129e2094]:
+                  - text: m
+                  - generic [ref=f129e2095]:
+                    - text: x
+                    - generic [ref=f129e2096]: "y"
+          - paragraph [ref=f129e2107]: (Cancelling out like terms with division)
+          - generic [ref=f129e2109]:
+            - math [ref=f129e2111]:
+              - generic [ref=f129e2113]:
+                - generic [ref=f129e2114]:
+                  - generic [ref=f129e2115]: "n"
+                  - generic [ref=f129e2116]: m
+                - generic [ref=f129e2117]: =
+                - generic [ref=f129e2118]:
+                  - generic [ref=f129e2119]: x
+                  - generic [ref=f129e2120]: "1"
+                - generic [ref=f129e2121]: +
+                - generic [ref=f129e2122]:
+                  - generic [ref=f129e2123]: x
+                  - generic [ref=f129e2124]: "2"
+                - generic [ref=f129e2125]: +
+                - generic [ref=f129e2126]: …
+                - generic [ref=f129e2127]: +
+                - generic [ref=f129e2128]:
+                  - generic [ref=f129e2129]: x
+                  - generic [ref=f129e2130]: "y"
+                - generic [ref=f129e2131]: +
+                - generic [ref=f129e2132]:
+                  - generic [ref=f129e2133]: "n"
+                  - generic [ref=f129e2134]: m
+                - generic [ref=f129e2135]: −
+                - generic [ref=f129e2136]:
+                  - generic [ref=f129e2137]: x
+                  - generic [ref=f129e2138]: "1"
+                - generic [ref=f129e2139]: −
+                - generic [ref=f129e2140]:
+                  - generic [ref=f129e2141]: x
+                  - generic [ref=f129e2142]: "2"
+                - generic [ref=f129e2143]: −
+                - generic [ref=f129e2144]: …
+                - generic [ref=f129e2145]: −
+                - generic [ref=f129e2146]:
+                  - generic [ref=f129e2147]: x
+                  - generic [ref=f129e2148]: "y"
+            - generic [aria-hidden] [ref=f129e2149]:
+              - generic [ref=f129e2150]:
+                - generic [ref=f129e2155]:
+                  - generic [ref=f129e2156]: m
+                  - generic [ref=f129e2158]: "n"
+                - text: =
+              - generic [ref=f129e2162]:
+                - generic [ref=f129e2163]:
+                  - text: x
+                  - generic [ref=f129e2164]: "1"
+                - text: +
+              - generic [ref=f129e2172]:
+                - generic [ref=f129e2173]:
+                  - text: x
+                  - generic [ref=f129e2174]: "2"
+                - text: +
+              - generic [ref=f129e2182]: … +
+              - generic [ref=f129e2183]:
+                - generic [ref=f129e2184]:
+                  - text: x
+                  - generic [ref=f129e2185]: "y"
+                - text: +
+              - generic [ref=f129e2193]:
+                - generic [ref=f129e2198]:
+                  - generic [ref=f129e2199]: m
+                  - generic [ref=f129e2201]: "n"
+                - text: −
+              - generic [ref=f129e2205]:
+                - generic [ref=f129e2206]:
+                  - text: x
+                  - generic [ref=f129e2207]: "1"
+                - text: −
+              - generic [ref=f129e2215]:
+                - generic [ref=f129e2216]:
+                  - text: x
+                  - generic [ref=f129e2217]: "2"
+                - text: −
+              - generic [ref=f129e2225]: … −
+              - generic [ref=f129e2227]:
+                - text: x
+                - generic [ref=f129e2228]: "y"
+          - paragraph [ref=f129e2236]: (Commutative property of addition/subtraction)
+          - generic [ref=f129e2238]:
+            - math [ref=f129e2240]:
+              - generic [ref=f129e2242]:
+                - generic [ref=f129e2243]:
+                  - generic [ref=f129e2244]: "n"
+                  - generic [ref=f129e2245]: m
+                - generic [ref=f129e2246]: =
+                - generic [ref=f129e2247]: (
+                - generic [ref=f129e2248]:
+                  - generic [ref=f129e2249]: x
+                  - generic [ref=f129e2250]: "1"
+                - generic [ref=f129e2251]: −
+                - generic [ref=f129e2252]:
+                  - generic [ref=f129e2253]: x
+                  - generic [ref=f129e2254]: "1"
+                - generic [ref=f129e2255]: )
+                - generic [ref=f129e2256]: +
+                - generic [ref=f129e2257]: (
+                - generic [ref=f129e2258]:
+                  - generic [ref=f129e2259]: x
+                  - generic [ref=f129e2260]: "2"
+                - generic [ref=f129e2261]: −
+                - generic [ref=f129e2262]:
+                  - generic [ref=f129e2263]: x
+                  - generic [ref=f129e2264]: "2"
+                - generic [ref=f129e2265]: )
+                - generic [ref=f129e2266]: +
+                - generic [ref=f129e2267]: …
+                - generic [ref=f129e2268]: +
+                - generic [ref=f129e2269]: (
+                - generic [ref=f129e2270]:
+                  - generic [ref=f129e2271]: x
+                  - generic [ref=f129e2272]: "y"
+                - generic [ref=f129e2273]: −
+                - generic [ref=f129e2274]:
+                  - generic [ref=f129e2275]: x
+                  - generic [ref=f129e2276]: "y"
+                - generic [ref=f129e2277]: )
+                - generic [ref=f129e2278]: +
+                - generic [ref=f129e2279]:
+                  - generic [ref=f129e2280]: "n"
+                  - generic [ref=f129e2281]: m
+            - generic [aria-hidden] [ref=f129e2282]:
+              - generic [ref=f129e2283]:
+                - generic [ref=f129e2288]:
+                  - generic [ref=f129e2289]: m
+                  - generic [ref=f129e2291]: "n"
+                - text: =
+              - generic [ref=f129e2295]:
+                - text: (
+                - generic [ref=f129e2296]:
+                  - text: x
+                  - generic [ref=f129e2297]: "1"
+                - text: −
+              - generic [ref=f129e2305]:
+                - generic [ref=f129e2306]:
+                  - text: x
+                  - generic [ref=f129e2307]: "1"
+                - text: ) +
+              - generic [ref=f129e2315]:
+                - text: (
+                - generic [ref=f129e2316]:
+                  - text: x
+                  - generic [ref=f129e2317]: "2"
+                - text: −
+              - generic [ref=f129e2325]:
+                - generic [ref=f129e2326]:
+                  - text: x
+                  - generic [ref=f129e2327]: "2"
+                - text: ) +
+              - generic [ref=f129e2335]: … +
+              - generic [ref=f129e2336]:
+                - text: (
+                - generic [ref=f129e2337]:
+                  - text: x
+                  - generic [ref=f129e2338]: "y"
+                - text: −
+              - generic [ref=f129e2346]:
+                - generic [ref=f129e2347]:
+                  - text: x
+                  - generic [ref=f129e2348]: "y"
+                - text: ) +
+              - generic [ref=f129e2361]:
+                - generic [ref=f129e2362]: m
+                - generic [ref=f129e2364]: "n"
+          - paragraph [ref=f129e2368]: (Cancelling out like terms with subtraction)
+          - generic [ref=f129e2370]:
+            - math [ref=f129e2372]:
+              - generic [ref=f129e2374]:
+                - generic [ref=f129e2375]:
+                  - generic [ref=f129e2376]: "n"
+                  - generic [ref=f129e2377]: m
+                - generic [ref=f129e2378]: =
+                - generic [ref=f129e2379]:
+                  - generic [ref=f129e2380]: "n"
+                  - generic [ref=f129e2381]: m
+            - generic [aria-hidden] [ref=f129e2382]:
+              - generic [ref=f129e2383]:
+                - generic [ref=f129e2388]:
+                  - generic [ref=f129e2389]: m
+                  - generic [ref=f129e2391]: "n"
+                - text: =
+              - generic [ref=f129e2400]:
+                - generic [ref=f129e2401]: m
+                - generic [ref=f129e2403]: "n"
+          - generic [ref=f129e2408]:
+            - math [ref=f129e2410]:
+              - generic [ref=f129e2411]: ■
+            - generic [ref=f129e2415]: ■
+  - contentinfo [ref=f129e2416]:
+    - generic [ref=f129e2417]:
+      - link "Back to home" [ref=f129e2418] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f129e2421]: John Johnson's Blog
+      - navigation "Footer" [ref=f129e2422]:
+        - link "Blog" [ref=f129e2423] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f129e2424] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f129e2425] [cursor=pointer]:
+          - /url: /#about
