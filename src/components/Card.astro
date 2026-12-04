@@ -1,110 +1,107 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import MarkdownWithMath from "./MarkdownWithMath.astro"
+import FaIcon from "./FaIcon.astro";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { blogSlug, fallbackImage } from "../lib/paths";
+import { categoriesFor } from "../lib/categories";
 
 export interface Props {
   blogPost: CollectionEntry<"blog">;
+  index?: number;
 }
 
-const { blogPost } = Astro.props;
+const { blogPost, index = 0 } = Astro.props;
+const image = blogPost.data.image || fallbackImage(blogPost.id, index);
+const tags = blogPost.data.tags.slice(0, 2);
+const dateLabel = new Intl.DateTimeFormat("en-US", {
+  dateStyle: "long",
+}).format(blogPost.data.date);
+const haystack =
+  `${blogPost.data.title} ${blogPost.data.description} ${blogPost.data.tags.join(" ")}`.toLowerCase();
+const cats = categoriesFor(blogPost.data.tags).join("|");
 ---
 
-<section class="blog-post">
-  <h2>{blogPost.data.title}</h2>
-  {
-    (
-      <time datetime={blogPost.data.date.toISOString()}>
-        {new Intl.DateTimeFormat("en-us", {
-          dateStyle: "long",
-        }).format(blogPost.data.date)}
-      </time>
-    )
-  }
-  <div class="highlighted-card-section"><MarkdownWithMath content={blogPost.data.description}/></div>
-  <a href={`/blog/${blogPost.id}`}></a>
-</section>
+<article class="card post-card" data-haystack={haystack} data-cats={cats}>
+  <a class="post-card-link" href={`/blog/${blogSlug(blogPost.id)}`}>
+    <div class="post-card-media">
+      <img src={image} alt="" loading="lazy" />
+    </div>
+    <div class="post-card-body">
+      <time datetime={blogPost.data.date.toISOString()}>{dateLabel}</time>
+      <h2 class="post-card-title">{blogPost.data.title}</h2>
+      <p class="post-card-desc muted">{blogPost.data.description}</p>
+      <div class="post-card-foot">
+        <div class="post-card-tags">
+          {tags.map((tag) => <span class="chip">{tag}</span>)}
+        </div>
+        <FaIcon icon={faArrowRight} classes={["post-card-arrow"]} />
+      </div>
+    </div>
+  </a>
+</article>
 
 <style>
-  @keyframes mesmerize {
-    33% {
-      --border-color: rgba(var(--current-bg), 0.25);
-      border-color: var(--border-color);
-    }
-
-    66% {
-      --border-color: rgba(var(--accent), 0.25);
-      border-color: var(--border-color);
-    }
-
-    100% {
-      --border-color: rgba(var(--accent-bg), 0.15);
-      border-color: var(--border-color);
-    }
+  .post-card-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
   }
-
-  @keyframes mesmerize-bg {
-    33% {
-      --border-color: rgba(var(--current-bg), 0.35);
-      background-color: var(--border-color);
-    }
-
-    66% {
-      --border-color: rgba(var(--accent), 0.35);
-      background-color: var(--border-color);
-    }
-
-    100% {
-      --border-color: rgba(var(--accent-bg), 0.15);
-      background-color: var(--border-color);
-    }
-  }
-
-  .blog-post {
-    --animation-duration: 3s;
-    position: relative;
+  .post-card-media img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
     display: block;
-    cursor: pointer;
-    --border-color: rgba(var(--accent-bg), 0.15);
-    --blog-post-padding: 30px;
-    padding: 7px 30px;
-    font-size: 1em;
-    background-color: rgba(var(--opposite-bg), 0.2);
-    color: rgba(var(--current-color));
-    backdrop-filter: blur(3px);
-    padding: var(--blog-post-padding);
-    border-radius: 12px;
-    border: 12px solid;
-    border-color: var(--border-color);
-    text-decoration: none !important;
-    cursor: pointer;
-    margin: 1.4em 0;
   }
-
-  .blog-post:hover {
-    animation: mesmerize var(--animation-duration) linear 1;
+  .post-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    padding: 1.1rem 1.25rem 1.2rem;
+    flex: 1;
   }
-
-  .blog-post > a {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+  .post-card-body time {
+    font-size: 0.78rem;
+    color: var(--text-muted);
   }
-  time {
-    display: inline-block;
-    margin: 0 0 1.7em;
+  .post-card-title {
+    font-family: var(--font-sans);
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0;
   }
-
-  .highlighted-card-section {
-    display: block;
-    background-color: var(--border-color);
-    padding: var(--blog-post-padding);
-    margin: 0 calc(-1 * var(--blog-post-padding))
-      calc(-1 * var(--blog-post-padding)) calc(-1 * var(--blog-post-padding));
+  .post-card:hover .post-card-title {
+    color: var(--accent);
   }
-
-  .blog-post:hover .highlighted-card-section {
-    animation: mesmerize-bg var(--animation-duration) linear 1;
+  .post-card-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .post-card-foot {
+    margin-top: auto;
+    padding-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+  .post-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .post-card-arrow {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+  .post-card:hover .post-card-arrow {
+    color: var(--accent);
+    transform: translateX(3px);
   }
 </style>

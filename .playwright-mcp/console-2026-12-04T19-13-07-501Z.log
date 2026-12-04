@@ -1,0 +1,3 @@
+[      69ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4322/node_modules/.vite/deps/client-DkYl0en9.js?v=6e0cb9a0:13245
+[   31579ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:4322/@vite/client:1824
+[   41769ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4322/node_modules/.vite/deps/client-DkYl0en9.js?v=25f09792:13245

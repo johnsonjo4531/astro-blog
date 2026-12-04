@@ -1,21 +1,84 @@
 ---
 import BlogLayout from "../layouts/BlogLayout.astro";
 import { getCollection } from "astro:content";
-import Footer from "../components/Footer.astro";
 import ExperimentCard from "../components/ExperimentCard.astro";
-// Get all entries from a collection. Requires the name of the collection as an argument.
+
+// Get all entries from the experiment collection.
 const experiments = await getCollection("experiment", (x) => x);
+
+// Filter chips from the project types present in the collection.
+const types = [...new Set(experiments.map((x) => x.data.type))].sort();
 ---
 
 <BlogLayout title="Experiments">
-  <div class="container">
+  <header class="container page-head">
+    <div class="page-head-copy">
+      <span class="eyebrow">Portfolio</span>
+      <h1>My Work</h1>
+      <p class="page-head-sub muted">
+        A selection of projects, experiments, and contributions.
+      </p>
+    </div>
+  </header>
+
+  <div
+    class="container filter-row"
+    role="group"
+    aria-label="Filter projects by type"
+  >
+    <button type="button" class="filter-chip filter-chip-outline active" data-filter="all">
+      All
+    </button>
     {
-      experiments.map((experiment) => (
-        <ExperimentCard experiment={experiment} />
+      types.map((type) => (
+        <button
+          type="button"
+          class="filter-chip filter-chip-outline"
+          data-filter={type}
+        >
+          {type.charAt(0).toUpperCase() + type.slice(1)}
+        </button>
       ))
     }
   </div>
-  <Footer avatarSize={"large"} />
+
+  <div class="container card-grid" id="experiment-grid">
+    {
+      experiments.map((experiment, index) => (
+        <ExperimentCard experiment={experiment} index={index} />
+      ))
+    }
+  </div>
+  <p class="container no-results is-hidden" id="experiment-no-results">
+    No projects match this filter.
+  </p>
 </BlogLayout>
 
-<style></style>
+<script>
+  const cards = Array.from(
+    document.querySelectorAll<HTMLElement>(".exp-card")
+  );
+  const chips = Array.from(
+    document.querySelectorAll<HTMLElement>(".filter-chip")
+  );
+  const noResults = document.getElementById("experiment-no-results");
+
+  function applyFilter(filter: string) {
+    let visible = 0;
+    for (const card of cards) {
+      const show = filter === "all" || card.dataset.type === filter;
+      card.classList.toggle("is-hidden", !show);
+      if (show) visible += 1;
+    }
+    noResults?.classList.toggle("is-hidden", visible > 0);
+  }
+
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      for (const other of chips) {
+        other.classList.toggle("active", other === chip);
+      }
+      applyFilter(chip.dataset.filter ?? "all");
+    });
+  }
+</script>

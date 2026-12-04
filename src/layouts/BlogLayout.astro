@@ -1,41 +1,20 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import Header from "../components/StickyHeader.astro";
-import Doodle from "../components/main-doodle.astro";
+import Layout from "./Layout.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+
 export interface Props {
-  avatarSize?: "small" | "large" | "medium";
-  title?: string;
+  title: string;
+  description?: string;
 }
 
-const { avatarSize = "medium", title = "Howdy!!" } = Astro.props;
+const { title, description } = Astro.props;
 ---
 
-<Layout title={title}>
-  <Doodle />
-  <div class="glass-overlay">
-    <div class="container">
-      <h1 class="text-center text-gradient">John Johnson's Blog</h1>
-      <img
-        class="hidden avatar img-medium"
-        src="/me-business-pic_compressed-cropped.png"
-      />
-    </div>
-  </div>
-  <Header avatarSize={avatarSize} />
-
-  <main class="preferred-bg">
+<Layout title={title} description={description}>
+  <Nav />
+  <main class="page-main">
     <slot />
   </main>
+  <Footer />
 </Layout>
-
-<style>
-  .glass-overlay:before {
-    bottom: 100px;
-  }
-  .glass-overlay:after {
-    top: calc(100% - 100px);
-  }
-  main {
-    min-height: 37vh;
-  }
-</style>

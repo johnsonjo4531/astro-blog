@@ -1,0 +1,14 @@
+---
+import { icon } from "@fortawesome/fontawesome-svg-core";
+import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
+
+export interface Props {
+  icon: IconDefinition;
+  classes?: string[];
+}
+
+const { icon: iconDef, classes = [] } = Astro.props;
+const html = icon(iconDef, { classes }).html;
+---
+
+<Fragment set:html={html} />

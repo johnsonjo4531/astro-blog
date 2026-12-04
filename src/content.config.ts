@@ -27,6 +27,7 @@ const experimentCollection = defineCollection({
     description: z.string(),
     timetext: z.string(),
     href: z.string(),
+    image: z.string().optional(),
   }),
 });
 // 3. Export a single `collections` object to register your collection(s)

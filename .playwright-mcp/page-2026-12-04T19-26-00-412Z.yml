@@ -1,0 +1,1498 @@
+- generic [active] [ref=f59e1]:
+  - banner [ref=f59e3]:
+    - generic [ref=f59e4]:
+      - link "John Johnson's blog - home" [ref=f59e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f59e8]:
+        - link "Home" [ref=f59e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f59e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f59e11] [cursor=pointer]:
+          - /url: /experiments
+        - link "About" [ref=f59e12] [cursor=pointer]:
+          - /url: /#about
+      - generic [ref=f59e13]:
+        - link "Search articles" [ref=f59e14] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f59e17] [cursor=pointer]
+  - main [ref=f59e20]:
+    - article [ref=f59e21]:
+      - generic [ref=f59e25]:
+        - link "Back to Blog" [ref=f59e26] [cursor=pointer]:
+          - /url: /blog
+        - generic [ref=f59e29]:
+          - generic [ref=f59e30]: programming
+          - generic [ref=f59e31]: math
+        - heading "Asymptotic Notation and Performance" [level=1] [ref=f59e32]
+        - generic [ref=f59e33]:
+          - time [ref=f59e37]: October 8, 2025
+          - generic [ref=f59e38]: 15 min read
+          - generic [ref=f59e41]:
+            - generic [ref=f59e42]: programming
+            - generic [ref=f59e43]: math
+            - generic [ref=f59e44]: asymptotic notation
+            - generic [ref=f59e45]: big o
+            - generic [ref=f59e46]: computational complexity
+      - generic [ref=f59e48]:
+        - paragraph [ref=f59e49]: If you’ve ever heard the phrase “premature optimization is the root of all evil” in programming and wondered, “How do I know if I am optimizing prematurely?”, then this article is for you! The main way the subject of optimization is usually explained in a computer science way is through Big O notation.
+        - paragraph [ref=f59e50]:
+          - text: There are two things generally optimized and looked at with Big O notation at that is typically the memory and runtime constraints of the program. These generally only are needed if
+          - generic [ref=f59e51]:
+            - math [ref=f59e53]:
+              - generic [ref=f59e54]: "n"
+            - generic [ref=f59e58]: "n"
+          - text: is larger than some number, but sometimes with some algorithms
+          - generic [ref=f59e59]:
+            - math [ref=f59e61]:
+              - generic [ref=f59e62]: "n"
+            - generic [ref=f59e66]: "n"
+          - text: is getting large even with
+          - generic [ref=f59e67]:
+            - math [ref=f59e69]:
+              - generic [ref=f59e70]: "n"
+            - generic [ref=f59e74]: "n"
+          - text: values as small as 10 (which is justified by the table below).
+        - paragraph [ref=f59e75]:
+          - text: I love the table in the
+          - link "“Competitive Programmer’s Handbook” by Antti Laaksonen" [ref=f59e76] [cursor=pointer]:
+            - /url: https://cses.fi/book/index.php
+          - text: which gives you the rough estimate of how long it takes for an algorithm to run in one second in terms of n in each of these time complexities.
+        - table [ref=f59e77]:
+          - rowgroup [ref=f59e78]:
+            - row [ref=f59e79]:
+              - columnheader "input size" [ref=f59e80]
+              - columnheader "required time complexity" [ref=f59e81]
+          - rowgroup [ref=f59e82]:
+            - row [ref=f59e83]:
+              - cell [ref=f59e84]:
+                - generic [ref=f59e85]:
+                  - math [ref=f59e87]:
+                    - generic [ref=f59e89]:
+                      - generic [ref=f59e90]: "n"
+                      - generic [ref=f59e91]: ≤
+                      - generic [ref=f59e92]: "10"
+                  - generic [aria-hidden] [ref=f59e93]:
+                    - generic [ref=f59e94]: n ≤
+                    - generic [ref=f59e95]: "10"
+              - cell [ref=f59e96]:
+                - generic [ref=f59e97]:
+                  - math [ref=f59e99]:
+                    - generic [ref=f59e101]:
+                      - generic [ref=f59e102]: O
+                      - generic [ref=f59e103]: (
+                      - generic [ref=f59e104]: "n"
+                      - generic [ref=f59e105]: "!"
+                      - generic [ref=f59e106]: )
+                  - generic [ref=f59e108]: O(n!)
+            - row [ref=f59e109]:
+              - cell [ref=f59e110]:
+                - generic [ref=f59e111]:
+                  - math [ref=f59e113]:
+                    - generic [ref=f59e115]:
+                      - generic [ref=f59e116]: "n"
+                      - generic [ref=f59e117]: ≤
+                      - generic [ref=f59e118]: "20"
+                  - generic [aria-hidden] [ref=f59e119]:
+                    - generic [ref=f59e120]: n ≤
+                    - generic [ref=f59e121]: "20"
+              - cell [ref=f59e122]:
+                - generic [ref=f59e123]:
+                  - math [ref=f59e125]:
+                    - generic [ref=f59e127]:
+                      - generic [ref=f59e128]: O
+                      - generic [ref=f59e129]: (
+                      - generic [ref=f59e130]:
+                        - generic [ref=f59e131]: "2"
+                        - generic [ref=f59e132]: "n"
+                      - generic [ref=f59e133]: )
+                  - generic [ref=f59e135]:
+                    - text: O(
+                    - generic [ref=f59e136]:
+                      - text: "2"
+                      - generic [ref=f59e137]: "n"
+                    - text: )
+            - row [ref=f59e142]:
+              - cell [ref=f59e143]:
+                - generic [ref=f59e144]:
+                  - math [ref=f59e146]:
+                    - generic [ref=f59e148]:
+                      - generic [ref=f59e149]: "n"
+                      - generic [ref=f59e150]: ≤
+                      - generic [ref=f59e151]: "500"
+                  - generic [aria-hidden] [ref=f59e152]:
+                    - generic [ref=f59e153]: n ≤
+                    - generic [ref=f59e154]: "500"
+              - cell [ref=f59e155]:
+                - generic [ref=f59e156]:
+                  - math [ref=f59e158]:
+                    - generic [ref=f59e160]:
+                      - generic [ref=f59e161]: O
+                      - generic [ref=f59e162]: (
+                      - generic [ref=f59e163]:
+                        - generic [ref=f59e164]: "n"
+                        - generic [ref=f59e165]: "3"
+                      - generic [ref=f59e166]: )
+                  - generic [ref=f59e168]:
+                    - text: O(
+                    - generic [ref=f59e169]:
+                      - text: "n"
+                      - generic [ref=f59e170]: "3"
+                    - text: )
+            - row [ref=f59e175]:
+              - cell [ref=f59e176]:
+                - generic [ref=f59e177]:
+                  - math [ref=f59e179]:
+                    - generic [ref=f59e181]:
+                      - generic [ref=f59e182]: "n"
+                      - generic [ref=f59e183]: ≤
+                      - generic [ref=f59e184]: "5000"
+                  - generic [aria-hidden] [ref=f59e185]:
+                    - generic [ref=f59e186]: n ≤
+                    - generic [ref=f59e187]: "5000"
+              - cell [ref=f59e188]:
+                - generic [ref=f59e189]:
+                  - math [ref=f59e191]:
+                    - generic [ref=f59e193]:
+                      - generic [ref=f59e194]: O
+                      - generic [ref=f59e195]: (
+                      - generic [ref=f59e196]:
+                        - generic [ref=f59e197]: "n"
+                        - generic [ref=f59e198]: "2"
+                      - generic [ref=f59e199]: )
+                  - generic [ref=f59e201]:
+                    - text: O(
+                    - generic [ref=f59e202]:
+                      - text: "n"
+                      - generic [ref=f59e203]: "2"
+                    - text: )
+            - row [ref=f59e208]:
+              - cell [ref=f59e209]:
+                - generic [ref=f59e210]:
+                  - math [ref=f59e212]:
+                    - generic [ref=f59e214]:
+                      - generic [ref=f59e215]: "n"
+                      - generic [ref=f59e216]: ≤
+                      - generic [ref=f59e217]:
+                        - generic [ref=f59e218]: "10"
+                        - generic [ref=f59e219]: "6"
+                  - generic [aria-hidden] [ref=f59e220]:
+                    - generic [ref=f59e221]: n ≤
+                    - generic [ref=f59e222]:
+                      - text: "1"
+                      - generic [ref=f59e223]:
+                        - text: "0"
+                        - generic [ref=f59e224]: "6"
+              - cell "or" [ref=f59e229]:
+                - generic [ref=f59e230]:
+                  - math [ref=f59e232]:
+                    - generic [ref=f59e234]:
+                      - generic [ref=f59e235]: O
+                      - generic [ref=f59e236]: (
+                      - generic [ref=f59e237]: "n"
+                      - generic [ref=f59e238]: log
+                      - generic: ⁡
+                      - generic [ref=f59e239]: "n"
+                      - generic [ref=f59e240]: )
+                  - generic [ref=f59e242]:
+                    - text: O(n
+                    - generic [ref=f59e243]: log
+                    - text: n)
+                - text: or
+                - generic [ref=f59e244]:
+                  - math [ref=f59e246]:
+                    - generic [ref=f59e248]:
+                      - generic [ref=f59e249]: O
+                      - generic [ref=f59e250]: (
+                      - generic [ref=f59e251]: "n"
+                      - generic [ref=f59e252]: )
+                  - generic [ref=f59e254]: O(n)
+            - row [ref=f59e255]:
+              - cell "is large" [ref=f59e256]:
+                - generic [ref=f59e257]:
+                  - math [ref=f59e259]:
+                    - generic [ref=f59e260]: "n"
+                  - generic [ref=f59e264]: "n"
+                - text: is large
+              - cell "or" [ref=f59e265]:
+                - generic [ref=f59e266]:
+                  - math [ref=f59e268]:
+                    - generic [ref=f59e270]:
+                      - generic [ref=f59e271]: O
+                      - generic [ref=f59e272]: (
+                      - generic [ref=f59e273]: "1"
+                      - generic [ref=f59e274]: )
+                  - generic [ref=f59e276]: O(1)
+                - text: or
+                - generic [ref=f59e277]:
+                  - math [ref=f59e279]:
+                    - generic [ref=f59e281]:
+                      - generic [ref=f59e282]: O
+                      - generic [ref=f59e283]: (
+                      - generic [ref=f59e284]: log
+                      - generic: ⁡
+                      - generic [ref=f59e285]: "n"
+                      - generic [ref=f59e286]: )
+                  - generic [ref=f59e288]:
+                    - text: O(
+                    - generic [ref=f59e289]: log
+                    - text: n)
+        - paragraph [ref=f59e290]:
+          - text: For a computer a second sometimes feels like an eternity and with larger n than those
+          - generic [ref=f59e291]:
+            - math [ref=f59e293]:
+              - generic [ref=f59e295]:
+                - generic [ref=f59e296]: O
+                - generic [ref=f59e297]: (
+                - generic [ref=f59e298]:
+                  - generic [ref=f59e299]: "n"
+                  - generic [ref=f59e300]: "2"
+                - generic [ref=f59e301]: )
+            - generic [ref=f59e303]:
+              - text: O(
+              - generic [ref=f59e304]:
+                - text: "n"
+                - generic [ref=f59e305]: "2"
+              - text: )
+          - text: and worse runtimes blow up as
+          - generic [ref=f59e310]:
+            - math [ref=f59e312]:
+              - generic [ref=f59e313]: "n"
+            - generic [ref=f59e317]: "n"
+          - text: increases with exponentially worse runtimes and memory use. So, the main way to know if you are optimizing prematurely is to know the size of your
+          - generic [ref=f59e318]:
+            - math [ref=f59e320]:
+              - generic [ref=f59e321]: "n"
+            - generic [ref=f59e325]: "n"
+          - text: and the runtime and space/memory of your algorithm. If your
+          - generic [ref=f59e326]:
+            - math [ref=f59e328]:
+              - generic [ref=f59e329]: "n"
+            - generic [ref=f59e333]: "n"
+          - text: is sufficiently large for the runtime or space of your algorithm you may need to search for a better algorithm or depending on your problem you will have to lower your
+          - generic [ref=f59e334]:
+            - math [ref=f59e336]:
+              - generic [ref=f59e337]: "n"
+            - generic [ref=f59e341]: "n"
+          - text: to make things more bearable for a user. Of course in practice sometimes things turn out differently than in theory so also try and optimize only that which is causing an issue for you. This article is more concerned with predicting optimization problems that will occur from different classes of algorithms.
+        - paragraph [ref=f59e342]:
+          - text: If you don’t yet know what I’m even talking about with “Big O” notation then I’ll explain briefly. “Big O” notation, allows one to see the runtime (or space/memory used) by calculating it in terms of all it’s relevant inputs (sometimes denoted as
+          - generic [ref=f59e343]:
+            - math [ref=f59e345]:
+              - generic [ref=f59e346]: "n"
+            - generic [ref=f59e350]: "n"
+          - text: ","
+          - generic [ref=f59e351]:
+            - math [ref=f59e353]:
+              - generic [ref=f59e354]: m
+            - generic [ref=f59e358]: m
+          - text: ","
+          - generic [ref=f59e359]:
+            - math [ref=f59e361]:
+              - generic [ref=f59e362]: k
+            - generic [ref=f59e366]: k
+          - text: ", etc.). The idea is that when"
+          - generic [ref=f59e367]:
+            - math [ref=f59e369]:
+              - generic [ref=f59e370]: "n"
+            - generic [ref=f59e374]: "n"
+          - text: grows large the runtime of the algorithm according to the different Big O notations vary largely from each other
+          - generic [ref=f59e375]:
+            - math [ref=f59e377]:
+              - generic [ref=f59e379]:
+                - generic [ref=f59e380]: O
+                - generic [ref=f59e381]: (
+                - generic [ref=f59e382]: "1"
+                - generic [ref=f59e383]: )
+            - generic [ref=f59e385]: O(1)
+          - text: ","
+          - generic [ref=f59e386]:
+            - math [ref=f59e388]:
+              - generic [ref=f59e390]:
+                - generic [ref=f59e391]: O
+                - generic [ref=f59e392]: (
+                - generic [ref=f59e393]: log
+                - generic: ⁡
+                - generic [ref=f59e394]: "n"
+                - generic [ref=f59e395]: )
+            - generic [ref=f59e397]:
+              - text: O(
+              - generic [ref=f59e398]: log
+              - text: n)
+          - text: ","
+          - generic [ref=f59e399]:
+            - math [ref=f59e401]:
+              - generic [ref=f59e403]:
+                - generic [ref=f59e404]: O
+                - generic [ref=f59e405]: (
+                - generic [ref=f59e406]: "n"
+                - generic [ref=f59e407]: )
+            - generic [ref=f59e409]: O(n)
+          - text: ","
+          - generic [ref=f59e410]:
+            - math [ref=f59e412]:
+              - generic [ref=f59e414]:
+                - generic [ref=f59e415]: O
+                - generic [ref=f59e416]: (
+                - generic [ref=f59e417]: "n"
+                - generic [ref=f59e418]: log
+                - generic: ⁡
+                - generic [ref=f59e419]: "n"
+                - generic [ref=f59e420]: )
+            - generic [ref=f59e422]:
+              - text: O(n
+              - generic [ref=f59e423]: log
+              - text: n)
+          - text: ","
+          - generic [ref=f59e424]:
+            - math [ref=f59e426]:
+              - generic [ref=f59e428]:
+                - generic [ref=f59e429]: O
+                - generic [ref=f59e430]: (
+                - generic [ref=f59e431]:
+                  - generic [ref=f59e432]: "n"
+                  - generic [ref=f59e433]: "2"
+                - generic [ref=f59e434]: )
+            - generic [ref=f59e436]:
+              - text: O(
+              - generic [ref=f59e437]:
+                - text: "n"
+                - generic [ref=f59e438]: "2"
+              - text: )
+          - text: ", etc. Though things like Antti Laaksonen’s table above are helpful to roughly know the runtimes of algorithms it is not the main purpose of Big O notation. More importantly the purpose is to show the large difference in relative runtimes of the different classes of algorithms as n grows large (where n growing large is different per algorithm)."
+        - paragraph [ref=f59e443]:
+          - img "Comparison computational complexity" [ref=f59e444]
+          - link "Cmglee" [ref=f59e445] [cursor=pointer]:
+            - /url: https://commons.wikimedia.org/wiki/User:Cmglee
+          - text: ","
+          - link "CC BY-SA 4.0" [ref=f59e446] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by-sa/4.0
+          - text: ", via"
+          - link "Wikimedia Commons" [ref=f59e447] [cursor=pointer]:
+            - /url: https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg
+        - paragraph [ref=f59e448]: Here are some examples of each class of algorithm (given by GPT-5, but checked by me for correctness)
+        - table [ref=f59e449]:
+          - rowgroup [ref=f59e450]:
+            - row [ref=f59e451]:
+              - columnheader "Time Complexity" [ref=f59e452]
+              - columnheader "Examples" [ref=f59e453]
+          - rowgroup [ref=f59e454]:
+            - row [ref=f59e455]:
+              - cell [ref=f59e456]:
+                - generic [ref=f59e457]:
+                  - math [ref=f59e459]:
+                    - generic [ref=f59e461]:
+                      - generic [ref=f59e462]: O
+                      - generic [ref=f59e463]: (
+                      - generic [ref=f59e464]: "n"
+                      - generic [ref=f59e465]: "!"
+                      - generic [ref=f59e466]: )
+                  - generic [ref=f59e468]: O(n!)
+              - cell "Brute-force algorithms that generate all permutations or orders — e.g. solving the traveling salesman problem by trying every possible route." [ref=f59e469]
+            - row [ref=f59e470]:
+              - cell [ref=f59e471]:
+                - generic [ref=f59e472]:
+                  - math [ref=f59e474]:
+                    - generic [ref=f59e476]:
+                      - generic [ref=f59e477]: O
+                      - generic [ref=f59e478]: (
+                      - generic [ref=f59e479]:
+                        - generic [ref=f59e480]: "2"
+                        - generic [ref=f59e481]: "n"
+                      - generic [ref=f59e482]: )
+                  - generic [ref=f59e484]:
+                    - text: O(
+                    - generic [ref=f59e485]:
+                      - text: "2"
+                      - generic [ref=f59e486]: "n"
+                    - text: )
+              - cell "Exponential recursive algorithms exploring all subsets or combinations — e.g. the naive recursive solution to the subset sum or Fibonacci problem." [ref=f59e491]
+            - row [ref=f59e492]:
+              - cell [ref=f59e493]:
+                - generic [ref=f59e494]:
+                  - math [ref=f59e496]:
+                    - generic [ref=f59e498]:
+                      - generic [ref=f59e499]: O
+                      - generic [ref=f59e500]: (
+                      - generic [ref=f59e501]:
+                        - generic [ref=f59e502]: "n"
+                        - generic [ref=f59e503]: "3"
+                      - generic [ref=f59e504]: )
+                  - generic [ref=f59e506]:
+                    - text: O(
+                    - generic [ref=f59e507]:
+                      - text: "n"
+                      - generic [ref=f59e508]: "3"
+                    - text: )
+              - cell "Triple nested loops or dense matrix operations — e.g. Floyd–Warshall algorithm for all-pairs shortest paths." [ref=f59e513]
+            - row [ref=f59e514]:
+              - cell [ref=f59e515]:
+                - generic [ref=f59e516]:
+                  - math [ref=f59e518]:
+                    - generic [ref=f59e520]:
+                      - generic [ref=f59e521]: O
+                      - generic [ref=f59e522]: (
+                      - generic [ref=f59e523]:
+                        - generic [ref=f59e524]: "n"
+                        - generic [ref=f59e525]: "2"
+                      - generic [ref=f59e526]: )
+                  - generic [ref=f59e528]:
+                    - text: O(
+                    - generic [ref=f59e529]:
+                      - text: "n"
+                      - generic [ref=f59e530]: "2"
+                    - text: )
+              - cell "Quadratic loops or pairwise comparisons — e.g. bubble sort, insertion sort, or checking every pair in a list." [ref=f59e535]
+            - row [ref=f59e536]:
+              - cell [ref=f59e537]:
+                - generic [ref=f59e538]:
+                  - math [ref=f59e540]:
+                    - generic [ref=f59e542]:
+                      - generic [ref=f59e543]: O
+                      - generic [ref=f59e544]: (
+                      - generic [ref=f59e545]: "n"
+                      - generic [ref=f59e546]: log
+                      - generic: ⁡
+                      - generic [ref=f59e547]: "n"
+                      - generic [ref=f59e548]: )
+                  - generic [ref=f59e550]:
+                    - text: O(n
+                    - generic [ref=f59e551]: log
+                    - text: n)
+              - cell "Efficient divide-and-conquer sorts — e.g. merge sort, quicksort (average case), or balanced tree operations." [ref=f59e552]
+            - row [ref=f59e553]:
+              - cell [ref=f59e554]:
+                - generic [ref=f59e555]:
+                  - math [ref=f59e557]:
+                    - generic [ref=f59e559]:
+                      - generic [ref=f59e560]: O
+                      - generic [ref=f59e561]: (
+                      - generic [ref=f59e562]: "n"
+                      - generic [ref=f59e563]: )
+                  - generic [ref=f59e565]: O(n)
+              - cell "Linear scans through input — e.g. finding a maximum value, summing a list, or copying an array." [ref=f59e566]
+            - row [ref=f59e567]:
+              - cell [ref=f59e568]:
+                - generic [ref=f59e569]:
+                  - math [ref=f59e571]:
+                    - generic [ref=f59e573]:
+                      - generic [ref=f59e574]: O
+                      - generic [ref=f59e575]: (
+                      - generic [ref=f59e576]: log
+                      - generic: ⁡
+                      - generic [ref=f59e577]: "n"
+                      - generic [ref=f59e578]: )
+                  - generic [ref=f59e580]:
+                    - text: O(
+                    - generic [ref=f59e581]: log
+                    - text: n)
+              - cell "Repeatedly halving the problem size — e.g. binary search or operations on balanced binary trees." [ref=f59e582]
+            - row [ref=f59e583]:
+              - cell [ref=f59e584]:
+                - generic [ref=f59e585]:
+                  - math [ref=f59e587]:
+                    - generic [ref=f59e589]:
+                      - generic [ref=f59e590]: O
+                      - generic [ref=f59e591]: (
+                      - generic [ref=f59e592]: "1"
+                      - generic [ref=f59e593]: )
+                  - generic [ref=f59e595]: O(1)
+              - cell "Constant-time operations — e.g. array indexing, hash map lookups, or simple arithmetic operations." [ref=f59e596]
+        - paragraph [ref=f59e597]: "Here is a better explanation of deciding when your algorithm applies to one of the classes:"
+        - table [ref=f59e598]:
+          - rowgroup [ref=f59e599]:
+            - row [ref=f59e600]:
+              - columnheader "Time Complexity" [ref=f59e601]
+              - columnheader "When it applies" [ref=f59e602]
+          - rowgroup [ref=f59e603]:
+            - row [ref=f59e604]:
+              - cell [ref=f59e605]:
+                - generic [ref=f59e606]:
+                  - math [ref=f59e608]:
+                    - generic [ref=f59e610]:
+                      - generic [ref=f59e611]: O
+                      - generic [ref=f59e612]: (
+                      - generic [ref=f59e613]: "n"
+                      - generic [ref=f59e614]: "!"
+                      - generic [ref=f59e615]: )
+                  - generic [ref=f59e617]: O(n!)
+              - cell "Visiting each element of a permutation is a good example as iterations happen" [ref=f59e618]:
+                - text: Visiting each element of a permutation is a good example as
+                - generic [ref=f59e619]:
+                  - math [ref=f59e621]:
+                    - generic [ref=f59e623]:
+                      - generic [ref=f59e624]: "n"
+                      - generic [ref=f59e625]: ⋅
+                      - generic [ref=f59e626]: (
+                      - generic [ref=f59e627]: "n"
+                      - generic [ref=f59e628]: −
+                      - generic [ref=f59e629]: "1"
+                      - generic [ref=f59e630]: )
+                      - generic [ref=f59e631]: ⋅
+                      - generic [ref=f59e632]: …
+                      - generic [ref=f59e633]: ⋅
+                      - generic [ref=f59e634]: "1"
+                  - generic [aria-hidden] [ref=f59e635]:
+                    - generic [ref=f59e636]: n ⋅
+                    - generic [ref=f59e637]: (n −
+                    - generic [ref=f59e638]: 1) ⋅
+                    - generic [ref=f59e639]: … ⋅
+                    - generic [ref=f59e640]: "1"
+                - text: iterations happen
+            - row [ref=f59e641]:
+              - cell [ref=f59e642]:
+                - generic [ref=f59e643]:
+                  - math [ref=f59e645]:
+                    - generic [ref=f59e647]:
+                      - generic [ref=f59e648]: O
+                      - generic [ref=f59e649]: (
+                      - generic [ref=f59e650]:
+                        - generic [ref=f59e651]: "2"
+                        - generic [ref=f59e652]: "n"
+                      - generic [ref=f59e653]: )
+                  - generic [ref=f59e655]:
+                    - text: O(
+                    - generic [ref=f59e656]:
+                      - text: "2"
+                      - generic [ref=f59e657]: "n"
+                    - text: )
+              - cell "When your problem visits branches off twice per each element in your list" [ref=f59e662]
+            - row [ref=f59e663]:
+              - cell [ref=f59e664]:
+                - generic [ref=f59e665]:
+                  - math [ref=f59e667]:
+                    - generic [ref=f59e669]:
+                      - generic [ref=f59e670]: O
+                      - generic [ref=f59e671]: (
+                      - generic [ref=f59e672]:
+                        - generic [ref=f59e673]: "n"
+                        - generic [ref=f59e674]: "3"
+                      - generic [ref=f59e675]: )
+                  - generic [ref=f59e677]:
+                    - text: O(
+                    - generic [ref=f59e678]:
+                      - text: "n"
+                      - generic [ref=f59e679]: "3"
+                    - text: )
+              - cell "Triple nested loops where each loop visits times (or whenever you visit each triple of the elements)." [ref=f59e684]:
+                - text: Triple nested loops where each loop visits
+                - generic [ref=f59e685]:
+                  - math [ref=f59e687]:
+                    - generic [ref=f59e688]: "n"
+                  - generic [ref=f59e692]: "n"
+                - text: times (or whenever you visit each triple of the
+                - generic [ref=f59e693]:
+                  - math [ref=f59e695]:
+                    - generic [ref=f59e696]: "n"
+                  - generic [ref=f59e700]: "n"
+                - text: elements).
+            - row [ref=f59e701]:
+              - cell [ref=f59e702]:
+                - generic [ref=f59e703]:
+                  - math [ref=f59e705]:
+                    - generic [ref=f59e707]:
+                      - generic [ref=f59e708]: O
+                      - generic [ref=f59e709]: (
+                      - generic [ref=f59e710]:
+                        - generic [ref=f59e711]: "n"
+                        - generic [ref=f59e712]: "2"
+                      - generic [ref=f59e713]: )
+                  - generic [ref=f59e715]:
+                    - text: O(
+                    - generic [ref=f59e716]:
+                      - text: "n"
+                      - generic [ref=f59e717]: "2"
+                    - text: )
+              - cell "Two nested loops where each loop visits times (or whenever you visit each pair of possible elements)" [ref=f59e722]:
+                - text: Two nested loops where each loop visits
+                - generic [ref=f59e723]:
+                  - math [ref=f59e725]:
+                    - generic [ref=f59e726]: "n"
+                  - generic [ref=f59e730]: "n"
+                - text: times (or whenever you visit each pair of possible
+                - generic [ref=f59e731]:
+                  - math [ref=f59e733]:
+                    - generic [ref=f59e734]: "n"
+                  - generic [ref=f59e738]: "n"
+                - text: elements)
+            - row [ref=f59e739]:
+              - cell [ref=f59e740]:
+                - generic [ref=f59e741]:
+                  - math [ref=f59e743]:
+                    - generic [ref=f59e745]:
+                      - generic [ref=f59e746]: O
+                      - generic [ref=f59e747]: (
+                      - generic [ref=f59e748]: "n"
+                      - generic [ref=f59e749]: log
+                      - generic: ⁡
+                      - generic [ref=f59e750]: "n"
+                      - generic [ref=f59e751]: )
+                  - generic [ref=f59e753]:
+                    - text: O(n
+                    - generic [ref=f59e754]: log
+                    - text: n)
+              - cell "When a loop that loops for each of the elements happens but for each loop you do a algorithm or the opposite where for each of things you loop or do something times" [ref=f59e755]:
+                - text: When a loop that loops for each of the
+                - generic [ref=f59e756]:
+                  - math [ref=f59e758]:
+                    - generic [ref=f59e759]: "n"
+                  - generic [ref=f59e763]: "n"
+                - text: elements happens but for each loop you do a
+                - generic [ref=f59e764]:
+                  - math [ref=f59e766]:
+                    - generic [ref=f59e768]:
+                      - generic [ref=f59e769]: O
+                      - generic [ref=f59e770]: (
+                      - generic [ref=f59e771]: log
+                      - generic: ⁡
+                      - generic [ref=f59e772]: "n"
+                      - generic [ref=f59e773]: )
+                  - generic [ref=f59e775]:
+                    - text: O(
+                    - generic [ref=f59e776]: log
+                    - text: n)
+                - text: algorithm or the opposite where for each of
+                - generic [ref=f59e777]:
+                  - math [ref=f59e779]:
+                    - generic [ref=f59e781]:
+                      - generic [ref=f59e782]: log
+                      - generic: ⁡
+                      - generic [ref=f59e783]: "n"
+                  - generic [ref=f59e785]:
+                    - generic [ref=f59e786]: log
+                    - text: "n"
+                - text: things you loop or do something
+                - generic [ref=f59e787]:
+                  - math [ref=f59e789]:
+                    - generic [ref=f59e790]: "n"
+                  - generic [ref=f59e794]: "n"
+                - text: times
+            - row [ref=f59e795]:
+              - cell [ref=f59e796]:
+                - generic [ref=f59e797]:
+                  - math [ref=f59e799]:
+                    - generic [ref=f59e801]:
+                      - generic [ref=f59e802]: O
+                      - generic [ref=f59e803]: (
+                      - generic [ref=f59e804]: "n"
+                      - generic [ref=f59e805]: )
+                  - generic [ref=f59e807]: O(n)
+              - cell "Visiting each element of the input once, twice, or up to times where is a constant and does not vary like a variable ( is not relative to the input size)." [ref=f59e808]:
+                - text: Visiting each element of the input once, twice, or up to
+                - generic [ref=f59e809]:
+                  - math [ref=f59e811]:
+                    - generic [ref=f59e812]: k
+                  - generic [ref=f59e816]: k
+                - text: times where
+                - generic [ref=f59e817]:
+                  - math [ref=f59e819]:
+                    - generic [ref=f59e820]: k
+                  - generic [ref=f59e824]: k
+                - text: is a constant and does not vary like a variable (
+                - generic [ref=f59e825]:
+                  - math [ref=f59e827]:
+                    - generic [ref=f59e828]: k
+                  - generic [ref=f59e832]: k
+                - text: is not relative to the input size).
+            - row [ref=f59e833]:
+              - cell [ref=f59e834]:
+                - generic [ref=f59e835]:
+                  - math [ref=f59e837]:
+                    - generic [ref=f59e839]:
+                      - generic [ref=f59e840]: O
+                      - generic [ref=f59e841]: (
+                      - generic [ref=f59e842]: log
+                      - generic: ⁡
+                      - generic [ref=f59e843]: "n"
+                      - generic [ref=f59e844]: )
+                  - generic [ref=f59e846]:
+                    - text: O(
+                    - generic [ref=f59e847]: log
+                    - text: n)
+              - cell "Repeatedly halving, cutting into thirds, cutting into slices (again where is some constant) where the cuts start from elements and shrink to 0." [ref=f59e848]:
+                - text: Repeatedly halving, cutting into thirds, cutting into
+                - generic [ref=f59e849]:
+                  - math [ref=f59e851]:
+                    - generic [ref=f59e852]: k
+                  - generic [ref=f59e856]: k
+                - text: slices (again where
+                - generic [ref=f59e857]:
+                  - math [ref=f59e859]:
+                    - generic [ref=f59e860]: k
+                  - generic [ref=f59e864]: k
+                - text: is some constant) where the cuts start from
+                - generic [ref=f59e865]:
+                  - math [ref=f59e867]:
+                    - generic [ref=f59e868]: "n"
+                  - generic [ref=f59e872]: "n"
+                - text: elements and shrink to 0.
+            - row [ref=f59e873]:
+              - cell [ref=f59e874]:
+                - generic [ref=f59e875]:
+                  - math [ref=f59e877]:
+                    - generic [ref=f59e879]:
+                      - generic [ref=f59e880]: O
+                      - generic [ref=f59e881]: (
+                      - generic [ref=f59e882]: "1"
+                      - generic [ref=f59e883]: )
+                  - generic [ref=f59e885]: O(1)
+              - cell "Things that themselves are not relative to any variable input size they are given." [ref=f59e886]
+        - paragraph [ref=f59e887]:
+          - text: For example if you know a little bit of asymptotic notation (a.k.a. Big O notation), you’ll be able to know the difference between an algorithm that runs in
+          - generic [ref=f59e888]:
+            - math [ref=f59e890]:
+              - generic [ref=f59e892]:
+                - generic [ref=f59e893]: O
+                - generic [ref=f59e894]: (
+                - generic [ref=f59e895]: "n"
+                - generic [ref=f59e896]: )
+            - generic [ref=f59e898]: O(n)
+          - text: vs.
+          - generic [ref=f59e899]:
+            - math [ref=f59e901]:
+              - generic [ref=f59e903]:
+                - generic [ref=f59e904]: O
+                - generic [ref=f59e905]: (
+                - generic [ref=f59e906]:
+                  - generic [ref=f59e907]: "n"
+                  - generic [ref=f59e908]: "2"
+                - generic [ref=f59e909]: )
+            - generic [ref=f59e911]:
+              - text: O(
+              - generic [ref=f59e912]:
+                - text: "n"
+                - generic [ref=f59e913]: "2"
+              - text: )
+          - text: or any of the other forms which mainly has to do with the formal analysis of meaningful relative changes in performance of algorithms in computer science. If you know already know
+          - generic [ref=f59e918]:
+            - math [ref=f59e920]:
+              - generic [ref=f59e922]:
+                - generic [ref=f59e923]: O
+                - generic [ref=f59e924]: (
+                - generic [ref=f59e925]: "n"
+                - generic [ref=f59e926]: )
+            - generic [ref=f59e928]: O(n)
+          - text: (pronounced “big o of n”) and all about time complexity then the rest of the article is probably not for you. If you don’t yet know the difference in time complexities stick around as I will take the rest of the article explaining them. As an example something like this is in JavaScript is
+          - generic [ref=f59e929]:
+            - math [ref=f59e931]:
+              - generic [ref=f59e933]:
+                - generic [ref=f59e934]: O
+                - generic [ref=f59e935]: (
+                - generic [ref=f59e936]: "n"
+                - generic [ref=f59e937]: )
+            - generic [ref=f59e939]: O(n)
+          - text: "time complexity and should run in under one second:"
+        - code [ref=f59e941]:
+          - generic [ref=f59e942]: // Add the triangle numbers 1 + 2 + 3 + ... + n
+          - generic [ref=f59e943]: "function triangleNumbers(n) {"
+          - generic [ref=f59e944]: let sum = 0n;
+          - generic [ref=f59e945]: "for (let i = 0n; i <= n; ++i) {"
+          - generic [ref=f59e946]: // Do some simple operations but no more looping.
+          - generic [ref=f59e947]: sum += i;
+          - generic [ref=f59e948]: "}"
+          - generic [ref=f59e949]: return sum;
+          - generic [ref=f59e950]: "}"
+          - generic [ref=f59e951]: console.time("triangle numbers");
+          - generic [ref=f59e952]: console.log(triangleNumbers(1_000_000n));
+          - generic [ref=f59e953]: console.timeEnd("triangle numbers");
+        - paragraph [ref=f59e954]:
+          - text: Notice how the above function’s input grows with n so calling it with larger n will take even longer. I’ve noticed on my machine I was also able to change n to be
+          - generic [ref=f59e955]:
+            - math [ref=f59e957]:
+              - generic [ref=f59e959]:
+                - generic [ref=f59e960]: "100"
+                - generic [ref=f59e961]: ","
+                - generic [ref=f59e962]: "000"
+                - generic [ref=f59e963]: ","
+                - generic [ref=f59e964]: "000"
+            - generic [ref=f59e966]: 100, 000, 000
+          - text: and was able to go a bit above a second time.
+        - paragraph [ref=f59e967]:
+          - text: or this even is still
+          - generic [ref=f59e968]:
+            - math [ref=f59e970]:
+              - generic [ref=f59e972]:
+                - generic [ref=f59e973]: O
+                - generic [ref=f59e974]: (
+                - generic [ref=f59e975]: "n"
+                - generic [ref=f59e976]: )
+            - generic [ref=f59e978]: O(n)
+          - text: "time complexity:"
+        - code [ref=f59e980]:
+          - generic [ref=f59e981]: // Add the triangle numbers twice.
+          - generic [ref=f59e982]: "function twoTriangles(n) {"
+          - generic [ref=f59e983]: let sum = 0n;
+          - generic [ref=f59e984]: "for (let i = 0n; i <= n; ++i) {"
+          - generic [ref=f59e985]: // Do some simple operations but no more looping.
+          - generic [ref=f59e986]: sum += i;
+          - generic [ref=f59e987]: "}"
+          - generic [ref=f59e988]: "for (let i = 0n; i <= n; ++i) {"
+          - generic [ref=f59e989]: // Do some simple operations but no more looping.
+          - generic [ref=f59e990]: sum += i;
+          - generic [ref=f59e991]: "}"
+          - generic [ref=f59e992]: return sum;
+          - generic [ref=f59e993]: "}"
+          - generic [ref=f59e994]: twoTriangles(1_000_000n);
+        - blockquote [ref=f59e995]:
+          - paragraph [ref=f59e996]:
+            - text: Note you may be looking at the above and thinking it’s
+            - generic [ref=f59e997]:
+              - math [ref=f59e999]:
+                - generic [ref=f59e1001]:
+                  - generic [ref=f59e1002]: O
+                  - generic [ref=f59e1003]: (
+                  - generic [ref=f59e1004]: "n"
+                  - generic [ref=f59e1005]: +
+                  - generic [ref=f59e1006]: "n"
+                  - generic [ref=f59e1007]: )
+              - generic [aria-hidden] [ref=f59e1008]:
+                - generic [ref=f59e1009]: O(n +
+                - generic [ref=f59e1010]: n)
+            - text: or
+            - generic [ref=f59e1011]:
+              - math [ref=f59e1013]:
+                - generic [ref=f59e1015]:
+                  - generic [ref=f59e1016]: O
+                  - generic [ref=f59e1017]: (
+                  - generic [ref=f59e1018]: "2"
+                  - generic [ref=f59e1019]: "n"
+                  - generic [ref=f59e1020]: )
+              - generic [ref=f59e1022]: O(2n)
+            - text: the reason it is not usually written that way is because they simplify to the same thing
+            - generic [ref=f59e1023]:
+              - math [ref=f59e1025]:
+                - generic [ref=f59e1027]:
+                  - generic [ref=f59e1028]: O
+                  - generic [ref=f59e1029]: (
+                  - generic [ref=f59e1030]: "2"
+                  - generic [ref=f59e1031]: "n"
+                  - generic [ref=f59e1032]: )
+                  - generic [ref=f59e1033]: ⟹
+                  - generic [ref=f59e1034]: O
+                  - generic [ref=f59e1035]: (
+                  - generic [ref=f59e1036]: "n"
+                  - generic [ref=f59e1037]: )
+              - generic [aria-hidden] [ref=f59e1038]:
+                - generic [ref=f59e1039]: O(2n) ⟹
+                - generic [ref=f59e1040]: O(n)
+            - text: . So, given any equation in Big O notation we typically only concern ourselves with the variable input with the largest exponent and drop all constants and coefficients this keeps our focus on relative growth of time/space taken for the function to run with large inputs.
+        - paragraph [ref=f59e1041]: The above will still run in roughly a second or so.
+        - paragraph [ref=f59e1042]:
+          - text: And something like the below which is
+          - generic [ref=f59e1043]:
+            - math [ref=f59e1045]:
+              - generic [ref=f59e1047]:
+                - generic [ref=f59e1048]: O
+                - generic [ref=f59e1049]: (
+                - generic [ref=f59e1050]: "n"
+                - generic [ref=f59e1051]: m
+                - generic [ref=f59e1052]: )
+            - generic [ref=f59e1054]: O(nm)
+          - text: or just
+          - generic [ref=f59e1055]:
+            - math [ref=f59e1057]:
+              - generic [ref=f59e1059]:
+                - generic [ref=f59e1060]: O
+                - generic [ref=f59e1061]: (
+                - generic [ref=f59e1062]:
+                  - generic [ref=f59e1063]: "n"
+                  - generic [ref=f59e1064]: "2"
+                - generic [ref=f59e1065]: )
+            - generic [ref=f59e1067]:
+              - text: O(
+              - generic [ref=f59e1068]:
+                - text: "n"
+                - generic [ref=f59e1069]: "2"
+              - text: )
+          - text: if both inputs are believed to be picked as roughly the same (there is no constraint that makes n or m significantly less than one another). The below runs in roughly a second with it’s two inputs of
+          - generic [ref=f59e1074]:
+            - math [ref=f59e1076]:
+              - generic [ref=f59e1077]: "n"
+            - generic [ref=f59e1081]: "n"
+          - text: and
+          - generic [ref=f59e1082]:
+            - math [ref=f59e1084]:
+              - generic [ref=f59e1085]: m
+            - generic [ref=f59e1089]: m
+          - text: "of 5,000:"
+        - code [ref=f59e1091]:
+          - generic [ref=f59e1092]: // Figure out how many combinations of m and n there are.
+          - generic [ref=f59e1093]: "function combinations(n, m) {"
+          - generic [ref=f59e1094]: let sum = 0;
+          - generic [ref=f59e1095]: "for (let i = 0; i < n; ++i) {"
+          - generic [ref=f59e1096]: "for (let i = 0; i < m; ++i) {"
+          - generic [ref=f59e1097]: // Do some simple operations but no more looping.
+          - generic [ref=f59e1098]: sum += 1;
+          - generic [ref=f59e1099]: "}"
+          - generic [ref=f59e1100]: "}"
+          - generic [ref=f59e1101]: return sum;
+          - generic [ref=f59e1102]: "}"
+          - generic [ref=f59e1103]: console.log(combinations(5_000, 5_000));
+        - paragraph [ref=f59e1104]:
+          - text: Oof did you notice something about that. That is a horribly ineffecient way to compute something that could other wise be done in
+          - generic [ref=f59e1105]:
+            - math [ref=f59e1107]:
+              - generic [ref=f59e1109]:
+                - generic [ref=f59e1110]: O
+                - generic [ref=f59e1111]: (
+                - generic [ref=f59e1112]: "1"
+                - generic [ref=f59e1113]: )
+            - generic [ref=f59e1115]: O(1)
+          - text: "(a.k.a. constant time the most performant class of algorithm) saving us many precious cpu cycles and saving us our valued time:"
+        - code [ref=f59e1117]:
+          - generic [ref=f59e1118]: "function combinationsFast(n, m) {"
+          - generic [ref=f59e1119]: return n * m;
+          - generic [ref=f59e1120]: "}"
+          - generic [ref=f59e1121]: console.log(combinationsFast(5_000, 5_000));
+        - paragraph [ref=f59e1122]: Not always can we change an algorithm so that it can fit into a lower time/space complexity, but sometimes we can and this can often lead to huge speed ups or huge gains in the amount of unused memory.
+        - paragraph [ref=f59e1123]:
+          - text: In fact with the two other algorithms I gave above you could also change them to be done in
+          - generic [ref=f59e1124]:
+            - math [ref=f59e1126]:
+              - generic [ref=f59e1128]:
+                - generic [ref=f59e1129]: O
+                - generic [ref=f59e1130]: (
+                - generic [ref=f59e1131]: "1"
+                - generic [ref=f59e1132]: )
+            - generic [ref=f59e1134]: O(1)
+          - text: a.k.a. constant time.
+        - code [ref=f59e1136]:
+          - generic [ref=f59e1137]: "function triangleNumbersFast(n) {"
+          - generic [ref=f59e1138]: return (n * (n + 1n)) / 2n;
+          - generic [ref=f59e1139]: "}"
+          - generic [ref=f59e1140]: console.log(triangleNumbersFast(1_000_000n));
+        - paragraph [ref=f59e1141]:
+          - text: That equation you can read more about on the
+          - link "triangular numbers wiki page" [ref=f59e1142] [cursor=pointer]:
+            - /url: https://en.wikipedia.org/wiki/Triangular_number
+          - text: ", but I’ll shortly justify this by saying (n + 1) is the addition of each pair of elements as you go from both sides of"
+          - generic [ref=f59e1143]:
+            - math [ref=f59e1145]:
+              - generic [ref=f59e1147]:
+                - generic [ref=f59e1148]: "1"
+                - generic [ref=f59e1149]: +
+                - generic [ref=f59e1150]: "2"
+                - generic [ref=f59e1151]: +
+                - generic [ref=f59e1152]: …
+                - generic [ref=f59e1153]: +
+                - generic [ref=f59e1154]: "n"
+            - generic [aria-hidden] [ref=f59e1155]:
+              - generic [ref=f59e1156]: 1 +
+              - generic [ref=f59e1157]: 2 +
+              - generic [ref=f59e1158]: … +
+              - generic [ref=f59e1159]: "n"
+          - text: inward (Say n is 100 then 1 + 100 would be the two outermost, then 99 + 2, then 98 + 3, etc.) and since you are pairing them you make
+          - generic [ref=f59e1160]:
+            - math [ref=f59e1162]:
+              - generic [ref=f59e1165]:
+                - generic [ref=f59e1166]: "n"
+                - generic [ref=f59e1167]: "2"
+            - generic [ref=f59e1174]:
+              - generic [ref=f59e1175]: "2"
+              - generic [ref=f59e1178]: "n"
+          - text: pairs then you combine those two phenomena with multiplication like
+          - generic [ref=f59e1183]:
+            - math [ref=f59e1185]:
+              - generic [ref=f59e1188]:
+                - generic [ref=f59e1189]:
+                  - generic [ref=f59e1190]: "n"
+                  - generic [ref=f59e1191]: (
+                  - generic [ref=f59e1192]: "n"
+                  - generic [ref=f59e1193]: +
+                  - generic [ref=f59e1194]: "1"
+                  - generic [ref=f59e1195]: )
+                - generic [ref=f59e1196]: "2"
+            - generic [ref=f59e1203]:
+              - generic [ref=f59e1204]: "2"
+              - generic [ref=f59e1207]: n(n+1)
+          - text: .
+        - paragraph [ref=f59e1212]:
+          - text: Then we can also change
+          - code [ref=f59e1213]: twoTriangles
+          - text: to be faster by applying the same logic but timesing
+          - generic [ref=f59e1214]:
+            - math [ref=f59e1216]:
+              - generic [ref=f59e1219]:
+                - generic [ref=f59e1220]:
+                  - generic [ref=f59e1221]: "n"
+                  - generic [ref=f59e1222]: (
+                  - generic [ref=f59e1223]: "n"
+                  - generic [ref=f59e1224]: +
+                  - generic [ref=f59e1225]: "1"
+                  - generic [ref=f59e1226]: )
+                - generic [ref=f59e1227]: "2"
+            - generic [ref=f59e1234]:
+              - generic [ref=f59e1235]: "2"
+              - generic [ref=f59e1238]: n(n+1)
+          - text: by
+          - generic [ref=f59e1243]:
+            - math [ref=f59e1245]:
+              - generic [ref=f59e1246]: "2"
+            - generic [ref=f59e1250]: "2"
+          - text: giving us just
+          - generic [ref=f59e1251]:
+            - math [ref=f59e1253]:
+              - generic [ref=f59e1255]:
+                - generic [ref=f59e1256]: "n"
+                - generic [ref=f59e1257]: (
+                - generic [ref=f59e1258]: "n"
+                - generic [ref=f59e1259]: +
+                - generic [ref=f59e1260]: "1"
+                - generic [ref=f59e1261]: )
+            - generic [aria-hidden] [ref=f59e1262]:
+              - generic [ref=f59e1263]: n(n +
+              - generic [ref=f59e1264]: 1)
+          - text: again making it
+          - generic [ref=f59e1265]:
+            - math [ref=f59e1267]:
+              - generic [ref=f59e1269]:
+                - generic [ref=f59e1270]: O
+                - generic [ref=f59e1271]: (
+                - generic [ref=f59e1272]: "1"
+                - generic [ref=f59e1273]: )
+            - generic [ref=f59e1275]: O(1)
+          - text: .
+        - code [ref=f59e1277]:
+          - generic [ref=f59e1278]: "function twoTrianglesFast(n) {"
+          - generic [ref=f59e1279]: return n * (n + 1n);
+          - generic [ref=f59e1280]: "}"
+          - generic [ref=f59e1281]: console.log(twoTrianglesFast(1_000_000n));
+        - paragraph [ref=f59e1282]:
+          - text: There are some trickier things to recognize how fast they run given big O notation, specifically with time complexity we are looking at the asymptotic (whether
+          - generic [ref=f59e1283]:
+            - math [ref=f59e1285]:
+              - generic [ref=f59e1287]:
+                - generic [ref=f59e1288]: O
+                - generic [ref=f59e1289]: (
+                - generic [ref=f59e1290]: "1"
+                - generic [ref=f59e1291]: )
+            - generic [ref=f59e1293]: O(1)
+          - text: ","
+          - generic [ref=f59e1294]:
+            - math [ref=f59e1296]:
+              - generic [ref=f59e1298]:
+                - generic [ref=f59e1299]: O
+                - generic [ref=f59e1300]: (
+                - generic [ref=f59e1301]: "n"
+                - generic [ref=f59e1302]: )
+            - generic [ref=f59e1304]: O(n)
+          - text: ","
+          - generic [ref=f59e1305]:
+            - math [ref=f59e1307]:
+              - generic [ref=f59e1309]:
+                - generic [ref=f59e1310]: O
+                - generic [ref=f59e1311]: (
+                - generic [ref=f59e1312]:
+                  - generic [ref=f59e1313]: "n"
+                  - generic [ref=f59e1314]: "2"
+                - generic [ref=f59e1315]: )
+            - generic [ref=f59e1317]:
+              - text: O(
+              - generic [ref=f59e1318]:
+                - text: "n"
+                - generic [ref=f59e1319]: "2"
+              - text: )
+          - text: ", etc.) times it loops total given it’s input. So, since that is the definition what I’ll try to point out is that sometimes the number of nested loops tells you such a thing but sometimes it does not."
+        - paragraph [ref=f59e1324]:
+          - text: For example this is still
+          - generic [ref=f59e1325]:
+            - math [ref=f59e1327]:
+              - generic [ref=f59e1329]:
+                - generic [ref=f59e1330]: O
+                - generic [ref=f59e1331]: (
+                - generic [ref=f59e1332]: "1"
+                - generic [ref=f59e1333]: )
+            - generic [ref=f59e1335]: O(1)
+          - text: (yes I know it could have more obviously been written in constant time, but my point is that a loop doesn’t always signify that it is no longer constant time.)
+        - code [ref=f59e1337]:
+          - generic [ref=f59e1338]: // Sum the triangle numbers eight times.
+          - generic [ref=f59e1339]: "function eightTriangles(n) {"
+          - generic [ref=f59e1340]: let sum = 0;
+          - generic [ref=f59e1341]: "for (let i = 0; i < 8; ++i) {"
+          - generic [ref=f59e1342]: sum += (n * (n + 1)) / 2;
+          - generic [ref=f59e1343]: "}"
+          - generic [ref=f59e1344]: return sum;
+          - generic [ref=f59e1345]: "}"
+          - generic [ref=f59e1346]: console.log(eightTriangles(100));
+        - paragraph [ref=f59e1347]:
+          - text: The idea above is that since 8 is a constant itself and does not vary like a variable its effects on the algorithm are minimal so it is still
+          - generic [ref=f59e1348]:
+            - math [ref=f59e1350]:
+              - generic [ref=f59e1352]:
+                - generic [ref=f59e1353]: O
+                - generic [ref=f59e1354]: (
+                - generic [ref=f59e1355]: "1"
+                - generic [ref=f59e1356]: )
+            - generic [ref=f59e1358]: O(1)
+          - text: .
+        - paragraph [ref=f59e1359]:
+          - text: This next one is
+          - generic [ref=f59e1360]:
+            - math [ref=f59e1362]:
+              - generic [ref=f59e1364]:
+                - generic [ref=f59e1365]: O
+                - generic [ref=f59e1366]: (
+                - generic [ref=f59e1367]: k
+                - generic [ref=f59e1368]: )
+            - generic [ref=f59e1370]: O(k)
+          - text: even though it has two inputs of
+          - generic [ref=f59e1371]:
+            - math [ref=f59e1373]:
+              - generic [ref=f59e1374]: "n"
+            - generic [ref=f59e1378]: "n"
+          - text: and
+          - generic [ref=f59e1379]:
+            - math [ref=f59e1381]:
+              - generic [ref=f59e1382]: k
+            - generic [ref=f59e1386]: k
+          - text: n is basically ignored in the runtime of the algorithm.
+        - code [ref=f59e1388]:
+          - generic [ref=f59e1389]: "function kTriangles(n, k) {"
+          - generic [ref=f59e1390]: let sum = 0;
+          - generic [ref=f59e1391]: "for (let i = 0; i < k; ++i) {"
+          - generic [ref=f59e1392]: sum += (n * (n + 1)) / 2;
+          - generic [ref=f59e1393]: "}"
+          - generic [ref=f59e1394]: return sum;
+          - generic [ref=f59e1395]: "}"
+          - generic [ref=f59e1396]: console.log(kTriangles(100, 1));
+        - paragraph [ref=f59e1397]:
+          - text: Now as far as space goes for storing things in memory everyone of our previous examples has been
+          - generic [ref=f59e1398]:
+            - math [ref=f59e1400]:
+              - generic [ref=f59e1402]:
+                - generic [ref=f59e1403]: O
+                - generic [ref=f59e1404]: (
+                - generic [ref=f59e1405]: "1"
+                - generic [ref=f59e1406]: )
+            - generic [ref=f59e1408]: O(1)
+          - text: with memory. That is to say according to its inputs it has only ever used a constant amount of memory. Also that is also showing that this Big O notation will work for memory growth as well over the life of an algorithm.
+        - paragraph [ref=f59e1409]:
+          - text: Here is an algorithm that sums numbers it is
+          - generic [ref=f59e1410]:
+            - math [ref=f59e1412]:
+              - generic [ref=f59e1414]:
+                - generic [ref=f59e1415]: O
+                - generic [ref=f59e1416]: (
+                - generic [ref=f59e1417]: "n"
+                - generic [ref=f59e1418]: )
+            - generic [ref=f59e1420]: O(n)
+          - text: in both time and space/memory.
+        - code [ref=f59e1422]:
+          - generic [ref=f59e1423]: "function sum(nums) {"
+          - generic [ref=f59e1424]: let sum = 0;
+          - generic [ref=f59e1425]: "for (let i = 0; i < nums.length; ++i) {"
+          - generic [ref=f59e1426]: sum += nums[i];
+          - generic [ref=f59e1427]: "}"
+          - generic [ref=f59e1428]: return sum;
+          - generic [ref=f59e1429]: "}"
+          - generic [ref=f59e1430]: console.log(sum([10, 2, 3, 6, 8, 20]));
+        - paragraph [ref=f59e1431]:
+          - text: The above is
+          - generic [ref=f59e1432]:
+            - math [ref=f59e1434]:
+              - generic [ref=f59e1436]:
+                - generic [ref=f59e1437]: O
+                - generic [ref=f59e1438]: (
+                - generic [ref=f59e1439]: "n"
+                - generic [ref=f59e1440]: )
+            - generic [ref=f59e1442]: O(n)
+          - text: where
+          - generic [ref=f59e1443]:
+            - math [ref=f59e1445]:
+              - generic [ref=f59e1446]: "n"
+            - generic [ref=f59e1450]: "n"
+          - text: this time is the length of the number of items in the array. As you can tell we loop over each of the
+          - generic [ref=f59e1451]:
+            - math [ref=f59e1453]:
+              - generic [ref=f59e1454]: "n"
+            - generic [ref=f59e1458]: "n"
+          - text: items in the array atleast once per
+          - generic [ref=f59e1459]:
+            - math [ref=f59e1461]:
+              - generic [ref=f59e1462]: "n"
+            - generic [ref=f59e1466]: "n"
+          - text: items giving us
+          - generic [ref=f59e1467]:
+            - math [ref=f59e1469]:
+              - generic [ref=f59e1471]:
+                - generic [ref=f59e1472]: O
+                - generic [ref=f59e1473]: (
+                - generic [ref=f59e1474]: "n"
+                - generic [ref=f59e1475]: )
+            - generic [ref=f59e1477]: O(n)
+          - text: in time complexity. As you can see however large the array grows every item in the
+          - generic [ref=f59e1478]:
+            - math [ref=f59e1480]:
+              - generic [ref=f59e1481]: "n"
+            - generic [ref=f59e1485]: "n"
+          - text: item array has to be stored in memory at least once therefore the memory is
+          - generic [ref=f59e1486]:
+            - math [ref=f59e1488]:
+              - generic [ref=f59e1490]:
+                - generic [ref=f59e1491]: O
+                - generic [ref=f59e1492]: (
+                - generic [ref=f59e1493]: "n"
+                - generic [ref=f59e1494]: )
+            - generic [ref=f59e1496]: O(n)
+          - text: as well.
+        - paragraph [ref=f59e1497]:
+          - text: Could we optimize the above? Not really as long as the items in the array are basically random summing items always has to go through and visit each item. However, we did see before that under special circumstances there may be a way to optimize the summing of items like in the case of the triangle numbers other examples of sums that can be turned into
+          - generic [ref=f59e1498]:
+            - math [ref=f59e1500]:
+              - generic [ref=f59e1502]:
+                - generic [ref=f59e1503]: O
+                - generic [ref=f59e1504]: (
+                - generic [ref=f59e1505]: "1"
+                - generic [ref=f59e1506]: )
+            - generic [ref=f59e1508]: O(1)
+          - text: are any arithmetic progressions (like the triangle numbers) or geometric progressions which are both outlined in chapter 1 with subsection Mathematics of the
+          - link "“Competitive Programmer’s Handbook” by Antti Laaksonen" [ref=f59e1509] [cursor=pointer]:
+            - /url: https://cses.fi/book/index.php
+          - text: generally since you only need to know the start and end point of such numbers and don’t actually have to store the numbers themselves you would also get a space complexity of
+          - generic [ref=f59e1510]:
+            - math [ref=f59e1512]:
+              - generic [ref=f59e1514]:
+                - generic [ref=f59e1515]: O
+                - generic [ref=f59e1516]: (
+                - generic [ref=f59e1517]: "1"
+                - generic [ref=f59e1518]: )
+            - generic [ref=f59e1520]: O(1)
+          - text: in those circumstances as well.
+        - paragraph [ref=f59e1521]:
+          - text: When proving the runtime of algorithms you can know by finding an example that the runtime is at least that good this is like the upper bound of the runtime, but it is sometimes harder to prove the lower bound of the runtime. When the upper and lower bound meet you generally know for sure the max runtime of your algorithm. This is generally proving it is both sufficient (upper bound) to solve the algorithm a certain way, and necessary (lower bound [which is honestly much harder to prove]) to solve it a certain way as well. Another note is that Big O only measures the worst case runtimes, so using worst case analysis means you are finding an algorithm that no matter how adversarially chosen its inputs are it will be guaranteed to be at least that fast (it’s the upper-bound of the runtime itself.) Big Omega (
+          - generic [ref=f59e1522]:
+            - math [ref=f59e1524]:
+              - generic [ref=f59e1526]:
+                - generic [ref=f59e1527]: Ω
+                - generic [ref=f59e1528]: (
+                - generic [ref=f59e1529]: "n"
+                - generic [ref=f59e1530]: )
+            - generic [ref=f59e1532]: Ω(n)
+          - text: ) is actually what we are talking about when we say the lower bound has been hit. There are honestly not that many lower bounds that are known in Computer Science (
+          - link "see here" [ref=f59e1533] [cursor=pointer]:
+            - /url: https://cs.stackexchange.com/questions/38357/is-it-really-possible-to-prove-lower-bounds
+          - text: ), but one such is if you need something sorted that isn’t sorted or structured in some way then the Big Omega is always
+          - generic [ref=f59e1534]:
+            - math [ref=f59e1536]:
+              - generic [ref=f59e1538]:
+                - generic [ref=f59e1539]: Ω
+                - generic [ref=f59e1540]: (
+                - generic [ref=f59e1541]: "n"
+                - generic [ref=f59e1542]: log
+                - generic: ⁡
+                - generic [ref=f59e1543]: "n"
+                - generic [ref=f59e1544]: )
+            - generic [ref=f59e1546]:
+              - text: Ω(n
+              - generic [ref=f59e1547]: log
+              - text: n)
+          - text: .
+        - paragraph [ref=f59e1548]: An adjacent idea to the last paragraph is that with Big O notation (upper bounds) you have to find an example that exists that says it fits that upper bound, but for Big Omega (lower bounds) you have to conceptually prove there is no class of an algorithm that could possibly solve it any faster (which again is why it’s much harder…)
+        - paragraph [ref=f59e1549]:
+          - text: I hesitate to show these last two as I don’t want to explain recursion in this article, but if you’ve gotten this far that shows your dedication, so I will share anyways. Please don’t let recursion scare you if you’ve never seen it before, but make it an object of study for a bit, because though you can usually avoid it sometimes it makes for more elegant, shorter, and understandable algorithms. Of course Fibonacci is a classic and is often shown with it’s
+          - generic [ref=f59e1550]:
+            - math [ref=f59e1552]:
+              - generic [ref=f59e1554]:
+                - generic [ref=f59e1555]: O
+                - generic [ref=f59e1556]: (
+                - generic [ref=f59e1557]:
+                  - generic [ref=f59e1558]: "2"
+                  - generic [ref=f59e1559]: "n"
+                - generic [ref=f59e1560]: )
+            - generic [ref=f59e1562]:
+              - text: O(
+              - generic [ref=f59e1563]:
+                - text: "2"
+                - generic [ref=f59e1564]: "n"
+              - text: )
+          - text: time algorithm. The fibonacci numbers are recursive in nature. It is a sequence that goes 0,1,1,2,3,5,8,13,…etc. where the third and later elements are computed via the sum of the previous two elements (and only the sum of the previous two elements).
+        - paragraph [ref=f59e1569]: "This is expressed mathematically as:"
+        - generic [ref=f59e1571]:
+          - math [ref=f59e1573]:
+            - generic [ref=f59e1575]:
+              - generic [ref=f59e1576]: F
+              - generic [ref=f59e1577]: (
+              - generic [ref=f59e1578]: "0"
+              - generic [ref=f59e1579]: )
+              - generic [ref=f59e1580]: =
+              - generic [ref=f59e1581]: "0"
+              - generic [ref=f59e1582]: F
+              - generic [ref=f59e1583]: (
+              - generic [ref=f59e1584]: "1"
+              - generic [ref=f59e1585]: )
+              - generic [ref=f59e1586]: =
+              - generic [ref=f59e1587]: "1"
+              - generic [ref=f59e1588]: F
+              - generic [ref=f59e1589]: (
+              - generic [ref=f59e1590]: "n"
+              - generic [ref=f59e1591]: )
+              - generic [ref=f59e1592]: =
+              - generic [ref=f59e1593]: F
+              - generic [ref=f59e1594]: (
+              - generic [ref=f59e1595]: "n"
+              - generic [ref=f59e1596]: −
+              - generic [ref=f59e1597]: "1"
+              - generic [ref=f59e1598]: )
+              - generic [ref=f59e1599]: +
+              - generic [ref=f59e1600]: F
+              - generic [ref=f59e1601]: (
+              - generic [ref=f59e1602]: "n"
+              - generic [ref=f59e1603]: −
+              - generic [ref=f59e1604]: "2"
+              - generic [ref=f59e1605]: )
+          - generic [aria-hidden] [ref=f59e1606]:
+            - generic [ref=f59e1607]: F(0) =
+            - generic [ref=f59e1608]: "0"
+            - generic [ref=f59e1609]: F(1) =
+            - generic [ref=f59e1610]: "1"
+            - generic [ref=f59e1611]: F(n) =
+            - generic [ref=f59e1612]: F(n −
+            - generic [ref=f59e1613]: 1) +
+            - generic [ref=f59e1614]: F(n −
+            - generic [ref=f59e1615]: 2)
+        - paragraph [ref=f59e1616]:
+          - text: Here is the common programming implementation which again is
+          - generic [ref=f59e1617]:
+            - math [ref=f59e1619]:
+              - generic [ref=f59e1621]:
+                - generic [ref=f59e1622]: O
+                - generic [ref=f59e1623]: (
+                - generic [ref=f59e1624]:
+                  - generic [ref=f59e1625]: "2"
+                  - generic [ref=f59e1626]: "n"
+                - generic [ref=f59e1627]: )
+            - generic [ref=f59e1629]:
+              - text: O(
+              - generic [ref=f59e1630]:
+                - text: "2"
+                - generic [ref=f59e1631]: "n"
+              - text: )
+          - text: ":"
+        - code [ref=f59e1637]:
+          - generic [ref=f59e1638]: "function fib(n) {"
+          - generic [ref=f59e1639]: // Base cases
+          - generic [ref=f59e1640]: if (n <= 0) return 0;
+          - generic [ref=f59e1641]: if (n == 1) return 1;
+          - generic [ref=f59e1642]: // Recursive step
+          - generic [ref=f59e1643]: return fib(n - 1) + fib(n - 2);
+          - generic [ref=f59e1644]: "}"
+          - generic [ref=f59e1645]: console.log(fib(10));
+        - paragraph [ref=f59e1646]: There are actually much faster ways to compute the fibonacci numbers precisely (matrix exponentiation) and imprecisely (with the closed form formula and it’s only imprecise due to floating point arithmetic errors that computers have.)
+        - paragraph [ref=f59e1647]:
+          - text: The last algorithm we’ll show is merge sort it’s a classic in computer science as well and like most performant sorting algorithms that make no assumptions about it’s input it runs in
+          - generic [ref=f59e1648]:
+            - math [ref=f59e1650]:
+              - generic [ref=f59e1652]:
+                - generic [ref=f59e1653]: O
+                - generic [ref=f59e1654]: (
+                - generic [ref=f59e1655]: "n"
+                - generic [ref=f59e1656]: log
+                - generic: ⁡
+                - generic [ref=f59e1657]: "n"
+                - generic [ref=f59e1658]: )
+            - generic [ref=f59e1660]:
+              - text: O(n
+              - generic [ref=f59e1661]: log
+              - text: n)
+          - text: ":"
+        - code [ref=f59e1663]:
+          - generic [ref=f59e1664]: "function mergeSort(nums) {"
+          - generic [ref=f59e1665]: "if (nums.length <= 1) {"
+          - generic [ref=f59e1666]: // An array of length 1 is already sorted and therefore does not need to be split in half and sorted.
+          - generic [ref=f59e1667]: return nums;
+          - generic [ref=f59e1668]: "}"
+          - generic [ref=f59e1669]: // The invariant (i.e. a known property) at this point is the array has atleast two elements.
+          - generic [ref=f59e1670]: let mid = Math.floor(nums.length / 2);
+          - generic [ref=f59e1671]: // Sort the left half of the array.
+          - generic [ref=f59e1672]: let left = mergeSort(nums.slice(0, mid));
+          - generic [ref=f59e1673]: // Sort the right half of the array.
+          - generic [ref=f59e1674]: let right = mergeSort(nums.slice(mid));
+          - generic [ref=f59e1675]: // The invariant (i.e. a known property) at this point is the left and right sides are now sorted.
+          - generic [ref=f59e1676]: // From here to the end of the function actually do the sorting now for this recursive step
+          - generic [ref=f59e1677]: // thus making the whole array up to this point sorted...
+          - generic [ref=f59e1678]: let merged = [];
+          - generic [ref=f59e1679]: let l = 0;
+          - generic [ref=f59e1680]: let r = 0;
+          - generic [ref=f59e1681]: // We know left and right are sorted so all we have to do is combine/merge them together.
+          - generic [ref=f59e1682]: // This section of the algorithm is $O(n)$
+          - generic [ref=f59e1683]: "while (l < left.length || r < right.length) {"
+          - generic [ref=f59e1684]: const leftItem = left[l] ?? Infinity;
+          - generic [ref=f59e1685]: const rightItem = right[r] ?? Infinity;
+          - generic [ref=f59e1686]: // Flip this <= to >= for descending instead of ascending order.
+          - generic [ref=f59e1687]: "if (leftItem <= rightItem) {"
+          - generic [ref=f59e1688]: merged.push(leftItem);
+          - generic [ref=f59e1689]: l++;
+          - generic [ref=f59e1690]: "} else {"
+          - generic [ref=f59e1691]: merged.push(rightItem);
+          - generic [ref=f59e1692]: r++;
+          - generic [ref=f59e1693]: "}"
+          - generic [ref=f59e1694]: "}"
+          - generic [ref=f59e1695]: return merged;
+          - generic [ref=f59e1696]: "}"
+          - generic [ref=f59e1697]: console.log(mergeSort([5, 2, 3, 1]));
+        - paragraph [ref=f59e1698]:
+          - text: Each time it iterates down recursively it splits the items it’s looking at in half therefore it’s like a tree of depth
+          - generic [ref=f59e1699]:
+            - math [ref=f59e1701]:
+              - generic [ref=f59e1703]:
+                - generic [ref=f59e1704]: log
+                - generic: ⁡
+                - generic [ref=f59e1705]: "n"
+            - generic [ref=f59e1707]:
+              - generic [ref=f59e1708]: log
+              - text: "n"
+          - text: (it can only split every one of the arrays of
+          - generic [ref=f59e1709]:
+            - math [ref=f59e1711]:
+              - generic [ref=f59e1712]: "n"
+            - generic [ref=f59e1716]: "n"
+          - text: items only
+          - generic [ref=f59e1717]:
+            - math [ref=f59e1719]:
+              - generic [ref=f59e1721]:
+                - generic [ref=f59e1722]: l
+                - generic [ref=f59e1723]: o
+                - generic [ref=f59e1724]:
+                  - generic [ref=f59e1725]: g
+                  - generic [ref=f59e1726]: "2"
+                - generic [ref=f59e1727]: (
+                - generic [ref=f59e1728]: "n"
+                - generic [ref=f59e1729]: )
+            - generic [ref=f59e1731]:
+              - text: lo
+              - generic [ref=f59e1732]:
+                - text: g
+                - generic [ref=f59e1733]: "2"
+              - text: (n)
+          - text: times), but at each depth it operates on
+          - generic [ref=f59e1741]:
+            - math [ref=f59e1743]:
+              - generic [ref=f59e1744]: "n"
+            - generic [ref=f59e1748]: "n"
+          - text: items thus it is
+          - generic [ref=f59e1749]:
+            - math [ref=f59e1751]:
+              - generic [ref=f59e1753]:
+                - generic [ref=f59e1754]: O
+                - generic [ref=f59e1755]: (
+                - generic [ref=f59e1756]: "n"
+                - generic [ref=f59e1757]: log
+                - generic: ⁡
+                - generic [ref=f59e1758]: "n"
+                - generic [ref=f59e1759]: )
+            - generic [ref=f59e1761]:
+              - text: O(n
+              - generic [ref=f59e1762]: log
+              - text: n)
+  - contentinfo [ref=f59e1763]:
+    - generic [ref=f59e1764]:
+      - link "Back to home" [ref=f59e1765] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f59e1768]: John Johnson's Blog
+      - navigation "Footer" [ref=f59e1769]:
+        - link "Blog" [ref=f59e1770] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f59e1771] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f59e1772] [cursor=pointer]:
+          - /url: /#about

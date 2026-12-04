@@ -1,37 +1,17 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import Header from "../components/StickyHeader.astro";
-import Doodle from "../components/main-doodle.astro";
-import MD from "../components/index.md";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import HomeHero from "../components/HomeHero.tsx";
 ---
 
-<Layout title="John Johnson's blog">
-  <Doodle />
-  <div class="glass-overlay">
-    <div class="container">
-      <h1 class="text-center text-gradient">John Johnson's Blog</h1>
-      <h2 class="name text-center">
-        Welcome to <span class="text-opposite-gradient">John Johnson's blog</span>
-      </h2>
-      <img
-        class="hidden avatar img-large"
-        src="/me-business-pic_compressed-cropped.png"
-      />
-    </div>
-  </div>
-  <Header avatarSize={"large"} />
-
-  <main>
-    <div class="container">
-      <MD />
-      <h4>Take a look at some of my:</h4>
-      <div>
-        <a href="/experiments"
-          ><button class="text-opposite-gradient">Experiments</button></a
-        >
-        <a href="/blog"><button class="text-opposite-gradient">Posts</button></a
-        >
-      </div>
-    </div>
+<Layout
+  title="John Johnson II — Software Engineer"
+  description="John Johnson II — Software Engineer. Builder. Lifelong Learner."
+>
+  <Nav />
+  <main class="page-main">
+    <HomeHero />
   </main>
+  <Footer />
 </Layout>

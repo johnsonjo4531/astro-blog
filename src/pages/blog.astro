@@ -2,16 +2,103 @@
 import BlogLayout from "../layouts/BlogLayout.astro";
 import { getCollection } from "astro:content";
 import Card from "../components/Card.astro";
-import Footer from "../components/Footer.astro";
-// Get all entries from a collection. Requires the name of the collection as an argument.
+import FaIcon from "../components/FaIcon.astro";
+import { faMagnifyingGlass } from "@fortawesome/free-solid-svg-icons";
+import { CATEGORIES, categoriesFor } from "../lib/categories";
+
+// Get all published entries, newest first.
 const blogEntries = (await getCollection("blog", (x) => x.data.published))
-  .sort((a, b) => (b?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER) - (a?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER));
-console.log(blogEntries);
+  .sort(
+    (a, b) =>
+      (b?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER) -
+      (a?.data?.date?.getTime?.() ?? Number.MAX_SAFE_INTEGER)
+  );
+
+// Filter chips: only keep categories that at least one published post uses.
+const usedCategories = new Set(
+  blogEntries.flatMap((post) => categoriesFor(post.data.tags))
+);
+const chips = CATEGORIES.filter((category) => usedCategories.has(category));
 ---
 
 <BlogLayout title="John Johnson's blog">
-  <div class="container">
-    {blogEntries.map((blogPostEntry) => <Card blogPost={blogPostEntry} />)}
+  <header class="container page-head">
+    <div class="page-head-copy">
+      <span class="eyebrow">Blog</span>
+      <h1>Thoughts &amp; Articles</h1>
+      <p class="page-head-sub muted">
+        Ideas, tutorials, and insights from my journey in tech.
+      </p>
+    </div>
+    <label class="search-box">
+      <FaIcon icon={faMagnifyingGlass} />
+      <input
+        type="search"
+        id="blog-search"
+        placeholder="Search articles..."
+        aria-label="Search articles"
+      />
+    </label>
+  </header>
+
+  <div class="container filter-row" role="group" aria-label="Filter posts by tag">
+    <button type="button" class="filter-chip active" data-filter="all">All</button>
+    {
+      chips.map((chip) => (
+        <button type="button" class="filter-chip" data-filter={chip}>
+          {chip}
+        </button>
+      ))
+    }
   </div>
-  <Footer avatarSize={"large"} />
+
+  <div class="container card-grid" id="blog-grid">
+    {
+      blogEntries.map((blogPost, index) => (
+        <Card blogPost={blogPost} index={index} />
+      ))
+    }
+  </div>
+  <p class="container no-results is-hidden" id="blog-no-results">
+    No articles match your search.
+  </p>
 </BlogLayout>
+
+<script>
+  const cards = Array.from(
+    document.querySelectorAll<HTMLElement>(".post-card")
+  );
+  const search = document.getElementById(
+    "blog-search"
+  ) as HTMLInputElement | null;
+  const chips = Array.from(
+    document.querySelectorAll<HTMLElement>(".filter-chip")
+  );
+  const noResults = document.getElementById("blog-no-results");
+  let activeFilter = "all";
+
+  function applyFilters() {
+    const query = (search?.value ?? "").trim().toLowerCase();
+    let visible = 0;
+    for (const card of cards) {
+      const cats = (card.dataset.cats ?? "").split("|");
+      const tagOk = activeFilter === "all" || cats.includes(activeFilter);
+      const queryOk = !query || (card.dataset.haystack ?? "").includes(query);
+      const show = tagOk && queryOk;
+      card.classList.toggle("is-hidden", !show);
+      if (show) visible += 1;
+    }
+    noResults?.classList.toggle("is-hidden", visible > 0);
+  }
+
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      activeFilter = chip.dataset.filter ?? "all";
+      for (const other of chips) {
+        other.classList.toggle("active", other === chip);
+      }
+      applyFilters();
+    });
+  }
+  search?.addEventListener("input", applyFilters);
+</script>

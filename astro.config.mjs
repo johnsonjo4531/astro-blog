@@ -67,6 +67,10 @@ export default defineConfig({
   server: {
     allowedHosts: ["framework"],
   },
+  // The dev toolbar floats over screenshots and is not part of the design.
+  devToolbar: {
+    enabled: false,
+  },
   markdown: {
     processor: unified({
       remarkPlugins: [
@@ -92,7 +96,10 @@ export default defineConfig({
         //   },
         // ],
       ],
-      rehypePlugins: [rehypeKatex],
+      // strict: "ignore" keeps existing posts (which use \\ inside display
+      // math) rendering unchanged without KaTeX strict-mode warnings in the
+      // build/dev terminal.
+      rehypePlugins: [[rehypeKatex, { strict: "ignore" }]],
       gfm: true,
       shikiConfig: {
         // Choose from Shiki's built-in themes (or add your own)

@@ -23,10 +23,12 @@ So, if you've ever wondered how to make a bookmarklet it's basically a link whos
 >
 ```
 
+## Creating Bookmarklets Programmatically
+
 Creating a feature rich bookmarklet may seem hard due to it being a single expression that
 has to go inside the href's `javascript: ;` statement, but there are a few tricks we can use to make it much simpler.
 
-If you wanted to make a more complex bookmarklet you would have to wrap it in an [Imediately Invoked Function Expression or IIFE]()
+If you wanted to make a more complex bookmarklet you would have to wrap it in an [Immediately Invoked Function Expression (IIFE)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 which basically is just a function expression that invokes/calls itself like so:
 
 ```js
@@ -73,6 +75,8 @@ textarea. This is pretty much the finished product for productively creating boo
 but there is a warning ahead when using this method and also some cool bookmarklets I have made
 in the past as examples down below.
 
+## Common Pitfalls
+
 Try clicking the above link check your browser console to see it run. Also, hover
 over the link in the preview and notice that all the javascript appears on one line.
 This property of a bookmarklet actually adds a few complications to writing your
@@ -82,9 +86,7 @@ your code does not have semicolons. Though semicolons are avoidable most the tim
 JavaScript semicolons are not avoidable in the case of the single line bookmarklet. Here's
 an example of a comment in `main` that ruins the bookmarklet's execution.
 
-<h6>
-  WARNING: This code example is broken on purpose for explanatory purposes:
-</h6>
+> **Warning:** This code example is broken on purpose for explanatory purposes.
 
 ```js
 // Bookmarklet making function:
@@ -114,6 +116,8 @@ function main() {
 So, this code doesn't work. Hover over the link in the preview and notice how it comments the whole rest of the code.
 You could also check your browser console for errors when you click the link which in Chrome states
 "Uncaught SyntaxError: unexpected end of input". However, though you can't use single line comments you should be able to use multiline comments just fine.
+
+## Example Bookmarklets
 
 So, that's basically it. Go have some fun and create something cool! Just to give you some ideas here are some bookmarklets
 I have made in the past.

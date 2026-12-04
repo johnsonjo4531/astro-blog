@@ -1,0 +1,300 @@
+- generic [active] [ref=f30e1]:
+  - banner [ref=f30e3]:
+    - generic [ref=f30e4]:
+      - link "John Johnson's blog - home" [ref=f30e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f30e8]:
+        - link "Home" [ref=f30e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f30e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f30e11] [cursor=pointer]:
+          - /url: /experiments
+        - link "About" [ref=f30e12] [cursor=pointer]:
+          - /url: /#about
+      - generic [ref=f30e13]:
+        - link "Search articles" [ref=f30e14] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f30e17] [cursor=pointer]
+  - main [ref=f30e20]:
+    - article [ref=f30e21]:
+      - generic [ref=f30e25]:
+        - link "Back to Blog" [ref=f30e26] [cursor=pointer]:
+          - /url: /blog
+        - generic [ref=f30e29]:
+          - generic [ref=f30e30]: Logic
+          - generic [ref=f30e31]: Puzzle
+        - heading "Solved games, Poison Positions, and the Game of Nim" [level=1] [ref=f30e32]
+        - generic [ref=f30e33]:
+          - time [ref=f30e37]: June 10, 2025
+          - generic [ref=f30e38]: 9 min read
+          - generic [ref=f30e41]:
+            - generic [ref=f30e42]: Logic
+            - generic [ref=f30e43]: Puzzle
+            - generic [ref=f30e44]: Games
+            - generic [ref=f30e45]: Theory of Games
+            - generic [ref=f30e46]: Solved Games
+            - generic [ref=f30e47]: Nim Games
+            - generic [ref=f30e48]: Poison Positions
+      - generic [ref=f30e49]:
+        - complementary "Table of contents" [ref=f30e50]:
+          - paragraph [ref=f30e51]: Table of Contents
+          - list [ref=f30e52]:
+            - listitem [ref=f30e53]:
+              - link "1. Will this game end?" [ref=f30e54] [cursor=pointer]:
+                - /url: "#will-this-game-end"
+            - listitem [ref=f30e55]:
+              - link "2. Will it always have a winner?" [ref=f30e56] [cursor=pointer]:
+                - /url: "#will-it-always-have-a-winner"
+            - listitem [ref=f30e57]:
+              - link "3. What are the poison positions and can they be forced?" [ref=f30e58] [cursor=pointer]:
+                - /url: "#what-are-the-poison-positions-and-can-they-be-forced"
+            - listitem [ref=f30e59]:
+              - link "4. Say we were playing the same game of nim, but the only difference is you take 1,2, or 3 stones per turn. Give answers to the following questions below" [ref=f30e60] [cursor=pointer]:
+                - /url: "#1-say-we-were-playing-the-same-game-of-nim-but-the-only-difference-is-you-take-12-or-3-stones-per-turn-give-answers-to-the-following-questions-below"
+            - listitem [ref=f30e61]:
+              - link "5. Now what if we played the same game of nim with taking 1,2,3, or 4 stones per turn, but in order to win you want to take the last pebble. How would that change what the poison numbers are?" [ref=f30e62] [cursor=pointer]:
+                - /url: "#2-now-what-if-we-played-the-same-game-of-nim-with-taking-123-or-4-stones-per-turn-but-in-order-to-win-you-want-to-take-the-last-pebble-how-would-that-change-what-the-poison-numbers-are"
+        - generic [ref=f30e63]:
+          - paragraph [ref=f30e64]: I remember learning all three of these concepts (from the heading) back in my High School Computer Science class, but over time I have come to see a bit more about them.
+          - paragraph [ref=f30e65]:
+            - text: A
+            - strong [ref=f30e66]: solved game
+            - text: is one in which the outcome is known from the beggining win, lose, or draw as long as the players are
+            - strong [ref=f30e67]: playing optimally
+            - text: .
+          - paragraph [ref=f30e68]:
+            - text: A
+            - strong [ref=f30e69]: poison position
+            - text: is a position in which a player is going to lose
+            - strong [ref=f30e70]: when both players are playing optimally
+            - text: .
+          - paragraph [ref=f30e71]:
+            - text: Say we have the classic
+            - strong [ref=f30e72]: game of Nim
+            - text: although a simplified version of it. Where you have some number of objects and your target is either to take the last item or to not take it, but on the condition that you can only take so many stones per round like 1,2,3, or 4. In this case we’ll say you lose if you take the last item and that you win if you do not take the last item.
+          - paragraph [ref=f30e73]: We can visualize our objects as stones (we’ll represent with o’s and in groups of 5).
+          - paragraph [ref=f30e74]: For example here’s 20 stones. If you’re given the option of only taking 1,2,3 or 4 of them each round how would you play, is this a solved game?
+          - paragraph [ref=f30e75]: Here’s an example game
+          - code [ref=f30e77]:
+            - generic [ref=f30e78]: START ooooo ooooo ooooo ooooo o
+            - generic [ref=f30e79]: P1 ooooo ooooo ooooo ooooo (takes 1 stone)
+            - generic [ref=f30e80]: P2 ooooo ooooo ooooo o (takes 4 stones)
+            - generic [ref=f30e81]: P1 ooooo ooooo oo (takes 4 stones)
+            - generic [ref=f30e82]: P2 ooooo ooooo o (takes 1 stones)
+            - generic [ref=f30e83]: P1 ooooo ooo (takes 3 stones)
+            - generic [ref=f30e84]: P2 ooooo o (takes 2 stones)
+            - generic [ref=f30e85]: P1 oooo (takes 2 stones)
+            - generic [ref=f30e86]: P2 o (takes 3 stones)
+            - generic [ref=f30e87]: P1 LOSES!
+          - paragraph [ref=f30e88]: "Now if you want to try it yourself you can play here:"
+          - generic [ref=f30e90]:
+            - generic [ref=f30e91]:
+              - text: "Goal: Make the other player take the last oRules: You can take anywhere from 1-4 o's"
+              - generic [ref=f30e92]: ooooo ooooo ooooo ooooo oooo (START)
+              - text: (WAITING FOR USER TURN...)
+            - generic [ref=f30e93]:
+              - spinbutton "Input a number" [ref=f30e94]
+              - button "Take 0 Stones" [ref=f30e95]
+              - button "Restart" [ref=f30e96]
+          - paragraph [ref=f30e97]: Now I’m about to give away the solution to this slightly simpler nim variant, but a few things to think about if you want to try and answer it yourself. The last thing you need to know is in a solved game there is such a thing as a poison position. Basically this means if you start or at any point land at this position then you will be guaranteed to lose no matter what you do so long as your opponent knows the optimal strategy.
+          - paragraph [ref=f30e98]: "Before I get to the answer some questions you can ask yourself when playing a game like this are:"
+          - paragraph [ref=f30e99]: Will this game end if both players keep taking turns?
+          - paragraph [ref=f30e100]: "hint:"
+          - group [ref=f30e101]:
+            - generic "Click for potential spoilers" [ref=f30e102] [cursor=pointer]
+          - paragraph [ref=f30e103]: Will it always have a winner?
+          - paragraph [ref=f30e104]: "hint:"
+          - group [ref=f30e105]:
+            - generic "Click for potential spoilers" [ref=f30e106] [cursor=pointer]
+          - paragraph [ref=f30e107]: What are the poison positions and can they be forced?
+          - paragraph [ref=f30e108]: "Small hint:"
+          - group [ref=f30e109]:
+            - generic "Click for potential spoilers" [ref=f30e110] [cursor=pointer]
+          - paragraph [ref=f30e111]: "Larger hint:"
+          - group [ref=f30e112]:
+            - generic "Click for potential spoilers" [ref=f30e113] [cursor=pointer]
+          - heading "Will this game end?" [level=2] [ref=f30e114]
+          - paragraph [ref=f30e115]: "Answer:"
+          - group [ref=f30e116]:
+            - generic "Click for potential spoilers" [ref=f30e117] [cursor=pointer]
+          - heading "Will it always have a winner?" [level=2] [ref=f30e118]
+          - paragraph [ref=f30e119]: "Answer:"
+          - group [ref=f30e120]:
+            - generic "Click for potential spoilers" [ref=f30e121] [cursor=pointer]
+          - heading "What are the poison positions and can they be forced?" [level=2] [ref=f30e122]
+          - paragraph [ref=f30e123]: "Start with the first poison position:"
+          - paragraph [ref=f30e124]: "Exhibit A:"
+          - code [ref=f30e126]:
+            - generic [ref=f30e127]: o
+          - paragraph [ref=f30e128]:
+            - strong [ref=f30e129]: Exhibit A is a poison position.
+          - paragraph [ref=f30e130]: Do you see how if you started there you would lose (remember losing is taking the last stone).
+          - paragraph [ref=f30e131]: If we start in any of the following positions can we force our opponent to enter the above position?
+          - paragraph [ref=f30e132]: "Exhibit B:"
+          - code [ref=f30e134]:
+            - generic [ref=f30e135]: oo
+            - generic [ref=f30e136]: ooo
+            - generic [ref=f30e137]: oooo
+            - generic [ref=f30e138]: ooooo
+          - paragraph [ref=f30e139]:
+            - strong [ref=f30e140]: All positions in Exhibit B are non-poison positions.
+          - paragraph [ref=f30e141]: The answer is yes, and that means none of the above are poison positions, but what about this next one. Can you force your opponent to enter the single stone position from it?
+          - paragraph [ref=f30e142]: "Exhibit C:"
+          - code [ref=f30e144]:
+            - generic [ref=f30e145]: ooooo o
+          - paragraph [ref=f30e146]:
+            - strong [ref=f30e147]: Exhibit C is a poison position.
+          - paragraph [ref=f30e148]: No, you cannot in fact starting from Exhibit C anywhere you go will end your opponent somewhere in Exhibit B which means they can get you to the single stone position in Exhibit A (meaning they’ll end up winning). Which means it is decided that your opponent can always win and you will always lose if you start in this position.
+          - paragraph [ref=f30e149]: Now we need to find the next poison position. I’ll give you an explanation to find it. If our opponent starts their turn at Exhibit C and we have one additional stone than at Exhibit C then we just need to take that one stone now we can extend that to two, three, or four additional stones. Now think if there are five additional stones from Exhibit C can we force them back to Exhibit C. The answer is no. Can they win after you take your turn from the position 5 stones away from Exhibit C. The answer there is yes. If you don’t get why stop and try to convince yourself of why.
+          - paragraph [ref=f30e150]: Are you starting to see a pattern yet of the poison positions.
+          - paragraph [ref=f30e151]: Remember these are the first few.
+          - code [ref=f30e153]:
+            - generic [ref=f30e154]: o
+            - generic [ref=f30e155]: ooooo o
+          - paragraph [ref=f30e156]: And here are the next poison positions.
+          - code [ref=f30e158]:
+            - generic [ref=f30e159]: ooooo ooooo o
+            - generic [ref=f30e160]: ooooo ooooo ooooo o
+            - generic [ref=f30e161]: ooooo ooooo ooooo ooooo o
+            - generic [ref=f30e162]: ooooo ooooo ooooo ooooo ooooo o
+          - paragraph [ref=f30e163]: Now do you see the pattern if there is a solo dangling stone not in a group then you’ll lose. Of course these groups are just grouped however I decided to group them, so there’s more to it than just that.
+          - paragraph [ref=f30e164]: Now what if you wanted to know an arbitrarily large poison number like say for example you had the following question.
+          - paragraph [ref=f30e165]: "Which of these is a poison position in the above nim game rules: 64 stones, 65 stones, 66 stones, 67 stones, 68 stones?"
+          - paragraph [ref=f30e166]:
+            - text: One of them is, and the answer can be given by thinking about when an arbitrarily picked number
+            - generic [ref=f30e167]:
+              - math [ref=f30e169]:
+                - generic [ref=f30e170]: "n"
+              - generic [ref=f30e174]: "n"
+            - text: "is a poison position:"
+          - paragraph [ref=f30e175]:
+            - text: Well how can we determine if an arbitrary
+            - generic [ref=f30e176]:
+              - math [ref=f30e178]:
+                - generic [ref=f30e179]: "n"
+              - generic [ref=f30e183]: "n"
+            - text: would be a poison number/position. I’ll give you a hint it has to do with the number
+            - generic [ref=f30e184]:
+              - math [ref=f30e186]:
+                - generic [ref=f30e187]: "n"
+              - generic [ref=f30e191]: "n"
+            - text: and it’s remainder once it’s divided by 5.
+          - paragraph [ref=f30e192]: "Hint: (a more clearly worded version of the question using the above hint):"
+          - group [ref=f30e193]:
+            - generic "Click for potential spoilers" [ref=f30e194] [cursor=pointer]
+          - paragraph [ref=f30e196]: Scroll down for answer
+          - paragraph [ref=f30e197]: 66 stones.
+          - paragraph [ref=f30e198]: Why? Because 66’s remainder when dividing by 5 is 1. Why is the number 5 so special in this game, and why is the remainder one significant?
+          - paragraph [ref=f30e199]: The number 5 is special, because any one combination of moves the first player takes of taking away stones given the ability to take 1,2,3,4 can always add up to 5 after player two chooses their stones.
+          - paragraph [ref=f30e200]: "For example:"
+          - paragraph [ref=f30e201]:
+            - text: If player one takes 1 player two can take 4, and
+            - generic [ref=f30e202]:
+              - math [ref=f30e204]:
+                - generic [ref=f30e206]:
+                  - generic [ref=f30e207]: "1"
+                  - generic [ref=f30e208]: +
+                  - generic [ref=f30e209]: "4"
+                  - generic [ref=f30e210]: =
+                  - generic [ref=f30e211]: "5"
+              - generic [aria-hidden] [ref=f30e212]:
+                - generic [ref=f30e213]: 1 +
+                - generic [ref=f30e214]: 4 =
+                - generic [ref=f30e215]: "5"
+            - text: . If player one takes 2 player two can take 3, and
+            - generic [ref=f30e216]:
+              - math [ref=f30e218]:
+                - generic [ref=f30e220]:
+                  - generic [ref=f30e221]: "2"
+                  - generic [ref=f30e222]: +
+                  - generic [ref=f30e223]: "3"
+                  - generic [ref=f30e224]: =
+                  - generic [ref=f30e225]: "5"
+              - generic [aria-hidden] [ref=f30e226]:
+                - generic [ref=f30e227]: 2 +
+                - generic [ref=f30e228]: 3 =
+                - generic [ref=f30e229]: "5"
+            - text: . If player one takes 3 player two can take 2, and
+            - generic [ref=f30e230]:
+              - math [ref=f30e232]:
+                - generic [ref=f30e234]:
+                  - generic [ref=f30e235]: "3"
+                  - generic [ref=f30e236]: +
+                  - generic [ref=f30e237]: "2"
+                  - generic [ref=f30e238]: =
+                  - generic [ref=f30e239]: "5"
+              - generic [aria-hidden] [ref=f30e240]:
+                - generic [ref=f30e241]: 3 +
+                - generic [ref=f30e242]: 2 =
+                - generic [ref=f30e243]: "5"
+            - text: . If player one takes 4 player two can take 1, and
+            - generic [ref=f30e244]:
+              - math [ref=f30e246]:
+                - generic [ref=f30e248]:
+                  - generic [ref=f30e249]: "4"
+                  - generic [ref=f30e250]: +
+                  - generic [ref=f30e251]: "1"
+                  - generic [ref=f30e252]: =
+                  - generic [ref=f30e253]: "5"
+              - generic [aria-hidden] [ref=f30e254]:
+                - generic [ref=f30e255]: 4 +
+                - generic [ref=f30e256]: 1 =
+                - generic [ref=f30e257]: "5"
+            - text: .
+          - paragraph [ref=f30e258]:
+            - text: Either player can always
+            - strong [ref=f30e259]: force
+            - text: the game to be exactly five less stones on the other player’s next turn than it was last turn.
+          - paragraph [ref=f30e260]: Why is remainder 1 special, well 1 is the first poison position number and given that either player can reduce the number by 5 that’s where the remainder comes in of 5.
+          - paragraph [ref=f30e261]: Reading up on remainders and modular arithmetic probably even just the wiki page will give you the knowledge to understand that last bit. If it doesn’t make sense just remember any remainder minus the number it’s being divided by will always have the same remainder i.e. the remainder of 16 divided by 5 is 1 and so is 11, 6, and 1 itself (notice those all decremented by 5 and that the divisor was 5).
+          - paragraph [ref=f30e262]: I hope you enjoyed this somewhat lengthy journey through learning about solved games and poison numbers all through a game of nim.
+          - paragraph [ref=f30e263]: Many games of Nim can differ in many ways maybe they are played with sticks instead of stones (not a very significant change) or maybe they allow you to pick a different number of possible stones per turn than 1,2,3,4 per turn, or maybe they allow you to grab from more than two piles.
+          - paragraph [ref=f30e264]: "As an exercise to you I will leave you with two more games of nim to figure out on your own:"
+          - heading "1. Say we were playing the same game of nim, but the only difference is you take 1,2, or 3 stones per turn. Give answers to the following questions below" [level=2] [ref=f30e265]
+          - generic [ref=f30e267]:
+            - generic [ref=f30e268]:
+              - text: "Goal: Make the other player take the last oRules: You can take anywhere from 1-3 o's"
+              - generic [ref=f30e269]: oooo oooo oooo oooo oooo o (START)
+              - text: (WAITING FOR USER TURN...)
+            - generic [ref=f30e270]:
+              - spinbutton "Input a number" [ref=f30e271]
+              - button "Take 0 Stones" [ref=f30e272]
+              - button "Restart" [ref=f30e273]
+          - paragraph [ref=f30e274]: Will the game end?
+          - group [ref=f30e275]:
+            - generic "Click for potential spoilers" [ref=f30e276] [cursor=pointer]
+          - paragraph [ref=f30e277]: Will there always be a winner?
+          - group [ref=f30e278]:
+            - generic "Click for potential spoilers" [ref=f30e279] [cursor=pointer]
+          - paragraph [ref=f30e280]: What are the poison positions and can they be forced?
+          - group [ref=f30e281]:
+            - generic "Click for potential spoilers" [ref=f30e282] [cursor=pointer]
+          - paragraph [ref=f30e283]: Is there a simple rule like the above rule where finding where the remainder of 5 being 1 gave you the poison position?
+          - group [ref=f30e284]:
+            - generic "Click for potential spoilers" [ref=f30e285] [cursor=pointer]
+          - heading "2. Now what if we played the same game of nim with taking 1,2,3, or 4 stones per turn, but in order to win you want to take the last pebble. How would that change what the poison numbers are?" [level=2] [ref=f30e286]
+          - paragraph [ref=f30e287]: "Feel free to play around with it for a bit:"
+          - generic [ref=f30e289]:
+            - generic [ref=f30e290]:
+              - text: "Goal: Take the final oRules: You can take anywhere from 1-4 o's"
+              - generic [ref=f30e291]: ooooo ooooo ooooo oooo (START)
+              - text: (WAITING FOR USER TURN...)
+            - generic [ref=f30e292]:
+              - spinbutton "Input a number" [ref=f30e293]
+              - button "Take 0 Stones" [ref=f30e294]
+              - button "Restart" [ref=f30e295]
+          - group [ref=f30e296]:
+            - generic "Click for potential spoilers" [ref=f30e297] [cursor=pointer]
+  - contentinfo [ref=f30e298]:
+    - generic [ref=f30e299]:
+      - link "Back to home" [ref=f30e300] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f30e303]: John Johnson's Blog
+      - navigation "Footer" [ref=f30e304]:
+        - link "Blog" [ref=f30e305] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f30e306] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f30e307] [cursor=pointer]:
+          - /url: /#about

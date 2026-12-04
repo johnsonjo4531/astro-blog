@@ -30,11 +30,9 @@ function computePoisonNumber({ variant, min, max, n }: GameSettings) {
 }
 
 function compute1RoundOptimalLoss({ variant, min, max, n }: GameSettings) {
-  console.log("CHOOSING OPTIMALLY!");
   const poisonNumber = computePoisonNumber({ variant, min, max, n });
   const optimalTake = n - poisonNumber;
 
-  console.log({ optimalTake });
   // -1 represents that there is no optimal move...
   return optimalTake >= min && optimalTake <= max ? optimalTake : -1;
 }
@@ -127,15 +125,6 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [takeStones, setTakeStones] = useState(0);
   let finalN = choices.reduce((sum, choice) => sum - choice.take, n);
-  console.log({
-    choices,
-    setChoices,
-    optimal: true,
-    variant,
-    min,
-    max,
-    n: finalN,
-  });
   useComputer({
     choices,
     setChoices,
@@ -146,7 +135,6 @@ export function BasicNimGame({ variant, min, max, n: initN }: GameSettings) {
     n: finalN,
   });
 
-  console.log({ choices, displayChoices });
   return (
     <div>
       <pre className="astro-code nord">

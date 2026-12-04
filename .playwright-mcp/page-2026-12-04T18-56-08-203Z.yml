@@ -1,0 +1,75 @@
+- generic [active] [ref=f22e1]:
+  - banner [ref=f22e3]:
+    - generic [ref=f22e4]:
+      - link "John Johnson's blog - home" [ref=f22e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f22e8]:
+        - link "Home" [ref=f22e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f22e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f22e11] [cursor=pointer]:
+          - /url: /experiments
+        - link "About" [ref=f22e12] [cursor=pointer]:
+          - /url: /#about
+      - generic [ref=f22e13]:
+        - link "Search articles" [ref=f22e14] [cursor=pointer]:
+          - /url: /blog
+        - button "Switch to dark mode" [ref=f22e17] [cursor=pointer]
+  - main [ref=f22e20]:
+    - generic [ref=f22e22]:
+      - generic [ref=f22e23]: Portfolio
+      - heading "My Work" [level=1] [ref=f22e24]
+      - paragraph [ref=f22e25]: A selection of projects, experiments, and contributions.
+    - group "Filter projects by type" [ref=f22e26]:
+      - button "All" [ref=f22e27] [cursor=pointer]
+      - button "External" [ref=f22e28] [cursor=pointer]
+      - button "Internal" [ref=f22e29] [cursor=pointer]
+    - generic [ref=f22e30]:
+      - article [ref=f22e31]:
+        - 'link "Brick Breaker (w/Audio) Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This brick breaker game was another Game Dev class project. I think we had a few weeks to work on each of these games in Game Dev. There''s not much to say about the program itself it''s just another brick-breaker clone. Internal" [ref=f22e32] [cursor=pointer]':
+          - /url: /experiments/brick-breaker/
+          - generic [ref=f22e37]:
+            - heading "Brick Breaker (w/Audio)" [level=2] [ref=f22e38]
+            - paragraph [ref=f22e39]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This brick breaker game was another Game Dev class project. I think we had a few weeks to work on each of these games in Game Dev. There's not much to say about the program itself it's just another brick-breaker clone."
+            - generic [ref=f22e40]: Internal
+      - article [ref=f22e45]:
+        - 'link "Canvax Chat Warning: There''s quite a few bugs in this one (can''t remember if I added the bugs after or not), but I built this project with some friends from University during a MLH competition at USU. It is a collaborative sketching app that uses a node server and socket.io. It was pretty fun to build, we started in the evening and I believe we went until the next evening when we finally stopped working on it. External" [ref=f22e46] [cursor=pointer]':
+          - /url: https://github.com/johnsonjo4531/CanvaxChat
+          - generic [ref=f22e51]:
+            - heading "Canvax Chat" [level=2] [ref=f22e52]
+            - paragraph [ref=f22e53]: "Warning: There's quite a few bugs in this one (can't remember if I added the bugs after or not), but I built this project with some friends from University during a MLH competition at USU. It is a collaborative sketching app that uses a node server and socket.io. It was pretty fun to build, we started in the evening and I believe we went until the next evening when we finally stopped working on it."
+            - generic [ref=f22e54]: External
+      - article [ref=f22e59]:
+        - link "Maze Solving This was a maze generating and solving game I made for my Game Development class. Jamis Buck the author of Mazes for Programmers and a Ruby on Rails contributor came to my game dev class just to talk about mazes and how we could use different algorithms to do things such as generating procedurally a 2D over-world map which always has certain properties that different maze algorithms have such as always having a path between two points. Internal" [ref=f22e60] [cursor=pointer]:
+          - /url: /experiments/maze-solver/
+          - generic [ref=f22e65]:
+            - heading "Maze Solving" [level=2] [ref=f22e66]
+            - paragraph [ref=f22e67]: This was a maze generating and solving game I made for my Game Development class. Jamis Buck the author of Mazes for Programmers and a Ruby on Rails contributor came to my game dev class just to talk about mazes and how we could use different algorithms to do things such as generating procedurally a 2D over-world map which always has certain properties that different maze algorithms have such as always having a path between two points.
+            - generic [ref=f22e68]: Internal
+      - article [ref=f22e73]:
+        - 'link "Snake Game (w/Audio) Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn''t know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic. Internal" [ref=f22e74] [cursor=pointer]':
+          - /url: /experiments/snake/
+          - generic [ref=f22e79]:
+            - heading "Snake Game (w/Audio)" [level=2] [ref=f22e80]
+            - paragraph [ref=f22e81]: "Warning: this one has audio, so you may want to turn down your computer volume before clicking it. This was a fun one. We had to make a mini game in a couple of hours and we didn't know what we were going to be making until the assignment started. We could prepare our code in advance and use all our other game logic."
+            - generic [ref=f22e82]: Internal
+      - article [ref=f22e87]:
+        - link [ref=f22e88] [cursor=pointer]:
+          - /url: /experiments/sudoku/
+          - generic [ref=f22e93]:
+            - heading "Sudoku Solver" [level=2] [ref=f22e94]
+            - paragraph [ref=f22e95]: I used Knuth's algorithm X with Dancing Links. Algorithm X with Dancing Links is a fairly efficient educated brute forcing back-tracking algorithm that would let you solve a more general problem called the exact cover problem (other examples besides soduku include tiling a space with polyonimo (like pentominos) ). Dancing Links is the name of the data structure used, because what happens is you use a quadruply linked-list (think like a doubly-linked list forward and backwards that make a grid) and are able to hide and show nodes in the list as you traverse the exact-cover problem search space. The main benefit of creating and hiding nodes is saving memory operations like creation and deletion. The reason for the quadruply linked list is, if your search space (usually visualized by a matrix) is fairly sparse then the doubly linked list can save alot of space and also a lot of time taking them both from space and time per row from O(n) to O(m). Algorithm X is the algorithm that has to do with using dancing links to solve the exact cover problem. It took me several reads of Knuth's paper, and finally with much help which largely came from other sources I was able to understand it (Knuth uses some strange syntax for linked-list setting and lookup in my opinion). I finished each implementation in about two weeks total. One week was spent for the initial implementation and one week for the UI using things I was learning in Object Oriented (it was for an assignment in that class).
+            - generic [ref=f22e96]: Internal
+  - contentinfo [ref=f22e101]:
+    - generic [ref=f22e102]:
+      - link "Back to home" [ref=f22e103] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f22e106]: John Johnson's Blog
+      - navigation "Footer" [ref=f22e107]:
+        - link "Blog" [ref=f22e108] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f22e109] [cursor=pointer]:
+          - /url: /experiments
+        - link "About Me" [ref=f22e110] [cursor=pointer]:
+          - /url: /#about
