@@ -36,4 +36,5 @@ Match blog UI to the art direction across all pages (light + dark)
 - Sticky footer via flexbox (body min-height 100dvh, main grows) so it sits at the viewport bottom on short pages
 - Fixed phantom 1px scrollbar caused by Pagefind's screen-reader live regions at the document bottom
 - Added GitHub and LinkedIn icon links to the header action row and footer (new tab, aria-labeled)
+- Fixed mobile header overflow: brand-to-links gap overridden on narrow screens; ≤480px breakpoint shrinks action icons so nothing scrolls horizontally (verified down to 320px)
 - Verified all 8 page/theme captures against the art-direction composites; search, filters, theme toggle, mobile layout, and full build verified

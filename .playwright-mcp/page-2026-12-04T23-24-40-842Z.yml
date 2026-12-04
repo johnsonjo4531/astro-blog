@@ -1,0 +1,64 @@
+- generic [active] [ref=f212e1]:
+  - banner [ref=f212e3]:
+    - generic [ref=f212e4]:
+      - link "John Johnson's blog - home" [ref=f212e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f212e8]:
+        - link "About" [ref=f212e9] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f212e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f212e11] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f212e12]:
+        - link "GitHub" [ref=f212e13] [cursor=pointer]:
+          - /url: https://github.com/johnsonjo4531
+        - link "LinkedIn" [ref=f212e16] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/john-johnson-69556688
+        - button "Switch to dark mode" [ref=f212e19] [cursor=pointer]
+  - main [ref=f212e22]:
+    - generic [ref=f212e26]:
+      - generic [ref=f212e27]: Hi, I'm
+      - heading "John Johnson II" [level=1] [ref=f212e28]
+      - paragraph [ref=f212e29]: Software Engineer. Builder. Lifelong Learner.
+      - paragraph [ref=f212e30]: I'm a software engineer who loves building useful things, exploring new technologies, and learning something new every day. This is where I share my thoughts, projects, and journey.
+      - generic [ref=f212e31]:
+        - link "Read My Blog" [ref=f212e32] [cursor=pointer]:
+          - /url: /blog
+        - link "View My Work" [ref=f212e35] [cursor=pointer]:
+          - /url: /experiments
+    - region "About" [ref=f212e36]:
+      - generic [ref=f212e37]:
+        - heading "Build" [level=3] [ref=f212e40]
+        - paragraph [ref=f212e41]: Turn ideas into reliable, well-crafted software.
+      - generic [ref=f212e42]:
+        - heading "Learn" [level=3] [ref=f212e45]
+        - paragraph [ref=f212e46]: Stay curious. Keep improving.
+      - generic [ref=f212e47]:
+        - heading "Share" [level=3] [ref=f212e50]
+        - paragraph [ref=f212e51]: Write, document, help others.
+      - generic [ref=f212e52]:
+        - heading "Explore" [level=3] [ref=f212e55]
+        - paragraph [ref=f212e56]: Technology, math, creative projects, and more.
+  - contentinfo [ref=f212e57]:
+    - generic [ref=f212e58]:
+      - link "Back to home" [ref=f212e59] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f212e62]: John Johnson's Blog
+      - navigation "Footer" [ref=f212e63]:
+        - link "About" [ref=f212e64] [cursor=pointer]:
+          - /url: /
+        - link "Blog" [ref=f212e65] [cursor=pointer]:
+          - /url: /blog
+        - link "Portfolio" [ref=f212e66] [cursor=pointer]:
+          - /url: /experiments
+      - generic [ref=f212e67]:
+        - link "GitHub" [ref=f212e68] [cursor=pointer]:
+          - /url: https://github.com/johnsonjo4531
+        - link "LinkedIn" [ref=f212e71] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/john-johnson-69556688
+  - generic [ref=f212e74]:
+    - status [ref=f212e75]
+    - status [ref=f212e76]
+    - status [ref=f212e77]
+    - status [ref=f212e78]

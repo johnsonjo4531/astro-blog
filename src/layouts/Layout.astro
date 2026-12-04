@@ -616,12 +616,56 @@ const { title, description } = Astro.props;
     }
     .nav-links {
       gap: 0.9rem;
+      /* Override the desktop 4rem offset so the links sit closer to the
+         brand on narrow screens. */
+      margin-left: 0.75rem;
     }
     .nav-link {
       font-size: 0.82rem;
     }
     .site-nav {
       padding-left: 0;
+    }
+  }
+
+  /* Very narrow phones: shrink the action icons and text so the header
+     (brand + 3 links + GitHub/LinkedIn/search/theme) fits without
+     horizontal scrolling. */
+  @media (max-width: 480px) {
+    .nav-inner {
+      gap: 0.5rem;
+      padding: 0.6rem 10px;
+    }
+    .nav-links {
+      gap: 0.65rem;
+      margin-left: 0.1rem;
+    }
+    .nav-link {
+      font-size: 0.78rem;
+      padding: 0.4rem 0;
+    }
+    .nav-actions {
+      gap: 0.1rem;
+    }
+    .brand {
+      font-size: 1.35rem;
+    }
+    .icon-btn,
+    .theme-toggle {
+      width: 2rem;
+      height: 2rem;
+    }
+    .theme-toggle,
+    .nav-social-link {
+      font-size: 0.95rem;
+    }
+    .pf-trigger-btn {
+      width: 2rem !important;
+      height: 2rem !important;
+    }
+    .pf-trigger-btn svg {
+      width: 0.9rem;
+      height: 0.9rem;
     }
   }
 
