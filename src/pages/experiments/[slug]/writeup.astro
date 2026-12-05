@@ -8,12 +8,12 @@ import {
   faArrowLeft,
   faArrowRight,
   faGamepad,
+  faGlobe,
 } from "@fortawesome/free-solid-svg-icons";
 import {
   faCalendarDays as faCalendarDaysRegular,
   faClock as faClockRegular,
 } from "@fortawesome/free-regular-svg-icons";
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { fallbackImage } from "../../../lib/paths";
 import "../../../components/hydrate-stackblitz.ts";
 import "../../../styles/post.css";
@@ -38,7 +38,7 @@ const components = {
 
 const { title, description, aiUse, href, image, timetext, tags } = entry.data;
 const external = href.startsWith("http");
-const badgeIcon = external ? faGithub : faGamepad;
+const badgeIcon = external ? faGlobe : faGamepad;
 const words = (entry.body ?? "").split(/\s+/).filter(Boolean).length;
 const minutes = Math.max(1, Math.round(words / 200));
 const heroImage = image || fallbackImage(entry.id);
@@ -132,7 +132,7 @@ const tocItems = toc.map((h) => ({
 
         <div class="post-cta">
           <p class="post-cta-text">
-            {external ? "See the code on GitHub:" : "Want to try it yourself?"}
+            {external ? "Want to check it out?" : "Want to try it yourself?"}
           </p>
           <a
             class="view-project-btn"

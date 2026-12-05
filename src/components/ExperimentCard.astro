@@ -1,8 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import FaIcon from "./FaIcon.astro";
-import { faGamepad } from "@fortawesome/free-solid-svg-icons";
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import { faGamepad, faGlobe } from "@fortawesome/free-solid-svg-icons";
 import { fallbackImage } from "../lib/paths";
 
 export interface Props {
@@ -13,7 +12,7 @@ export interface Props {
 const { experiment, index = 0 } = Astro.props;
 const { title, description, aiUse, href, image, tags } = experiment.data;
 const external = href.startsWith("http");
-const badgeIcon = external ? faGithub : faGamepad;
+const badgeIcon = external ? faGlobe : faGamepad;
 const cardImage = image || fallbackImage(experiment.id, index);
 const writeupHref = `/experiments/${experiment.id}/writeup`;
 const aiLabel = aiUse
