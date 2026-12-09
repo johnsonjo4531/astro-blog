@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import FaIcon from "./FaIcon.astro";
 import { faGamepad, faGlobe } from "@fortawesome/free-solid-svg-icons";
-import { fallbackImage } from "../lib/paths";
+import { fallbackImage, cardImage } from "../lib/paths";
 
 export interface Props {
   experiment: CollectionEntry<"experiment">;
@@ -13,7 +13,7 @@ const { experiment, index = 0 } = Astro.props;
 const { title, description, aiUse, href, image, tags } = experiment.data;
 const external = href.startsWith("http");
 const badgeIcon = external ? faGlobe : faGamepad;
-const cardImage = image || fallbackImage(experiment.id, index);
+const cardSrc = cardImage(image || fallbackImage(experiment.id, index));
 const writeupHref = `/experiments/${experiment.id}/writeup`;
 const aiLabel = aiUse
   .split("-")
@@ -30,7 +30,7 @@ const aiLabel = aiUse
     aria-label={`Read the ${title} write-up`}
   ></a>
   <div class="exp-card-media">
-    <img src={cardImage} alt="" loading="lazy" />
+    <img src={cardSrc} alt="" loading="lazy" />
     <span class="exp-card-badge" aria-hidden="true">
       <FaIcon icon={badgeIcon} />
     </span>

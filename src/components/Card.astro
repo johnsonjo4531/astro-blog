@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import FaIcon from "./FaIcon.astro";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
-import { blogSlug, fallbackImage } from "../lib/paths";
+import { blogSlug, fallbackImage, cardImage } from "../lib/paths";
 import { categoriesFor } from "../lib/categories";
 
 export interface Props {
@@ -11,7 +11,7 @@ export interface Props {
 }
 
 const { blogPost, index = 0 } = Astro.props;
-const image = blogPost.data.image || fallbackImage(blogPost.id, index);
+const image = cardImage(blogPost.data.image || fallbackImage(blogPost.id, index));
 // Display-only label fixes for tags the CSS `capitalize` rule can't render
 // correctly (it can't know about internal capitals like JavaScript's "S").
 const TAG_LABELS: Record<string, string> = {
